@@ -2989,15 +2989,15 @@ window.NMCNTT_QUESTIONS = [
     "chapter": "ch3",
     "source": "Đề ôn Studocu",
     "isHandwritten": false,
-    "question": "Trong ngôn ngữ máy Vole (thanh ghi 8-bit), lệnh nào sau đây cho kết quả KHÁC với ba lệnh còn lại?",
+    "question": "Trong ngôn ngữ máy Vole (thanh ghi 8-bit), hai lệnh nào sau đây luôn cho kết quả GIỐNG HỆT nhau trên thanh ghi 5?",
     "options": [
-      "A502",
-      "A506",
-      "A50A",
-      "A512"
+      "A502 và A50A",
+      "A502 và A506",
+      "A501 và A507",
+      "A503 và A505"
     ],
-    "answer": 1,
-    "explanation": "A502 xoay phải 2 bit; A50A (A=10, 10 mod 8 = 2) và A512 (12 hex = 18, 18 mod 8 = 2) đều xoay phải tương đương 2 bit. Riêng A506 xoay phải 6 bit nên cho kết quả khác."
+    "answer": 0,
+    "explanation": "Theo cấu trúc AR0X của Vole (ký tự thứ 3 luôn là 0, ký tự thứ 4 là số bit xoay từ 0 đến F), A502 xoay phải 2 bit còn A50A xoay phải A (10) bit. Vì thanh ghi dài 8 bit nên 10 mod 8 = 2, cho kết quả giống hệt A502."
   },
   {
     "id": "Q201",
@@ -6953,11 +6953,11 @@ window.NMCNTT_QUESTIONS = [
     "options": [
       "Tháng 9/1992",
       "Tháng 10/2002",
-      "Tháng 8/2005",
+      "Tháng 11/2005 (Luật số 50/2005/QH11)",
       "Tháng 7/2001"
     ],
     "answer": 2,
-    "explanation": "Theo tài liệu ôn tập môn học (studocu1 Câu 117), Luật Sở hữu trí tuệ Việt Nam được thông qua vào tháng 8/2005."
+    "explanation": "Luật Sở hữu trí tuệ Việt Nam (Luật số 50/2005/QH11) được Quốc hội thông qua ngày 29/11/2005 (hiệu lực từ 01/07/2006). Lưu ý: một số bản đề cũ trên Studocu ghi nhầm là Tháng 8/2005, nếu gặp đề cũ không có lựa chọn Tháng 11/2005 thì chọn mốc năm 2005."
   },
   {
     "id": "Q465",
