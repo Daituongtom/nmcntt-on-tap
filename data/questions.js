@@ -7153,5 +7153,455 @@ window.NMCNTT_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "studocu3 Chương 7 gợi ý phân tích theo 3 khía cạnh: cách hoạt động ứng dụng, dữ liệu video & người dùng, và thuật toán AI gợi ý cá nhân hóa."
+  },
+  {
+    "id": "Q478",
+    "chapter": "ch10",
+    "source": "Bổ sung Syllabus",
+    "isHandwritten": false,
+    "question": "Chứng chỉ quốc tế CompTIA A+ chủ yếu đánh giá năng lực ở lĩnh vực nào?",
+    "options": [
+      "Kiến thức nền tảng về phần cứng, lắp ráp, cài đặt hệ điều hành và hỗ trợ kỹ thuật IT",
+      "Thiết kế mô hình học sâu và huấn luyện mạng nơ-ron quy mô lớn",
+      "Quản trị dự án phần mềm doanh nghiệp theo chuẩn PMI",
+      "Phát triển và tối ưu hóa kho dữ liệu trên nền tảng Oracle"
+    ],
+    "answer": 0,
+    "explanation": "CompTIA A+ là chứng chỉ nền tảng độc lập nhà cung cấp, chứng nhận kỹ năng phần cứng, cài đặt, xử lý sự cố và hỗ trợ kỹ thuật máy tính (Help Desk / IT Support)."
+  },
+  {
+    "id": "Q479",
+    "chapter": "ch10",
+    "source": "Bổ sung Syllabus",
+    "isHandwritten": false,
+    "question": "Chứng chỉ Cisco CCNA (Cisco Certified Network Associate) tập trung vào nhóm kỹ năng nào sau đây?",
+    "options": [
+      "Quản trị mạng doanh nghiệp, cấu hình định tuyến (routing) và chuyển mạch (switching)",
+      "Thiết kế giao diện người dùng (UI/UX) cho ứng dụng di động",
+      "Kiểm thử hộp đen và viết tài liệu đặc tả phần mềm",
+      "Quản lý chi phí và tiến độ dự án xây dựng"
+    ],
+    "answer": 0,
+    "explanation": "Cisco CCNA là chứng chỉ mạng phổ biến của hãng Cisco, kiểm tra nền tảng mạng, IP, routing, switching, bảo mật mạng cơ bản và tự động hóa mạng."
+  },
+  {
+    "id": "Q480",
+    "chapter": "ch10",
+    "source": "Bổ sung Syllabus",
+    "isHandwritten": false,
+    "question": "Trong nhóm chứng chỉ nền tảng độc lập nhà cung cấp (vendor-neutral), CompTIA Security+ xác nhận kiến thức về mảng nào?",
+    "options": [
+      "Nguyên lý an ninh mạng, quản lý rủi ro, mã hóa và bảo vệ hệ thống cơ bản",
+      "Lập trình nhúng cho vi điều khiển công nghiệp",
+      "Soạn thảo văn bản và xử lý bảng tính nâng cao",
+      "Thiết kế đồ họa 3D và biên tập video số"
+    ],
+    "answer": 0,
+    "explanation": "CompTIA Security+ là chứng chỉ bảo mật đầu vào uy tín, bao phủ các khái niệm cốt lõi về mối đe dọa, kiến trúc an ninh, mật mã học và vận hành bảo mật."
+  },
+  {
+    "id": "Q481",
+    "chapter": "ch10",
+    "source": "Bổ sung Syllabus",
+    "isHandwritten": false,
+    "question": "Chứng chỉ CEH (Certified Ethical Hacker) do tổ chức EC-Council cấp nhằm chứng nhận vai trò nào?",
+    "options": [
+      "Chuyên gia kiểm thử xâm nhập (hacker mũ trắng) biết đánh giá lỗ hổng để bảo vệ hệ thống",
+      "Kỹ sư thiết kế bo mạch chủ và vi xử lý máy tính",
+      "Chuyên viên quản trị bảng tính Microsoft Excel trong văn phòng",
+      "Kiến trúc sư thiết kế quy trình nghiệp vụ kế toán doanh nghiệp"
+    ],
+    "answer": 0,
+    "explanation": "CEH đào tạo tư duy và kỹ thuật tấn công của hacker nhưng áp dụng hợp pháp (mũ trắng) để phát hiện, đánh giá và khắc phục lỗ hổng bảo mật trước khi bị kẻ xấu khai thác."
+  },
+  {
+    "id": "Q482",
+    "chapter": "ch10",
+    "source": "Bổ sung Syllabus",
+    "isHandwritten": false,
+    "question": "Bộ ba nhóm chứng chỉ điện toán đám mây (Cloud Computing) phổ biến và được công nhận rộng rãi nhất hiện nay là gì?",
+    "options": [
+      "AWS Certified, Microsoft Azure và Google Cloud",
+      "MOS, IC3 và ICDL",
+      "CompTIA A+, Photoshop và AutoCAD",
+      "HTML5, CSS3 và Markdown"
+    ],
+    "answer": 0,
+    "explanation": "Ba nhà cung cấp hạ tầng đám mây lớn nhất thế giới (Amazon Web Services, Microsoft Azure, Google Cloud Platform) đều có lộ trình chứng chỉ chuyên sâu từ cơ bản đến kiến trúc sư."
+  },
+  {
+    "id": "Q483",
+    "chapter": "ch10",
+    "source": "Bổ sung Syllabus",
+    "isHandwritten": false,
+    "question": "Chứng chỉ PMP (Project Management Professional) của Viện PMI chuyên về lĩnh vực nào?",
+    "options": [
+      "Quản trị dự án (phạm vi, tiến độ, chi phí, rủi ro và nhân sự)",
+      "Cấu hình tường lửa phần cứng cho nhà mạng viễn thông",
+      "Phân tích ảnh chụp cộng hưởng từ y khoa bằng AI",
+      "Lập trình hợp ngữ trực tiếp cho thanh ghi CPU"
+    ],
+    "answer": 0,
+    "explanation": "PMP là chứng chỉ quản lý dự án chuẩn quốc tế của PMI, rất có giá trị với vị trí Quản trị dự án CNTT (IT Project Manager)."
+  },
+  {
+    "id": "Q484",
+    "chapter": "ch10",
+    "source": "Bổ sung Syllabus",
+    "isHandwritten": false,
+    "question": "Cặp chứng chỉ nào sau đây được xếp vào nhóm chứng nhận kỹ năng tin học văn phòng và sử dụng máy tính cơ bản?",
+    "options": [
+      "MOS (Microsoft Office Specialist) và IC3",
+      "CCNP và CCIE",
+      "CISSP và OSCP",
+      "Kubernetes CKA và Terraform Associate"
+    ],
+    "answer": 0,
+    "explanation": "IC3 đánh giá kỹ năng máy tính và Internet căn bản, còn MOS chứng nhận thành thạo bộ ứng dụng văn phòng Microsoft (Word, Excel, PowerPoint...)."
+  },
+  {
+    "id": "Q485",
+    "chapter": "ch10",
+    "source": "Bổ sung Syllabus",
+    "isHandwritten": false,
+    "question": "Chứng chỉ Oracle Certified Professional (OCP) nhánh Database tập trung chủ yếu vào năng lực nào?",
+    "options": [
+      "Quản trị, tối ưu hiệu năng và phát triển hệ quản trị cơ sở dữ liệu Oracle",
+      "Cắt ghép hình ảnh và chỉnh màu chuyên nghiệp trên máy tính",
+      "Bảo trì cáp quang biển và trạm phát sóng di động",
+      "Xây dựng robot công nghiệp tự hành từ linh kiện cơ khí"
+    ],
+    "answer": 0,
+    "explanation": "Hệ thống chứng chỉ Oracle (OCA/OCP) nhánh Database là thước đo quen thuộc cho nghề Quản trị cơ sở dữ liệu (DBA) và lập trình SQL/PL-SQL."
+  },
+  {
+    "id": "Q486",
+    "chapter": "ch10",
+    "source": "Bổ sung Syllabus",
+    "isHandwritten": false,
+    "question": "Trong chương trình đào tạo tại FIT-HCMUS, mô hình CDIO là viết tắt của 4 giai đoạn nào?",
+    "options": [
+      "Conceive - Design - Implement - Operate (Hình thành ý tưởng, Thiết kế, Triển khai, Vận hành)",
+      "Compile - Debug - Install - Optimize (Biên dịch, Gỡ lỗi, Cài đặt, Tối ưu)",
+      "Connect - Decrypt - Index - Output (Kết nối, Giải mã, Đánh chỉ mục, Xuất)",
+      "Capture - Draw - Integrate - Own (Thu nhận, Vẽ, Tích hợp, Sở hữu)"
+    ],
+    "answer": 0,
+    "explanation": "CDIO là chuẩn khung giáo dục kỹ thuật quốc tế mà FIT-HCMUS áp dụng, đi qua 4 bước từ lúc nảy ra ý tưởng (Conceive), thiết kế (Design), hiện thực (Implement) đến vận hành (Operate)."
+  },
+  {
+    "id": "Q487",
+    "chapter": "ch10",
+    "source": "Bổ sung Syllabus",
+    "isHandwritten": false,
+    "question": "Theo Syllabus môn CSC00004 (FIT-HCMUS), nhóm đồ án Project 1 (IS - SE - N) gắn liền với 3 chuyên ngành/mảng nào?",
+    "options": [
+      "Hệ thống thông tin (IS), Công nghệ phần mềm (SE) và Mạng máy tính (N)",
+      "Khoa học máy tính (CS), Công nghệ tri thức (KT) và Xử lý ảnh (IP)",
+      "Toán ứng dụng, Vật lý tin học và Sinh tin học",
+      "Thiết kế vi mạch, Cơ điện tử và Kỹ thuật điều khiển"
+    ],
+    "answer": 0,
+    "explanation": "Trong khung thực hành CSC00004, Project 1 bao gồm 3 mảng: IS (Information Systems), SE (Software Engineering) và N (Computer Networks)."
+  },
+  {
+    "id": "Q488",
+    "chapter": "ch10",
+    "source": "Bổ sung Syllabus",
+    "isHandwritten": false,
+    "question": "Theo Syllabus môn CSC00004 (FIT-HCMUS), nhóm đồ án Project 2 (CS - KT - IP) đại diện cho 3 mảng nào?",
+    "options": [
+      "Khoa học máy tính (CS), Công nghệ tri thức (KT) và Xử lý ảnh / Thị giác máy tính (IP)",
+      "Hệ thống thông tin (IS), Công nghệ phần mềm (SE) và Quản trị mạng (N)",
+      "Kế toán tin học, Thương mại điện tử và Marketing số",
+      "Phần cứng nhúng, Viễn thông và Hệ thống điện"
+    ],
+    "answer": 0,
+    "explanation": "Project 2 trong đề cương CSC00004 gắn với 3 mảng nghiên cứu nền tảng và thông minh: CS (Computer Science), KT (Knowledge Technology) và IP (Image Processing)."
+  },
+  {
+    "id": "Q489",
+    "chapter": "ch10",
+    "source": "Bổ sung Syllabus",
+    "isHandwritten": false,
+    "question": "Tại FIT-HCMUS, mảng chuyên ngành Công nghệ Tri thức (KT - Knowledge Technology) nghiên cứu trọng tâm về nội dung gì?",
+    "options": [
+      "Biểu diễn tri thức, hệ chuyên gia, khai phá dữ liệu (Data Mining) và xử lý ngôn ngữ tự nhiên",
+      "Sản xuất dây cáp mạng và thi công phòng máy chủ vật lý",
+      "Thay thế linh kiện laptop và cài đặt Windows bản quyền",
+      "Thiết kế logo nhận diện thương hiệu cho doanh nghiệp"
+    ],
+    "answer": 0,
+    "explanation": "Công nghệ Tri thức (KT) tập trung biến dữ liệu thô thành tri thức hữu ích qua suy diễn, hệ chuyên gia, khai phá dữ liệu và xử lý ngôn ngữ tự nhiên (NLP)."
+  },
+  {
+    "id": "Q490",
+    "chapter": "ch10",
+    "source": "Bổ sung Syllabus",
+    "isHandwritten": false,
+    "question": "Tại FIT-HCMUS, bài toán nào sau đây thuộc đúng trọng tâm của mảng Xử lý ảnh / Thị giác máy tính (IP - Image Processing)?",
+    "options": [
+      "Nhận dạng khuôn mặt, phát hiện vật thể trong video và hỗ trợ phân tích ảnh y tế",
+      "Lập bảng cân đối kế toán và dự toán chi phí dự án",
+      "Cấu hình dịch vụ DHCP cấp phát địa chỉ IP động trong LAN",
+      "Soạn thảo thỏa thuận bảo mật thông tin NDA cho nhân viên mới"
+    ],
+    "answer": 0,
+    "explanation": "Lưu ý tránh nhầm chữ IP (Image Processing - xử lý ảnh số/thị giác máy tính) với địa chỉ mạng IP (Internet Protocol)."
+  },
+  {
+    "id": "Q491",
+    "chapter": "ch10",
+    "source": "Bổ sung Syllabus",
+    "isHandwritten": false,
+    "question": "Điểm khác biệt cốt lõi giữa trọng tâm ngành Công nghệ phần mềm (SE) và Hệ thống thông tin (IS) là gì?",
+    "options": [
+      "SE chú trọng quy trình, kỹ thuật xây dựng và bảo trì phần mềm; IS chú trọng dữ liệu, CSDL và quy trình nghiệp vụ của tổ chức",
+      "SE chỉ nghiên cứu phần cứng máy tính; IS chỉ nghiên cứu thuật toán trí tuệ nhân tạo",
+      "SE chỉ dùng máy tính cá nhân; IS chỉ chạy trên siêu máy tính",
+      "Hai ngành này hoàn toàn trùng nhau và không có sự khác biệt về đối tượng nghiên cứu"
+    ],
+    "answer": 0,
+    "explanation": "Kỹ sư SE lo làm ra sản phẩm phần mềm chất lượng, đúng hạn và dễ bảo trì; còn người làm IS kết nối công nghệ/CSDL với nhu cầu và quy trình nghiệp vụ doanh nghiệp."
+  },
+  {
+    "id": "Q492",
+    "chapter": "ch10",
+    "source": "Bổ sung Syllabus",
+    "isHandwritten": false,
+    "question": "Điểm khác nhau chính giữa Trình biên dịch (Compiler) và Trình thông dịch (Interpreter) là gì?",
+    "options": [
+      "Compiler dịch toàn bộ mã nguồn sang mã máy trước khi chạy; Interpreter dịch và thực thi từng câu lệnh trực tiếp",
+      "Compiler chỉ chạy được trên Linux; Interpreter chỉ chạy được trên Windows",
+      "Compiler không bao giờ báo lỗi cú pháp; Interpreter tự động sửa mọi lỗi logic",
+      "Compiler là phần cứng nằm trong CPU; Interpreter là bộ nhớ lưu trữ ngoài"
+    ],
+    "answer": 0,
+    "explanation": "Compiler (như C/C++) tạo ra tệp thực thi hoàn chỉnh nên chạy nhanh nhưng phải dịch lại khi sửa code; Interpreter (như Python truyền thống) dịch đến đâu chạy đến đó nên dễ thử nghiệm nhưng thường chậm hơn."
+  },
+  {
+    "id": "Q493",
+    "chapter": "ch10",
+    "source": "Bổ sung Syllabus",
+    "isHandwritten": false,
+    "question": "Thứ tự phân cấp các ngôn ngữ lập trình từ bậc thấp nhất lên bậc cao nhất là gì?",
+    "options": [
+      "Ngôn ngữ máy (Machine Language) -> Hợp ngữ (Assembly) -> Ngôn ngữ bậc cao (High-level Language)",
+      "Ngôn ngữ bậc cao -> Hợp ngữ -> Ngôn ngữ máy",
+      "Hợp ngữ -> Ngôn ngữ bậc cao -> Ngôn ngữ máy",
+      "Ngôn ngữ máy -> Ngôn ngữ bậc cao -> Hợp ngữ"
+    ],
+    "answer": 0,
+    "explanation": "Ngôn ngữ máy gồm dãy bit 0/1 CPU hiểu trực tiếp; Hợp ngữ dùng ký hiệu gợi nhớ gần phần cứng; ngôn ngữ bậc cao (C++, Python, Java) gần với ngôn ngữ tự nhiên con người."
+  },
+  {
+    "id": "Q494",
+    "chapter": "ch10",
+    "source": "Bổ sung Syllabus",
+    "isHandwritten": false,
+    "question": "Chương trình dùng để dịch các câu lệnh Hợp ngữ (Assembly) sang ngôn ngữ máy (dạng nhị phân) được gọi là gì?",
+    "options": [
+      "Assembler (Trình hợp dịch)",
+      "Browser (Trình duyệt web)",
+      "Debugger (Trình gỡ lỗi đồ họa)",
+      "Hypervisor (Trình quản lý máy ảo)"
+    ],
+    "answer": 0,
+    "explanation": "Assembler chuyển đổi trực tiếp từng lệnh gợi nhớ của hợp ngữ (như MOV, ADD) thành mã máy nhị phân tương ứng cho CPU."
+  },
+  {
+    "id": "Q495",
+    "chapter": "ch10",
+    "source": "Bổ sung Syllabus",
+    "isHandwritten": false,
+    "question": "Hiện tượng Nút cổ chai Von Neumann (Von Neumann Bottleneck) đề cập đến hạn chế nào trong kiến trúc máy tính?",
+    "options": [
+      "CPU phải chờ khi lệnh và dữ liệu cùng đi chung một đường bus kết nối với bộ nhớ chính có băng thông giới hạn",
+      "Màn hình máy tính không thể hiển thị đồng thời quá 256 màu",
+      "Ổ cứng SSD nhanh hơn làm CPU bị giảm xung nhịp xuống bằng 0",
+      "Người dùng không thể gõ phím nhanh hơn tốc độ quay của quạt tản nhiệt"
+    ],
+    "answer": 0,
+    "explanation": "Trong kiến trúc Von Neumann, chương trình và dữ liệu nằm chung một bộ nhớ và truyền qua cùng bus; tốc độ xử lý của CPU nhanh hơn nhiều tốc độ truyền từ RAM nên gây nghẽn (bottleneck)."
+  },
+  {
+    "id": "Q496",
+    "chapter": "ch10",
+    "source": "Bổ sung Syllabus",
+    "isHandwritten": false,
+    "question": "Trong kiến trúc máy tính, 3 loại đường truyền chính tạo nên System Bus kết nối CPU, bộ nhớ và thiết bị I/O gồm những gì?",
+    "options": [
+      "Data Bus (dữ liệu), Address Bus (địa chỉ) và Control Bus (điều khiển)",
+      "Power Bus, Cooling Bus và Display Bus",
+      "Audio Bus, Video Bus và Printer Bus",
+      "TCP Bus, UDP Bus và HTTP Bus"
+    ],
+    "answer": 0,
+    "explanation": "Address Bus định vị ô nhớ/thiết bị cần truy cập, Data Bus chở dữ liệu và lệnh, còn Control Bus mang tín hiệu điều khiển đọc/ghi và đồng bộ."
+  },
+  {
+    "id": "Q497",
+    "chapter": "ch10",
+    "source": "Bổ sung Syllabus",
+    "isHandwritten": false,
+    "question": "Nhận định nào mô tả đúng chức năng của các cổng kết nối vật lý RJ45, HDMI và VGA?",
+    "options": [
+      "RJ45 cắm cáp mạng Ethernet có dây; HDMI truyền hình ảnh và âm thanh số; VGA truyền tín hiệu hình ảnh tương tự (analog)",
+      "RJ45 cắm màn hình 4K; HDMI cắm cáp mạng LAN; VGA truyền âm thanh vòm",
+      "Cả RJ45, HDMI và VGA đều chỉ dùng để cấp nguồn điện xoay chiều 220V",
+      "RJ45 là cổng âm thanh 3.5mm; HDMI dùng cho chuột máy tính đời cũ; VGA là cổng mạng Wi-Fi"
+    ],
+    "answer": 0,
+    "explanation": "RJ45 dùng với cáp xoắn đôi cho mạng LAN; HDMI thay thế chuẩn cũ bằng truyền số đồng thời hình + tiếng; VGA là chuẩn hình ảnh analog truyền thống."
+  },
+  {
+    "id": "Q498",
+    "chapter": "ch10",
+    "source": "Bổ sung Syllabus",
+    "isHandwritten": false,
+    "question": "Tình huống tranh chấp điều kiện (Race Condition) xảy ra trong hệ điều hành hoặc phần mềm đa luồng khi nào?",
+    "options": [
+      "Nhiều tiến trình hoặc luồng cùng truy cập và ghi vào một tài nguyên dùng chung mà không được đồng bộ hóa, dẫn đến sai lệch kết quả",
+      "Một chương trình chỉ có duy nhất một luồng chạy tuần tự từ đầu đến cuối",
+      "Máy tính hết pin trong lúc đang ở chế độ ngủ (Sleep)",
+      "Người dùng mở hai cửa sổ trình duyệt để đọc báo khác nhau"
+    ],
+    "answer": 0,
+    "explanation": "Ví dụ kinh điển là 2 giao dịch rút tiền cùng đọc số dư tài khoản là 1 triệu đồng trước khi kịp cập nhật trừ tiền, gây sai số dư nếu thiếu cơ chế đồng bộ (lock/semaphore)."
+  },
+  {
+    "id": "Q499",
+    "chapter": "ch10",
+    "source": "Bổ sung Syllabus",
+    "isHandwritten": false,
+    "question": "Trong giao tiếp CPU với thiết bị ngoại vi, cơ chế Ngắt (Interrupt) ưu việt hơn Thăm dò (Polling) ở điểm nào?",
+    "options": [
+      "Thiết bị chủ động gửi tín hiệu ngắt khi sẵn sàng, giúp CPU rảnh làm việc khác thay vì phải kiểm tra trạng thái liên tục",
+      "Interrupt bắt CPU dừng vĩnh viễn mọi tiến trình khác cho đến khi tắt máy",
+      "Polling giúp CPU tiết kiệm năng lượng tối đa bằng cách tắt bộ nhớ RAM",
+      "Interrupt không cần bất kỳ trình điều khiển hay xử lý nào từ hệ điều hành"
+    ],
+    "answer": 0,
+    "explanation": "Với Polling, CPU phải lặp đi lặp lại việc hỏi thiết bị đã xong chưa gây lãng phí chu kỳ xử lý; còn Interrupt cho phép CPU làm việc khác và chỉ xử lý khi thiết bị báo hiệu."
+  },
+  {
+    "id": "Q500",
+    "chapter": "ch10",
+    "source": "Bổ sung Syllabus",
+    "isHandwritten": false,
+    "question": "Giao thức HTTPS khác với HTTP thông thường ở cơ chế bảo mật nào?",
+    "options": [
+      "HTTPS bổ sung lớp mã hóa SSL/TLS để bảo vệ dữ liệu khỏi bị nghe lén và giả mạo trên đường truyền",
+      "HTTPS nén hình ảnh xuống còn đen trắng để trang web tải nhanh hơn",
+      "HTTPS chỉ cho phép truy cập vào các trang web nội bộ không cần mạng Internet",
+      "HTTPS thay thế hoàn toàn hệ thống tên miền DNS bằng địa chỉ MAC"
+    ],
+    "answer": 0,
+    "explanation": "HTTPS = HTTP chạy trên nền SSL/TLS (thường dùng cổng 443), giúp mã hóa nội dung giao tiếp và xác thực danh tính máy chủ qua chứng chỉ số."
+  },
+  {
+    "id": "Q501",
+    "chapter": "ch10",
+    "source": "Bổ sung Syllabus",
+    "isHandwritten": false,
+    "question": "Giao thức DHCP (Dynamic Host Configuration Protocol) đảm nhiệm vai trò gì khi một thiết bị mới kết nối vào mạng?",
+    "options": [
+      "Tự động cấp phát địa chỉ IP cùng các thông số mạng như Subnet Mask, Default Gateway và DNS",
+      "Phát hiện và tiêu diệt các tập tin virus nằm trên ổ cứng máy tính",
+      "Chuyển đổi mã nguồn chương trình C++ sang tập tin thực thi",
+      "Mã hóa toàn bộ văn bản trong cơ sở dữ liệu thành chuỗi băm SHA-256"
+    ],
+    "answer": 0,
+    "explanation": "Nhờ DHCP, người dùng không phải tự tay cấu hình địa chỉ IP tĩnh cho từng máy tính hay điện thoại khi tham gia mạng LAN hoặc Wi-Fi."
+  },
+  {
+    "id": "Q502",
+    "chapter": "ch10",
+    "source": "Bổ sung Syllabus",
+    "isHandwritten": false,
+    "question": "Địa chỉ IPv4 đặc biệt 127.0.0.1 (tên miền localhost) được sử dụng cho mục đích gì?",
+    "options": [
+      "Địa chỉ Loopback để máy tính tự gửi gói tin kiểm tra chồng giao thức mạng nội bộ của chính nó",
+      "Địa chỉ IP công cộng cố định của máy chủ DNS Google toàn cầu",
+      "Địa chỉ quảng bá (Broadcast) gửi gói tin tới tất cả máy tính trên Internet",
+      "Địa chỉ bắt buộc dùng riêng cho bộ định tuyến không dây (Wi-Fi Router)"
+    ],
+    "answer": 0,
+    "explanation": "127.0.0.1 luôn trỏ ngược về chính thiết bị đang thực hiện kết nối (loopback), thường dùng để test dịch vụ web cục bộ hoặc kiểm tra TCP/IP."
+  },
+  {
+    "id": "Q503",
+    "chapter": "ch10",
+    "source": "Bổ sung Syllabus",
+    "isHandwritten": false,
+    "question": "Điểm phân biệt đúng giữa hai hình thức tấn công mạng Phishing và DDoS là gì?",
+    "options": [
+      "Phishing giả mạo nguồn tin cậy để lừa lấy thông tin mật; DDoS huy động nhiều máy làm quá tải và tê liệt dịch vụ",
+      "Phishing làm hỏng nguồn điện máy chủ; DDoS chỉ gửi thư quảng cáo giảm giá",
+      "Phishing là phần mềm diệt virus hợp pháp; DDoS là công nghệ sao lưu đám mây",
+      "Phishing chỉ xảy ra khi mất điện; DDoS chỉ xảy ra khi rút cáp mạng"
+    ],
+    "answer": 0,
+    "explanation": "Phishing (tấn công giả mạo) nhắm vào yếu tố con người để đánh cắp mật khẩu, tài khoản ngân hàng; DDoS (từ chối dịch vụ phân tán) dồn lưu lượng ảo làm máy chủ không phục vụ được người dùng thật."
+  },
+  {
+    "id": "Q504",
+    "chapter": "ch10",
+    "source": "Bổ sung Syllabus",
+    "isHandwritten": false,
+    "question": "Hành vi nào sau đây được xem là Đạo văn (Plagiarism) trong học thuật và công việc CNTT?",
+    "options": [
+      "Sao chép văn bản, báo cáo hoặc đoạn mã nguồn của người khác rồi nộp như sản phẩm của mình mà không trích dẫn nguồn",
+      "Đọc tài liệu tham khảo rồi tự viết lại ý tưởng bằng ngôn ngữ của mình kèm ghi nguồn đầy đủ",
+      "Thảo luận hướng giải bài tập với nhóm nhưng tự lập trình độc lập phần bài nộp cá nhân",
+      "Sử dụng thư viện mã nguồn mở có ghi rõ bản quyền và tuân thủ đúng giấy phép sử dụng"
+    ],
+    "answer": 0,
+    "explanation": "Đạo văn (Plagiarism) là chiếm dụng ý tưởng, câu chữ hoặc mã nguồn của người khác mà không ghi nhận nguồn gốc hợp lệ."
+  },
+  {
+    "id": "Q505",
+    "chapter": "ch10",
+    "source": "Bổ sung Syllabus",
+    "isHandwritten": false,
+    "question": "Theo mục Quy định chung (General Regulations & Policies) trong Syllabus CSC00004 (FIT-HCMUS), sinh viên vi phạm gian lận hoặc đạo văn sẽ bị xử lý ra sao?",
+    "options": [
+      "Bị chấm 0 điểm toàn bộ môn học và chuyển hồ sơ lên Khoa/Trường xem xét xử lý tiếp",
+      "Chỉ bị trừ 0.5 điểm ở bài tập thực hành tuần đó và không ghi nhận biên bản",
+      "Được tự động cộng điểm thưởng nếu nhận lỗi sớm sau khi thi xong",
+      "Được làm lại bài thi khác miễn phí mà không ảnh hưởng kết quả môn học"
+    ],
+    "answer": 0,
+    "explanation": "Trang 8 của Syllabus ghi rõ: bất kỳ hình thức gian lận hay đạo văn nào đều nhận 0 điểm môn học và được báo cáo lên cấp Khoa/Trường để xử lý kỷ luật."
+  },
+  {
+    "id": "Q506",
+    "chapter": "ch10",
+    "source": "Bổ sung Syllabus",
+    "isHandwritten": false,
+    "question": "Trong môi trường doanh nghiệp CNTT, thỏa thuận NDA (Non-Disclosure Agreement) có mục đích chính là gì?",
+    "options": [
+      "Ràng buộc pháp lý về việc giữ bí mật thông tin nội bộ, mã nguồn và dữ liệu khách hàng",
+      "Cam kết doanh nghiệp phải công khai toàn bộ mã nguồn dự án lên GitHub miễn phí",
+      "Xác nhận nhân viên được toàn quyền mang cơ sở dữ liệu khách hàng sang công ty đối thủ",
+      "Thỏa thuận tự động gia hạn giấy phép phần mềm Windows mỗi tháng"
+    ],
+    "answer": 0,
+    "explanation": "NDA (thỏa thuận không tiết lộ thông tin) bảo vệ tài sản trí tuệ, bí mật kinh doanh, dữ liệu người dùng và kiến trúc hệ thống của doanh nghiệp."
+  },
+  {
+    "id": "Q507",
+    "chapter": "ch10",
+    "source": "Bổ sung Syllabus",
+    "isHandwritten": false,
+    "question": "Hành vi nào tuân thủ đúng quy chế sử dụng tài nguyên CNTT và an toàn thông tin tại công ty?",
+    "options": [
+      "Chỉ sử dụng máy tính công ty cho công việc hợp pháp, không tự ý cài phần mềm lậu hoặc chép dữ liệu nội bộ ra thiết bị cá nhân",
+      "Dùng chung một mật khẩu yếu cho cả email công ty và tài khoản mạng xã hội cá nhân",
+      "Chia sẻ mã truy cập máy chủ sản phẩm lên diễn đàn công cộng để nhờ người lạ sửa lỗi nhanh",
+      "Tắt toàn bộ tường lửa và phần mềm diệt virus để máy tính công ty chạy nhanh hơn"
+    ],
+    "answer": 0,
+    "explanation": "Quy định nội bộ doanh nghiệp nghiêm cấm cài phần mềm không bản quyền, tắt lớp bảo vệ hay mang dữ liệu mật ra ngoài trái phép vì gây rủi ro pháp lý và rò rỉ thông tin."
   }
 ];

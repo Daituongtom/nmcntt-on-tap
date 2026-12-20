@@ -1975,10 +1975,10 @@ window.NMCNTT_SUMMARIES = [
   {
     "id": "ch10",
     "order": 10,
-    "title": "Chương 10: Tổng hợp Đề ôn Studocu",
-    "shortTitle": "Tổng hợp Studocu",
+    "title": "Chương 10: Tổng hợp Đề ôn Studocu & Bổ sung Syllabus",
+    "shortTitle": "Studocu & Bổ sung",
     "badge": "Chương 10",
-    "overview": "Chương riêng chuyên gom toàn bộ 300 câu trắc nghiệm đã lọc nhiễu và hiệu đính từ 3 tài liệu ôn tập Studocu (đã loại bỏ các câu Excel, Word, PowerPoint 2003 lạc đề), kèm mẹo nhớ nhanh các câu học thuộc kinh điển, bảng lỗi đã sửa và 4 tình huống đạo đức mẫu.",
+    "overview": "Chương riêng gom toàn bộ 300 câu trắc nghiệm đã lọc nhiễu và hiệu đính từ 3 tài liệu ôn tập Studocu cùng 30 câu bổ sung sát các mảng khuyết trong Syllabus CSC00004 (tổng cộng 330 câu khi chọn riêng Chương 10), kèm mẹo nhớ nhanh, bảng lỗi đã sửa, chứng chỉ CNTT, 6 chuyên ngành FIT và 4 tình huống đạo đức mẫu.",
     "handwrittenHighlights": [
       "Đối chiếu lịch sử CNTT Việt Nam trước 1975: Đề Studocu 2022 ghi ngược hai miền; đáp án đúng theo slide và vở viết tay là Miền Nam dùng IBM 360 (Mỹ), Miền Bắc dùng Minsk-22 (Liên Xô).",
       "Cấu trúc đề theo ghi chú trang 28 bản viết tay: 45 câu trắc nghiệm (lý thuyết, đổi nhị phân cẩn thận, chạy vết lệnh máy Vole xem thanh ghi R0, R1) và câu tự luận tình huống phân tích theo Học thuyết Vị lợi 5 bước (Lợi, Hại, 3 giải pháp Pháp luật, Tuyên truyền/Tẩy chay, Công nghệ, Kết luận Đúng/Sai).",
@@ -1987,7 +1987,7 @@ window.NMCNTT_SUMMARIES = [
     "sections": [
       {
         "heading": "1. Tổng quan 3 nguồn đề Studocu & Phân bổ 300 câu",
-        "summary": "Khi chọn riêng Chương 10 để làm trắc nghiệm, hệ thống lấy đúng 300 câu nguồn Đề ôn Studocu (không làm trùng số câu khi bro chọn ôn cả 10 chương cùng lúc).",
+        "summary": "Khi chọn riêng Chương 10 để làm trắc nghiệm, hệ thống lấy trọn 330 câu (300 câu nguồn Đề ôn Studocu cộng 30 câu Bổ sung Syllabus). Khi bro chọn ôn cả 10 chương cùng lúc, hệ thống tự loại trùng để chỉ giữ đúng số câu duy nhất.",
         "bullets": [
           "File 1 (Trắc nghiệm Chương 1 & 2, 44 trang, ~126 câu): Bám sát slide khoảng 95%. Dù tên file chỉ ghi Chương 1 và 2 nhưng thực tế phủ đủ cả 10 chương theo giáo trình FIT-HCMUS.",
           "File 2 (Ôn tập cuối kỳ năm học 2022, 137 trang, sinh viên 22CLC10): Bám sát slide khoảng 90%, đặc biệt mạnh ở Chương 1 đến Chương 6 và 4 tình huống Đạo đức mẫu; phần HTTT và CNPM hơi mỏng nên web đã bù thêm từ slide và vở viết tay.",
@@ -2142,6 +2142,111 @@ window.NMCNTT_SUMMARIES = [
                 "Nội dung ngoài đề cương (File 124 câu)",
                 "Lẫn 27 câu PowerPoint, Word và hàm Excel 2003 (Vlookup, Dcount...)",
                 "Đã lọc bỏ hoàn toàn khỏi ngân hàng trắc nghiệm"
+              ]
+            ]
+          }
+        ],
+        "formulas": [],
+        "notes": []
+      },
+      {
+        "heading": "6. Bổ sung trọng tâm theo Syllabus (Chứng chỉ CNTT, 6 chuyên ngành FIT, Compiler/Interpreter, Bảo mật & Quy chế)",
+        "summary": "30 câu bổ sung lấp kín các ý có ghi thi Final Exam hoặc Quy định chung trong Syllabus CSC00004 (FIT-HCMUS) mà tài liệu Studocu và slide cũ còn thiếu hoặc mỏng.",
+        "bullets": [
+          "CDIO: Chuẩn khung đào tạo quốc tế FIT-HCMUS áp dụng gồm 4 bước Conceive (Hình thành ý tưởng), Design (Thiết kế), Implement (Triển khai), Operate (Vận hành).",
+          "Ngôn ngữ bậc thấp và bậc cao: Phân cấp từ thấp lên cao gồm Ngôn ngữ máy (0/1) -> Hợp ngữ (Assembly, dịch bởi Assembler) -> Ngôn ngữ bậc cao. Compiler dịch toàn bộ mã nguồn sang mã máy trước khi chạy; Interpreter dịch và thực thi từng câu lệnh trực tiếp.",
+          "Kiến trúc & cổng kết nối: Von Neumann Bottleneck là nghẽn băng thông khi lệnh và dữ liệu dùng chung bus CPU-RAM. Ba loại System Bus gồm Data Bus (dữ liệu), Address Bus (địa chỉ), Control Bus (điều khiển). Cổng RJ45 (cáp Ethernet), HDMI (hình + tiếng số), VGA (hình analog cũ).",
+          "HĐH & An toàn mạng: Race Condition xảy ra khi nhiều luồng ghi tài nguyên chung thiếu đồng bộ (ví dụ 2 giao dịch rút tiền cùng lúc). Interrupt để thiết bị chủ động báo CPU thay vì Polling kiểm tra liên tục. HTTPS = HTTP + SSL/TLS. DHCP cấp phát IP động. 127.0.0.1 là Loopback (localhost). Phân biệt Phishing (giả mạo lừa lấy thông tin) và DDoS (làm nghẽn dịch vụ).",
+          "Quy chế Đại học & Doanh nghiệp: Đạo văn (Plagiarism) là sao chép bài viết/mã nguồn không trích dẫn. Theo Syllabus CSC00004 trang 8, gian lận hoặc đạo văn bị 0 điểm toàn môn và chuyển Khoa/Trường xử lý. Tại doanh nghiệp, NDA ràng buộc bảo mật thông tin nội bộ; cấm cài phần mềm lậu hoặc mang dữ liệu nội bộ ra ngoài."
+        ],
+        "tables": [
+          {
+            "title": "Bảng chứng chỉ CNTT phổ biến (Syllabus Bài 11)",
+            "headers": [
+              "Chứng chỉ",
+              "Đơn vị cấp",
+              "Lĩnh vực trọng tâm"
+            ],
+            "rows": [
+              [
+                "CompTIA A+",
+                "CompTIA",
+                "Phần cứng, lắp ráp, cài đặt HĐH và hỗ trợ kỹ thuật IT"
+              ],
+              [
+                "Cisco CCNA",
+                "Cisco",
+                "Mạng doanh nghiệp, định tuyến (routing) và chuyển mạch (switching)"
+              ],
+              [
+                "CompTIA Security+",
+                "CompTIA",
+                "Nền tảng an ninh mạng độc lập nhà cung cấp (vendor-neutral)"
+              ],
+              [
+                "CEH",
+                "EC-Council",
+                "Kiểm thử xâm nhập, đánh giá lỗ hổng (hacker mũ trắng)"
+              ],
+              [
+                "AWS / Azure / Google Cloud",
+                "Amazon / Microsoft / Google",
+                "Điện toán đám mây từ cơ bản đến kiến trúc sư"
+              ],
+              [
+                "PMP",
+                "PMI",
+                "Quản trị dự án (phạm vi, tiến độ, chi phí, rủi ro)"
+              ],
+              [
+                "MOS / IC3",
+                "Microsoft / Certiport",
+                "Tin học văn phòng và kỹ năng máy tính căn bản"
+              ],
+              [
+                "Oracle OCP (Database)",
+                "Oracle",
+                "Quản trị, tối ưu hiệu năng và phát triển CSDL Oracle"
+              ]
+            ]
+          },
+          {
+            "title": "6 mảng chuyên ngành FIT-HCMUS theo Project 1 & 2 trong Syllabus",
+            "headers": [
+              "Nhóm đồ án",
+              "Mã mảng",
+              "Tên chuyên ngành / Trọng tâm"
+            ],
+            "rows": [
+              [
+                "Project 1",
+                "IS",
+                "Hệ thống thông tin: dữ liệu, CSDL và quy trình nghiệp vụ tổ chức"
+              ],
+              [
+                "Project 1",
+                "SE",
+                "Công nghệ phần mềm: quy trình, kỹ thuật xây dựng và bảo trì phần mềm"
+              ],
+              [
+                "Project 1",
+                "N",
+                "Mạng máy tính: truyền dẫn, giao thức, thiết bị mạng và an toàn mạng"
+              ],
+              [
+                "Project 2",
+                "CS",
+                "Khoa học máy tính: thuật toán, tính toán và trí tuệ nhân tạo"
+              ],
+              [
+                "Project 2",
+                "KT",
+                "Công nghệ tri thức: biểu diễn tri thức, khai phá dữ liệu, NLP"
+              ],
+              [
+                "Project 2",
+                "IP",
+                "Xử lý ảnh / Thị giác máy tính: nhận dạng ảnh, video, ảnh y tế"
               ]
             ]
           }

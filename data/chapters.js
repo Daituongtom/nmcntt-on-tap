@@ -92,11 +92,11 @@ window.NMCNTT_CHAPTERS = [
   {
     "id": "ch10",
     "order": 10,
-    "title": "Chương 10: Tổng hợp Đề ôn Studocu",
-    "shortTitle": "Tổng hợp Studocu",
+    "title": "Chương 10: Tổng hợp Đề ôn Studocu & Bổ sung Syllabus",
+    "shortTitle": "Studocu & Bổ sung",
     "badge": "Chương 10",
-    "overview": "Chương riêng chuyên gom toàn bộ 300 câu trắc nghiệm đã lọc nhiễu và hiệu đính từ 3 tài liệu ôn tập Studocu (đã loại bỏ các câu Excel, Word, PowerPoint 2003 lạc đề), kèm mẹo nhớ nhanh các câu học thuộc kinh điển, bảng lỗi đã sửa và 4 tình huống đạo đức mẫu.",
-    "questionCount": 300,
+    "overview": "Chương riêng gom toàn bộ 300 câu trắc nghiệm đã lọc nhiễu và hiệu đính từ 3 tài liệu ôn tập Studocu cùng 30 câu bổ sung sát các mảng khuyết trong Syllabus CSC00004 (tổng cộng 330 câu khi chọn riêng Chương 10), kèm mẹo nhớ nhanh, bảng lỗi đã sửa, chứng chỉ CNTT, 6 chuyên ngành FIT và 4 tình huống đạo đức mẫu.",
+    "questionCount": 330,
     "handwrittenCount": 0,
     "isStudocuBundle": true
   }

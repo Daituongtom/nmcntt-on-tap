@@ -111,7 +111,7 @@
   function updateHeaderStats() {
     const hwCount = QUESTIONS.filter((q) => q.isHandwritten).length;
     document.getElementById("headerStats").textContent =
-      `${CHAPTERS.length} chương lý thuyết (có riêng Chương 10 Studocu) | ${QUESTIONS.length} câu trắc nghiệm (${hwCount} câu bám sát bản viết tay)`;
+      `${CHAPTERS.length} chương lý thuyết (Ch10 gồm Studocu & bổ sung Syllabus) | ${QUESTIONS.length} câu trắc nghiệm (${hwCount} câu bám sát bản viết tay)`;
   }
 
   function switchTab(tabName) {
