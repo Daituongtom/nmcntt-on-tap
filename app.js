@@ -64,12 +64,26 @@
       .replace(/"/g, "&quot;");
   }
 
+  function formatRichText(str) {
+    let html = escapeHtml(str);
+    // Parenthesized exponents first: 2^(n-1), 2^(-3), 2^(e - K)
+    html = html.replace(/([A-Za-z0-9\)])\^\(([^()]+)\)/g, "$1<sup>$2</sup>");
+    // Simple exponents: 2^7, 2^16, 16^0, (-1)^S, 2^n
+    html = html.replace(/([A-Za-z0-9\)])\^(-?[A-Za-z0-9]+)/g, "$1<sup>$2</sup>");
+    // Number-base subscripts only (_2, _8, _10, _16), never snake_case identifiers
+    html = html.replace(/([0-9A-Fa-f\.]+)_(2|8|10|16)(?![A-Za-z0-9_])/g, "$1<sub>$2</sub>");
+    return html;
+  }
+
   function highlightText(text, query) {
-    const safe = escapeHtml(text);
-    if (!query || query.trim().length < 2) return safe;
+    const rich = formatRichText(text);
+    if (!query || query.trim().length < 2) return rich;
     const escapedQ = query.trim().replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
     const rx = new RegExp(`(${escapedQ})`, "gi");
-    return safe.replace(rx, "<mark>$1</mark>");
+    return rich
+      .split(/(<[^>]+>)/g)
+      .map((seg) => (seg.startsWith("<") ? seg : seg.replace(rx, "<mark>$1</mark>")))
+      .join("");
   }
 
   function shuffleArray(arr) {
@@ -294,7 +308,7 @@
             <div class="hw-callout">
               <h3>${escapeHtml(ch.title)}</h3>
               <ul>
-                ${ch.handwrittenHighlights.map((h) => `<li>${escapeHtml(h)}</li>`).join("")}
+                ${ch.handwrittenHighlights.map((h) => `<li>${formatRichText(h)}</li>`).join("")}
               </ul>
             </div>
           `
@@ -330,7 +344,7 @@
       <div class="hw-callout">
         <h3>Trọng tâm từ Bản viết tay</h3>
         <ul>
-          ${ch.handwrittenHighlights.map((item) => `<li>${escapeHtml(item)}</li>`).join("")}
+          ${ch.handwrittenHighlights.map((item) => `<li>${formatRichText(item)}</li>`).join("")}
         </ul>
       </div>
     `
@@ -342,7 +356,7 @@
           <div>
             <span class="chapter-badge">${escapeHtml(ch.badge)} | ${meta.questionCount} câu trắc nghiệm</span>
             <h2>${escapeHtml(ch.title)}</h2>
-            <p class="muted" style="margin:0">${escapeHtml(ch.overview || "")}</p>
+            <p class="muted" style="margin:0">${formatRichText(ch.overview || "")}</p>
           </div>
           <div class="inline-actions">
             <button type="button" class="secondary-btn small" id="toggleStudiedBtn">
@@ -680,14 +694,14 @@
               ${flagged ? "Đã đánh dấu xem lại" : "Đánh dấu xem lại"}
             </button>
           </div>
-          <p class="q-text">${escapeHtml(item.question)}</p>
+          <p class="q-text">${formatRichText(item.question)}</p>
           <div class="options-list">
             ${item.options
               .map(
                 (opt, optIdx) => `
               <button type="button" class="option-btn ${chosen === optIdx ? "selected" : ""}" data-q="${idx}" data-opt="${optIdx}">
                 <span class="option-letter">${LETTERS[optIdx]}</span>
-                <span>${escapeHtml(opt)}</span>
+                <span>${formatRichText(opt)}</span>
               </button>
             `
               )
@@ -1005,7 +1019,7 @@
                 <span class="source-badge ${item.isHandwritten ? "hw" : ""}">${escapeHtml(item.source)}</span>
               </div>
             </div>
-            <p class="q-text">${escapeHtml(item.question)}</p>
+            <p class="q-text">${formatRichText(item.question)}</p>
             <div>
               ${item.options
                 .map((opt, optIdx) => {
@@ -1022,7 +1036,7 @@
                   }
                   return `
                     <div class="review-opt ${cls}">
-                      <span><strong>${LETTERS[optIdx]}.</strong> ${escapeHtml(opt)}</span>
+                      <span><strong>${LETTERS[optIdx]}.</strong> ${formatRichText(opt)}</span>
                       ${tag ? `<span>${tag}</span>` : ""}
                     </div>
                   `;
@@ -1030,7 +1044,7 @@
                 .join("")}
             </div>
             <div class="explanation-box">
-              <strong>Giải thích:</strong> ${escapeHtml(item.explanation)}
+              <strong>Giải thích:</strong> ${formatRichText(item.explanation)}
             </div>
           </div>
         `;
@@ -1074,7 +1088,7 @@
       const wrongQs = QUESTIONS.filter((q) => state.wrongSet.has(q.id)).slice(0, 12);
       wrongPreview.innerHTML = `
         <ul>
-          ${wrongQs.map((q) => `<li><strong>${q.id}</strong> (${escapeHtml(q.chapter)}): ${escapeHtml(q.question)}</li>`).join("")}
+          ${wrongQs.map((q) => `<li><strong>${q.id}</strong> (${escapeHtml(q.chapter)}): ${formatRichText(q.question)}</li>`).join("")}
         </ul>
         ${state.wrongSet.size > 12 ? `<p class="muted small-text">Và ${state.wrongSet.size - 12} câu khác...</p>` : ""}
       `;
