@@ -2255,5 +2255,289 @@ window.NMCNTT_SUMMARIES = [
         "notes": []
       }
     ]
+  },
+  {
+    "id": "ch11",
+    "order": 11,
+    "title": "Chương 11: Studocu & Bổ sung (Bản gốc chưa cân bằng)",
+    "shortTitle": "Studocu (Bản gốc)",
+    "badge": "Chương 11",
+    "overview": "Bản sao nguyên trạng 330 câu của Chương 10 trước khi cân bằng độ dài đáp án (300 câu Đề ôn Studocu + 30 câu Bổ sung Syllabus giữ nguyên câu chữ dài ban đầu để bro dễ học vẹt vòng đầu hoặc đối chiếu). Khi muốn luyện sát đề thi thật không bị lộ đáp án theo độ dài, bro chuyển sang Chương 10.",
+    "handwrittenHighlights": [
+      "Khác biệt giữa Chương 11 và Chương 10: Chương 11 giữ nguyên bộ đáp án gốc trước khi cân bằng (50.3% câu dài nhất trên 330 câu, riêng 30 câu Bổ sung Syllabus là 93.3%). Chương 10 là bản đã cân bằng độ dài (chỉ 19.1% dài nhất) để bro test phản xạ thật.",
+      "Chống trùng lặp: Chương 11 được bỏ chọn mặc định khi bro bấm Ôn toàn bộ môn, Đề thi thử 45 câu, Chỉ nội dung Bản viết tay hoặc Tổng hợp Đề ôn Studocu. Bro chỉ cần tick chọn riêng Chương 11 hoặc bấm làm trắc nghiệm ngay trong tab học của Chương 11."
+    ],
+    "sections": [
+      {
+        "heading": "1. Tổng quan 3 nguồn đề Studocu & Phân bổ 300 câu",
+        "summary": "Khi chọn riêng Chương 11 để làm trắc nghiệm, hệ thống lấy đúng 330 câu bản gốc chưa cân bằng độ dài (300 câu nguồn Đề ôn Studocu cộng 30 câu Bổ sung Syllabus). Mặc định hệ thống không gộp Chương 11 vào chế độ Ôn toàn bộ môn hay Đề thi thử 45 câu để tránh lặp câu hỏi với Chương 10.",
+        "bullets": [
+          "File 1 (Trắc nghiệm Chương 1 & 2, 44 trang, ~126 câu): Bám sát slide khoảng 95%. Dù tên file chỉ ghi Chương 1 và 2 nhưng thực tế phủ đủ cả 10 chương theo giáo trình FIT-HCMUS.",
+          "File 2 (Ôn tập cuối kỳ năm học 2022, 137 trang, sinh viên 22CLC10): Bám sát slide khoảng 90%, đặc biệt mạnh ở Chương 1 đến Chương 6 và 4 tình huống Đạo đức mẫu; phần HTTT và CNPM hơi mỏng nên web đã bù thêm từ slide và vở viết tay.",
+          "File 3 (Các câu hỏi trắc nghiệm về Máy tính và CNTT, 23 trang, 124 câu): Chỉ lấy các câu đúng chương trình (lịch sử, phần cứng, cơ số, HĐH, mạng, virus, SHTT); đã loại bỏ sạch câu Excel/Word/PowerPoint 2003 lạc đề (câu 86 đến 106 và 119 đến 124)."
+        ],
+        "tables": [
+          {
+            "title": "Phân bổ 300 câu Đề ôn Studocu theo chương",
+            "headers": [
+              "Chương gốc",
+              "Nội dung",
+              "Số câu Studocu"
+            ],
+            "rows": [
+              [
+                "Chương 1",
+                "Tổng quan về Máy tính & CNTT",
+                "60"
+              ],
+              [
+                "Chương 2",
+                "Hệ đếm, Lưu trữ dữ liệu & Số chấm động",
+                "52"
+              ],
+              [
+                "Chương 3",
+                "Thao tác dữ liệu & Kiến trúc máy tính",
+                "38"
+              ],
+              [
+                "Chương 4",
+                "Hệ thống thông tin & Cơ sở dữ liệu",
+                "25"
+              ],
+              [
+                "Chương 5",
+                "Hệ điều hành",
+                "44"
+              ],
+              [
+                "Chương 6",
+                "Mạng máy tính & Internet",
+                "43"
+              ],
+              [
+                "Chương 7",
+                "Công nghệ phần mềm",
+                "15"
+              ],
+              [
+                "Chương 8",
+                "Khoa học máy tính & Trí tuệ nhân tạo",
+                "10"
+              ],
+              [
+                "Chương 9",
+                "Đạo đức nghề nghiệp & Pháp lý CNTT",
+                "13"
+              ],
+              [
+                "Tổng cộng",
+                "Toàn bộ ngân hàng Studocu đã hiệu đính",
+                "300"
+              ]
+            ]
+          }
+        ],
+        "formulas": [],
+        "notes": []
+      },
+      {
+        "heading": "2. Các câu học thuộc kinh điển (Lịch sử, Phần cứng, Hệ đếm & Vole)",
+        "summary": "Gom nhanh những câu tần suất lặp lại cao nhất trong 3 file Studocu để bro rà lại trước giờ thi.",
+        "bullets": [
+          "Lịch sử & nhân vật: Blaise Pascal (máy cộng cơ học Pascaline), Gottfried Leibniz (1671, cộng trừ nhân chia), Charles Babbage (1833, thẻ đục lỗ), John Von Neumann (1945, nguyên lý chương trình lưu trữ trong bộ nhớ).",
+          "Các thế hệ máy tính: 4 thế hệ thực tế (Thế hệ 1 bóng đèn chân không như ENIAC/UNIVAC; Thế hệ 2 đèn bán dẫn Transistor; Thế hệ 3 mạch tích hợp IC như IBM 360; Thế hệ 4 LSI/VLSI và máy tính cá nhân PC). Thế hệ 5 hướng tới AI trong tương lai.",
+          "FIT-HCMUS & đơn vị đo: Khoa CNTT thành lập năm 1995 (tiền thân là Bộ môn KHMT thuộc Khoa Toán), có 6 bộ môn, Cử nhân Tài năng từ 2002. Quy ước Studocu: 1 byte = 8 bit, 1 KB = 1024 byte, 1 word = 16 bit (số nguyên không dấu lớn nhất 65535; 1 byte max 255).",
+          "Mã ký tự & phần cứng: ASCII chuẩn 7-bit có 128 ký tự (công bố lần đầu 1963); Unicode chia 17 miền (planes); UTF-16 dùng tối thiểu 2 byte cho ký tự cơ bản. USB 2.0 tối đa 480 Mbps và hỗ trợ tối đa 127 thiết bị qua hub. Core 2 Duo có 2 nhân.",
+          "Các câu tính nhẩm & HDD hay gặp: 31_10 = 11111_2; 65_10 = 1000001_2; 10101_2 = 21; 1EA_16 = 490; 2BC_16 = 700; 1010.11_2 = 10.75; 21.125_10 = 10101.001_2; 101101_2 + 10001_2 = 62 (hệ 10). Ổ HDD 5400 RPM có thời gian trễ quay trung bình (Average Latency) là 5.56 ms.",
+          "Các lệnh Vole tủ trong Studocu: 30AB ghi R0 vào ô nhớ AB; 2A00 nạp 00 vào RA; 9555 (R5 XOR R5) luôn xóa R5 về 00; A508 xoay phải 8 bit nên giữ nguyên thanh ghi 8-bit; AA05 tương đương xoay trái RA 3 bit; B033 nhảy vô điều kiện tới địa chỉ 33; A502 và A50A cho kết quả giống hệt nhau vì 10 mod 8 = 2."
+        ],
+        "tables": [],
+        "formulas": [
+          "1 word = 16 bit -> Max không dấu = 2^16 - 1 = 65535; 1 byte = 8 bit -> Max không dấu = 255.",
+          "HDD 5400 RPM = 90 vòng/giây -> 1 vòng = 1000 / 90 ≈ 11.11 ms -> Average Latency = nửa vòng ≈ 5.56 ms.",
+          "Lệnh Vole AR0X (thanh ghi 8-bit): xoay trái k bit = xoay phải (8 - k) bit; X1 và X2 cùng dư khi chia cho 8 cho kết quả giống nhau."
+        ],
+        "notes": []
+      },
+      {
+        "heading": "3. Trọng tâm HĐH, Mạng, HTTT, CNPM & AI trong ngân hàng Studocu",
+        "summary": "Tóm gọn các mốc và cặp khái niệm hay bị hỏi phân biệt trong nhóm chương 4 đến chương 8 của đề Studocu.",
+        "bullets": [
+          "Hệ điều hành (44 câu): Thế hệ 2 dùng Batch system (xử lý theo lô); Thế hệ 3 bùng nổ Multiprogramming (đa chương). Kernel thường trú trong RAM, Shell là lớp giao tiếp. Đơn vị lưu trữ là Tập tin; tên thư mục Windows tối đa 255 ký tự, không trùng cùng cấp, không chứa (/ \\ : * ? \" < > |). Câu cũ hỏi RAM tối thiểu Windows Vista: 512 MB.",
+          "Mạng máy tính & Internet (43 câu): Mô hình phổ biến là Client-Server; MAN phạm vi thành phố; Router kết nối khác mạng, Switch giảm va chạm trong LAN, Modem đổi tín hiệu cho Dial-up. Tiền thân Internet là ARPANET; Việt Nam kết nối Internet năm 1997; Ray Tomlinson đề xuất dấu @ trong Email; Tim Berners-Lee tạo WWW năm 1990.",
+          "Giao thức & bảo mật: TCP/IP gồm 4 tầng (gửi: Application, Transport, Network, Link), OSI gồm 7 tầng. IPv4 dài 32 bit, IPv6 dài 128 bit. SMTP gửi mail, POP3/IMAP nhận mail, FTP truyền file, SSH điều khiển từ xa an toàn. Phân biệt Virus, Worm, Trojan, Spyware, Adware, DoS/DDoS, Firewall và mã hóa khóa công khai.",
+          "HTTT & CNPM (40 câu): Phân biệt TPS (giao dịch hàng ngày), MIS (báo cáo định kỳ), DSS (hỗ trợ quyết định kịch bản what-if), ERP (tích hợp CSDL toàn doanh nghiệp), ESS (lãnh đạo cấp cao). Thiết kế mô-đun tốt là Coupling thấp và Cohesion cao. Waterfall không quay lại, Incremental chia nhiều story, Agile/Scrum linh hoạt theo sprint.",
+          "Trí tuệ nhân tạo (10 câu): Phép thử Turing (1950) đánh giá hành vi thông minh của máy giống người; Heuristic là luật kinh nghiệm giúp tìm lời giải nhanh; phân biệt Học có giám sát (có nhãn), Học không giám sát (gom cụm không nhãn) và Học tăng cường (thưởng/phạt)."
+        ],
+        "tables": [],
+        "formulas": [],
+        "notes": []
+      },
+      {
+        "heading": "4. Bốn tình huống Đạo đức mẫu trong Studocu 2022 & Fair Use",
+        "summary": "File Studocu 2022 có 4 case study kinh điển cực hợp để tập áp dụng khung Thuyết Vị lợi 5 bước của thầy.",
+        "bullets": [
+          "Tình huống 1 (Apple và FBI): Xung đột giữa hỗ trợ điều tra tội phạm bạo lực với bảo vệ quyền riêng tư của hàng trăm triệu người dùng iPhone. Kết luận chuẩn: từ chối tạo cửa hậu (backdoor) đại trà là Đúng, vẫn phối hợp cung cấp dữ liệu hợp pháp khi có lệnh tòa.",
+          "Tình huống 2 (Elon Musk vs Mark Zuckerberg về AI): Lợi ích lớn của AI trong y tế, giao thông, năng suất so với rủi ro thất nghiệp, tin giả, vũ khí tự hành, mất kiểm soát. Kết luận: phát triển AI là Đúng nhưng bắt buộc kèm kiểm soát Pháp luật, chuẩn đạo đức và công nghệ an toàn.",
+          "Tình huống 3 (Apple AirTag bị lợi dụng theo dõi): Phân tích trên 3 góc độ (Nhà sản xuất tích hợp cảnh báo chống rình mò; Người dùng đúng mục đích; Người bị hại được bảo vệ đời tư). Công nghệ chỉ Đúng khi hạn chế được hành vi lạm dụng.",
+          "Tình huống 4 (TikTok & thuật toán gợi ý): Phân tích 3 khía cạnh kỹ thuật (giao diện video ngắn, hạ tầng CDN và thu thập hành vi, hệ thống gợi ý ML) rồi xét Lợi (giải trí, sáng tạo, thương mại) và Hại (gây nghiện, tin giả, lộ dữ liệu).",
+          "4 tiêu chí Fair Use (Sử dụng hợp lý): Số lượng trích dẫn (tối ưu nhỏ hơn hoặc bằng 30%), Bản chất tác phẩm (kiến thức phổ thông dễ chấp nhận hơn nghiên cứu chuyên sâu), Mục đích sử dụng (học tập/giảng dạy phi thương mại), và Ảnh hưởng doanh thu tác giả gốc."
+        ],
+        "tables": [],
+        "formulas": [],
+        "notes": []
+      },
+      {
+        "heading": "5. Bảng các lỗi trong đề Studocu cũ đã được hiệu đính sẵn",
+        "summary": "Những điểm từng bị ghi sai hoặc lỗi thời trong file Studocu gốc, web đã sửa lại cho chuẩn để bro không học nhầm.",
+        "bullets": [],
+        "tables": [
+          {
+            "title": "Các lỗi Studocu gốc đã xử lý",
+            "headers": [
+              "Chủ đề",
+              "Lỗi trong file Studocu gốc",
+              "Đáp án chuẩn đã sửa trên web"
+            ],
+            "rows": [
+              [
+                "CNTT VN trước 1975 (Studocu 2022)",
+                "Ghi ngược Miền Nam dùng Minsk-22, Miền Bắc dùng IBM 360",
+                "Miền Nam dùng IBM 360 (Mỹ), Miền Bắc dùng Minsk-22 (Liên Xô)"
+              ],
+              [
+                "Luật SHTT Việt Nam (File 124 câu)",
+                "Đáp án in đậm ghi Tháng 8/2005",
+                "Thông qua ngày 29/11/2005 (Luật số 50/2005/QH11), hiệu lực 01/07/2006"
+              ],
+              [
+                "Cú pháp xoay bit Vole (Studocu ch3)",
+                "Câu gốc chỉ có 3 đáp án A, B, C",
+                "Bổ sung đủ 4 lựa chọn hợp lệ theo đúng khuôn AR0X (A502 và A50A tương đương)"
+              ],
+              [
+                "Đáp án phụ thuộc thứ tự",
+                "Dùng nhiều kiểu 'Cả A và B đều đúng' dễ sai khi đảo đáp án",
+                "Chuyển hết sang nội dung tường minh để trộn A/B/C/D an toàn 100%"
+              ],
+              [
+                "Nội dung ngoài đề cương (File 124 câu)",
+                "Lẫn 27 câu PowerPoint, Word và hàm Excel 2003 (Vlookup, Dcount...)",
+                "Đã lọc bỏ hoàn toàn khỏi ngân hàng trắc nghiệm"
+              ]
+            ]
+          }
+        ],
+        "formulas": [],
+        "notes": []
+      },
+      {
+        "heading": "6. Bổ sung trọng tâm theo Syllabus (Chứng chỉ CNTT, 6 chuyên ngành FIT, Compiler/Interpreter, Bảo mật & Quy chế)",
+        "summary": "30 câu bổ sung lấp kín các ý có ghi thi Final Exam hoặc Quy định chung trong Syllabus CSC00004 (FIT-HCMUS) mà tài liệu Studocu và slide cũ còn thiếu hoặc mỏng.",
+        "bullets": [
+          "CDIO: Chuẩn khung đào tạo quốc tế FIT-HCMUS áp dụng gồm 4 bước Conceive (Hình thành ý tưởng), Design (Thiết kế), Implement (Triển khai), Operate (Vận hành).",
+          "Ngôn ngữ bậc thấp và bậc cao: Phân cấp từ thấp lên cao gồm Ngôn ngữ máy (0/1) -> Hợp ngữ (Assembly, dịch bởi Assembler) -> Ngôn ngữ bậc cao. Compiler dịch toàn bộ mã nguồn sang mã máy trước khi chạy; Interpreter dịch và thực thi từng câu lệnh trực tiếp.",
+          "Kiến trúc & cổng kết nối: Von Neumann Bottleneck là nghẽn băng thông khi lệnh và dữ liệu dùng chung bus CPU-RAM. Ba loại System Bus gồm Data Bus (dữ liệu), Address Bus (địa chỉ), Control Bus (điều khiển). Cổng RJ45 (cáp Ethernet), HDMI (hình + tiếng số), VGA (hình analog cũ).",
+          "HĐH & An toàn mạng: Race Condition xảy ra khi nhiều luồng ghi tài nguyên chung thiếu đồng bộ (ví dụ 2 giao dịch rút tiền cùng lúc). Interrupt để thiết bị chủ động báo CPU thay vì Polling kiểm tra liên tục. HTTPS = HTTP + SSL/TLS. DHCP cấp phát IP động. 127.0.0.1 là Loopback (localhost). Phân biệt Phishing (giả mạo lừa lấy thông tin) và DDoS (làm nghẽn dịch vụ).",
+          "Quy chế Đại học & Doanh nghiệp: Đạo văn (Plagiarism) là sao chép bài viết/mã nguồn không trích dẫn. Theo Syllabus CSC00004 trang 8, gian lận hoặc đạo văn bị 0 điểm toàn môn và chuyển Khoa/Trường xử lý. Tại doanh nghiệp, NDA ràng buộc bảo mật thông tin nội bộ; cấm cài phần mềm lậu hoặc mang dữ liệu nội bộ ra ngoài."
+        ],
+        "tables": [
+          {
+            "title": "Bảng chứng chỉ CNTT phổ biến (Syllabus Bài 11)",
+            "headers": [
+              "Chứng chỉ",
+              "Đơn vị cấp",
+              "Lĩnh vực trọng tâm"
+            ],
+            "rows": [
+              [
+                "CompTIA A+",
+                "CompTIA",
+                "Phần cứng, lắp ráp, cài đặt HĐH và hỗ trợ kỹ thuật IT"
+              ],
+              [
+                "Cisco CCNA",
+                "Cisco",
+                "Mạng doanh nghiệp, định tuyến (routing) và chuyển mạch (switching)"
+              ],
+              [
+                "CompTIA Security+",
+                "CompTIA",
+                "Nền tảng an ninh mạng độc lập nhà cung cấp (vendor-neutral)"
+              ],
+              [
+                "CEH",
+                "EC-Council",
+                "Kiểm thử xâm nhập, đánh giá lỗ hổng (hacker mũ trắng)"
+              ],
+              [
+                "AWS / Azure / Google Cloud",
+                "Amazon / Microsoft / Google",
+                "Điện toán đám mây từ cơ bản đến kiến trúc sư"
+              ],
+              [
+                "PMP",
+                "PMI",
+                "Quản trị dự án (phạm vi, tiến độ, chi phí, rủi ro)"
+              ],
+              [
+                "MOS / IC3",
+                "Microsoft / Certiport",
+                "Tin học văn phòng và kỹ năng máy tính căn bản"
+              ],
+              [
+                "Oracle OCP (Database)",
+                "Oracle",
+                "Quản trị, tối ưu hiệu năng và phát triển CSDL Oracle"
+              ]
+            ]
+          },
+          {
+            "title": "6 mảng chuyên ngành FIT-HCMUS theo Project 1 & 2 trong Syllabus",
+            "headers": [
+              "Nhóm đồ án",
+              "Mã mảng",
+              "Tên chuyên ngành / Trọng tâm"
+            ],
+            "rows": [
+              [
+                "Project 1",
+                "IS",
+                "Hệ thống thông tin: dữ liệu, CSDL và quy trình nghiệp vụ tổ chức"
+              ],
+              [
+                "Project 1",
+                "SE",
+                "Công nghệ phần mềm: quy trình, kỹ thuật xây dựng và bảo trì phần mềm"
+              ],
+              [
+                "Project 1",
+                "N",
+                "Mạng máy tính: truyền dẫn, giao thức, thiết bị mạng và an toàn mạng"
+              ],
+              [
+                "Project 2",
+                "CS",
+                "Khoa học máy tính: thuật toán, tính toán và trí tuệ nhân tạo"
+              ],
+              [
+                "Project 2",
+                "KT",
+                "Công nghệ tri thức: biểu diễn tri thức, khai phá dữ liệu, NLP"
+              ],
+              [
+                "Project 2",
+                "IP",
+                "Xử lý ảnh / Thị giác máy tính: nhận dạng ảnh, video, ảnh y tế"
+              ]
+            ]
+          }
+        ],
+        "formulas": [],
+        "notes": []
+      }
+    ],
+    "audioId": "ch10"
   }
 ];

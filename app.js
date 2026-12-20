@@ -4,6 +4,9 @@
   const CHAPTERS = window.NMCNTT_CHAPTERS || [];
   const SUMMARIES = window.NMCNTT_SUMMARIES || [];
   const QUESTIONS = window.NMCNTT_QUESTIONS || [];
+  const CH11_RAW = window.NMCNTT_CH11_RAW || [];
+  const ALL_QUESTIONS = [...QUESTIONS, ...CH11_RAW];
+  const MAIN_CHAPTER_IDS = CHAPTERS.filter((c) => !c.isRawCh10Clone).map((c) => c.id);
 
   const STORAGE_KEYS = {
     theme: "nmcntt_theme_v1",
@@ -27,7 +30,7 @@
 
     setup: {
       preset: "all", // all | exam45 | handwritten | studocu | wrong | custom
-      selectedChapters: new Set(CHAPTERS.map((c) => c.id)),
+      selectedChapters: new Set(MAIN_CHAPTER_IDS),
       count: 60,
       timerMinutes: 0,
       shuffleQuestions: true,
@@ -125,7 +128,7 @@
   function updateHeaderStats() {
     const hwCount = QUESTIONS.filter((q) => q.isHandwritten).length;
     document.getElementById("headerStats").textContent =
-      `${CHAPTERS.length} chương lý thuyết (Ch10 gồm Studocu & bổ sung Syllabus) | ${QUESTIONS.length} câu trắc nghiệm (${hwCount} câu bám sát bản viết tay)`;
+      `${CHAPTERS.length} chương lý thuyết (Ch10 cân bằng, Ch11 bản gốc) | ${QUESTIONS.length} câu chính (${hwCount} viết tay) + ${CH11_RAW.length} câu Ch11 bản gốc`;
   }
 
   function switchTab(tabName) {
@@ -322,7 +325,7 @@
       `;
       document.getElementById("quizFromHwBtn").addEventListener("click", () => {
         state.setup.preset = "handwritten";
-        state.setup.selectedChapters = new Set(CHAPTERS.map((c) => c.id));
+        state.setup.selectedChapters = new Set(MAIN_CHAPTER_IDS);
         state.setup.count = "all";
         switchTab("quiz");
       });
@@ -337,6 +340,7 @@
 
     const studied = state.studiedSet.has(ch.id);
     const meta = CHAPTERS.find((c) => c.id === ch.id) || { questionCount: 0 };
+    const audioId = ch.audioId || meta.audioId || ch.id;
 
     const hwHtml =
       ch.handwrittenHighlights && ch.handwrittenHighlights.length
@@ -379,8 +383,8 @@
             </div>
           </div>
           <div class="audio-controls-row">
-            <audio id="chapterAudioPlayer" class="audio-player" controls preload="metadata" src="audio/${escapeHtml(ch.id)}.mp3"></audio>
-            <a class="secondary-btn small" href="audio/${escapeHtml(ch.id)}.mp3" download="${escapeHtml(ch.id)}_ly_thuyet.mp3" style="text-decoration:none">
+            <audio id="chapterAudioPlayer" class="audio-player" controls preload="metadata" src="audio/${escapeHtml(audioId)}.mp3"></audio>
+            <a class="secondary-btn small" href="audio/${escapeHtml(audioId)}.mp3" download="${escapeHtml(ch.id)}_ly_thuyet.mp3" style="text-decoration:none">
               Tải MP3
             </a>
           </div>
@@ -459,17 +463,26 @@
   // ================= TAB 2: QUIZ =================
   function getFilteredPool() {
     const preset = state.setup.preset;
+    if (preset === "wrong") {
+      return ALL_QUESTIONS.filter((q) => state.wrongSet.has(q.id));
+    }
+
     let pool = QUESTIONS.filter((q) =>
       state.setup.selectedChapters.has(q.chapter) ||
       (state.setup.selectedChapters.has("ch10") && q.source === "Đề ôn Studocu")
     );
 
+    if (state.setup.selectedChapters.has("ch11") && preset !== "handwritten") {
+      const rawAdd = preset === "studocu"
+        ? CH11_RAW.filter((q) => q.source === "Đề ôn Studocu")
+        : CH11_RAW;
+      pool = pool.concat(rawAdd);
+    }
+
     if (preset === "handwritten") {
       pool = pool.filter((q) => q.isHandwritten);
     } else if (preset === "studocu") {
       pool = pool.filter((q) => q.source === "Đề ôn Studocu");
-    } else if (preset === "wrong") {
-      pool = QUESTIONS.filter((q) => state.wrongSet.has(q.id));
     }
     return pool;
   }
@@ -935,7 +948,7 @@
     if (retryBtn) {
       retryBtn.addEventListener("click", () => {
         const missedIds = new Set(res.items.filter((it) => !it.isCorrect).map((it) => it.id));
-        const originalQuestions = QUESTIONS.filter((q) => missedIds.has(q.id));
+        const originalQuestions = ALL_QUESTIONS.filter((q) => missedIds.has(q.id));
         startNewQuiz(originalQuestions, "Làm lại câu chưa đúng");
       });
     }
@@ -1085,7 +1098,7 @@
     if (!state.wrongSet.size) {
       wrongPreview.innerHTML = `<p class="muted">Hiện chưa có câu sai nào được lưu. Cứ làm bài xong, câu nào nhầm sẽ tự gom vào đây.</p>`;
     } else {
-      const wrongQs = QUESTIONS.filter((q) => state.wrongSet.has(q.id)).slice(0, 12);
+      const wrongQs = ALL_QUESTIONS.filter((q) => state.wrongSet.has(q.id)).slice(0, 12);
       wrongPreview.innerHTML = `
         <ul>
           ${wrongQs.map((q) => `<li><strong>${q.id}</strong> (${escapeHtml(q.chapter)}): ${formatRichText(q.question)}</li>`).join("")}
@@ -1154,15 +1167,15 @@
         const p = btn.dataset.preset;
         state.setup.preset = p;
         if (p === "all") {
-          state.setup.selectedChapters = new Set(CHAPTERS.map((c) => c.id));
+          state.setup.selectedChapters = new Set(MAIN_CHAPTER_IDS);
           state.setup.count = 60;
           state.setup.timerMinutes = 0;
         } else if (p === "exam45") {
-          state.setup.selectedChapters = new Set(CHAPTERS.map((c) => c.id));
+          state.setup.selectedChapters = new Set(MAIN_CHAPTER_IDS);
           state.setup.count = 45;
           state.setup.timerMinutes = 45;
         } else if (p === "handwritten" || p === "studocu") {
-          state.setup.selectedChapters = new Set(CHAPTERS.map((c) => c.id));
+          state.setup.selectedChapters = new Set(MAIN_CHAPTER_IDS);
           state.setup.count = "all";
         } else if (p === "wrong") {
           state.setup.count = "all";
@@ -1172,7 +1185,7 @@
     });
 
     document.getElementById("selectAllChaptersBtn").addEventListener("click", () => {
-      state.setup.selectedChapters = new Set(CHAPTERS.map((c) => c.id));
+      state.setup.selectedChapters = new Set(MAIN_CHAPTER_IDS);
       renderQuizSetup();
     });
     document.getElementById("clearAllChaptersBtn").addEventListener("click", () => {
@@ -1231,7 +1244,7 @@
     });
 
     document.getElementById("drillWrongBtn").addEventListener("click", () => {
-      const qs = QUESTIONS.filter((q) => state.wrongSet.has(q.id));
+      const qs = ALL_QUESTIONS.filter((q) => state.wrongSet.has(q.id));
       if (!qs.length) return;
       switchTab("quiz");
       startNewQuiz(qs, "Ôn lại kho câu sai");

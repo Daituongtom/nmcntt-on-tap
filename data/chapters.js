@@ -99,5 +99,17 @@ window.NMCNTT_CHAPTERS = [
     "questionCount": 330,
     "handwrittenCount": 0,
     "isStudocuBundle": true
+  },
+  {
+    "id": "ch11",
+    "order": 11,
+    "title": "Chương 11: Studocu & Bổ sung (Bản gốc chưa cân bằng)",
+    "shortTitle": "Studocu (Bản gốc)",
+    "badge": "Chương 11",
+    "overview": "Bản sao nguyên trạng 330 câu của Chương 10 trước khi cân bằng độ dài đáp án (300 câu Đề ôn Studocu + 30 câu Bổ sung Syllabus giữ nguyên câu chữ dài ban đầu để bro dễ học vẹt vòng đầu hoặc đối chiếu). Khi muốn luyện sát đề thi thật không bị lộ đáp án theo độ dài, bro chuyển sang Chương 10.",
+    "questionCount": 330,
+    "handwrittenCount": 0,
+    "isRawCh10Clone": true,
+    "audioId": "ch10"
   }
 ];
