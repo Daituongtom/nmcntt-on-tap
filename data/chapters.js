@@ -88,5 +88,16 @@ window.NMCNTT_CHAPTERS = [
     "overview": "Đạo đức nghề nghiệp CNTT cung cấp hệ thống chuẩn mực và quy tắc ứng xử giúp người học và kỹ sư công nghệ phân biệt đúng sai, tôn trọng pháp luật sở hữu trí tuệ và chịu trách nhiệm với xã hội.",
     "questionCount": 30,
     "handwrittenCount": 5
+  },
+  {
+    "id": "ch10",
+    "order": 10,
+    "title": "Chương 10: Tổng hợp Đề ôn Studocu",
+    "shortTitle": "Tổng hợp Studocu",
+    "badge": "Chương 10",
+    "overview": "Chương riêng chuyên gom toàn bộ 300 câu trắc nghiệm đã lọc nhiễu và hiệu đính từ 3 tài liệu ôn tập Studocu (đã loại bỏ các câu Excel, Word, PowerPoint 2003 lạc đề), kèm mẹo nhớ nhanh các câu học thuộc kinh điển, bảng lỗi đã sửa và 4 tình huống đạo đức mẫu.",
+    "questionCount": 300,
+    "handwrittenCount": 0,
+    "isStudocuBundle": true
   }
 ];

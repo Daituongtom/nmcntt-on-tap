@@ -111,7 +111,7 @@
   function updateHeaderStats() {
     const hwCount = QUESTIONS.filter((q) => q.isHandwritten).length;
     document.getElementById("headerStats").textContent =
-      `${CHAPTERS.length} chương lý thuyết | ${QUESTIONS.length} câu trắc nghiệm (${hwCount} câu bám sát bản viết tay)`;
+      `${CHAPTERS.length} chương lý thuyết (có riêng Chương 10 Studocu) | ${QUESTIONS.length} câu trắc nghiệm (${hwCount} câu bám sát bản viết tay)`;
   }
 
   function switchTab(tabName) {
@@ -445,7 +445,10 @@
   // ================= TAB 2: QUIZ =================
   function getFilteredPool() {
     const preset = state.setup.preset;
-    let pool = QUESTIONS.filter((q) => state.setup.selectedChapters.has(q.chapter));
+    let pool = QUESTIONS.filter((q) =>
+      state.setup.selectedChapters.has(q.chapter) ||
+      (state.setup.selectedChapters.has("ch10") && q.source === "Đề ôn Studocu")
+    );
 
     if (preset === "handwritten") {
       pool = pool.filter((q) => q.isHandwritten);
