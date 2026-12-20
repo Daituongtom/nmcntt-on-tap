@@ -21,10 +21,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": true,
     "question": "Năm 1833, Charles Babbage đề xuất máy tính có cơ chế chạy chương trình nạp từ bên ngoài thông qua phương tiện nào?",
     "options": [
-      "Băng từ tính",
+      "Băng từ tính (magnetic tape)",
       "Thẻ đục lỗ (punched card)",
-      "Đĩa quang CD",
-      "Bộ nhớ ROM"
+      "Đĩa quang học lưu trữ (CD)",
+      "Bộ nhớ chỉ đọc ROM bán dẫn"
     ],
     "answer": 1,
     "explanation": "Bản viết tay trang 1 ghi rõ: năm 1833, Charles Babbage đề xuất máy tính chạy chương trình nạp vào thông qua thẻ đục lỗ (punched card)."
@@ -36,10 +36,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": true,
     "question": "Trong bản viết tay bài giảng, 4 cuộc Cách mạng công nghiệp (1.0 đến 4.0) gắn với dấu mốc cốt lõi nào?",
     "options": [
-      "1: Hơi nước/thủy năng; 2: Điện năng; 3: Máy tính và tự động hóa; 4: Trí tuệ nhân tạo và thuật toán thông minh",
-      "1: Điện năng; 2: Hơi nước; 3: Internet vạn vật; 4: Mạng xã hội",
-      "1: Đèn chân không; 2: Transistor; 3: Vi mạch IC; 4: Siêu máy tính",
-      "1: Thẻ đục lỗ; 2: Cơ khí chính xác; 3: Robot sinh học; 4: Điện toán lượng tử"
+      "1: Hơi nước/thủy năng; 2: Điện năng; 3: Máy tính, tự động hóa; 4: Trí tuệ nhân tạo và thuật toán thông minh",
+      "1: Điện năng động lực; 2: Hơi nước; 3: Internet vạn vật kết nối; 4: Mạng xã hội và nền tảng nội dung số",
+      "1: Đèn chân không lớn; 2: Transistor bán dẫn; 3: Vi mạch tích hợp IC; 4: Siêu máy tính và hệ thống mạng lưới",
+      "1: Thẻ đục lỗ cơ học; 2: Cơ khí chính xác; 3: Robot sinh học thông minh; 4: Điện toán lượng tử và cảm biến"
     ],
     "answer": 0,
     "explanation": "CMCN 1 dùng hơi nước/thủy năng (vở ghi thêm động cơ đốt trong), CMCN 2 dùng động cơ điện, CMCN 3 dùng máy tính và tự động hóa, CMCN 4 dùng thuật toán thông minh (AI)."
@@ -66,10 +66,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": true,
     "question": "Theo ghi chú mực đỏ trong bản viết tay, vì sao máy tính phải chia thành hai loại bộ nhớ (Bộ nhớ trong và Bộ nhớ ngoài)?",
     "options": [
-      "Vì một loại bộ nhớ không thể cắm trực tiếp lên bo mạch chủ",
+      "Vì một loại bộ nhớ duy nhất không thể cắm trực tiếp lên chuẩn khe của bo mạch chủ hiện đại",
       "Vì muốn CPU đọc lệnh nhanh cần chất liệu đắt tiền nên tách làm 2 loại để giảm chi phí",
-      "Vì hệ điều hành không cho phép lưu dữ liệu chung với chương trình",
-      "Vì bộ nhớ trong chỉ lưu được hình ảnh còn bộ nhớ ngoài chỉ lưu văn bản"
+      "Vì hệ điều hành không cho phép lưu trữ dữ liệu người dùng chung cùng vùng với mã chương trình",
+      "Vì bộ nhớ trong chỉ lưu hình ảnh còn bộ nhớ ngoài chỉ lưu văn bản và âm thanh"
     ],
     "answer": 1,
     "explanation": "Bản viết tay trang 3 giải thích: muốn CPU đọc lệnh nhanh thì phải dùng chất liệu đắt tiền cho bộ nhớ, do đó máy tính chia làm 2 bộ nhớ (Bộ nhớ trong tốc độ nhanh và Bộ nhớ ngoài lưu trữ lâu dài giá rẻ) để giảm chi phí."
@@ -97,9 +97,9 @@ window.NMCNTT_QUESTIONS = [
     "question": "So với bộ nhớ trong, ưu điểm và nhược điểm chính của bộ nhớ ngoài (External Memory) là gì?",
     "options": [
       "Lưu trữ lớn, độ tin cậy cao, giá rẻ nhưng tốc độ truy cập không cao",
-      "Tốc độ cực nhanh nhưng dung lượng nhỏ và giá thành rất đắt",
-      "Mất dữ liệu khi mất điện nhưng dễ mang theo bên người",
-      "Gắn trực tiếp bên trong nhân CPU nên không thể nâng cấp"
+      "Tốc độ truy cập cực nhanh nhưng dung lượng nhỏ và giá thành rất đắt",
+      "Mất toàn bộ dữ liệu khi ngắt điện nhưng rất nhỏ gọn, dễ mang theo",
+      "Gắn trực tiếp bên trong nhân CPU nên hoàn toàn không thể nâng cấp thêm"
     ],
     "answer": 0,
     "explanation": "Bản viết tay trang 4 và slide 41 nêu rõ: Bộ nhớ ngoài có ưu điểm là lưu trữ lớn, độ tin cậy cao, giá rẻ; nhược điểm là tốc độ truy cập chậm hơn đáng kể."
@@ -111,10 +111,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": true,
     "question": "Theo sơ đồ trong bản viết tay, trình điều khiển thiết bị (Driver) phụ thuộc vào hai yếu tố nào?",
     "options": [
-      "Dung lượng RAM và tốc độ màn hình",
+      "Dung lượng bộ nhớ RAM và tốc độ làm tươi của màn hình",
       "Thiết bị phần cứng nào và hệ điều hành đang chạy là gì",
-      "Ngôn ngữ lập trình và kích thước ổ cứng",
-      "Nhà cung cấp Internet và phần mềm diệt virus"
+      "Ngôn ngữ lập trình ứng dụng và dung lượng của ổ đĩa cứng",
+      "Nhà cung cấp dịch vụ Internet và phần mềm quét virus"
     ],
     "answer": 1,
     "explanation": "Bản viết tay trang 5 ghi nhánh phụ thuộc của Driver gồm 2 câu hỏi: Thiết bị nào? và Hệ điều hành đang chạy? Slide 61 cũng khẳng định mỗi thiết bị có thể có nhiều driver ứng với các hệ điều hành khác nhau."
@@ -126,10 +126,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": true,
     "question": "Theo ghi chú khung đỏ trong bản viết tay, \"Thông tin\" mà CNTT nghiên cứu xử lý được hiểu là gì?",
     "options": [
-      "Chỉ là các văn bản hành chính lưu trên giấy",
+      "Chỉ là các văn bản hành chính được lưu trữ nguyên bản trên giấy và hồ sơ",
       "Tất cả mọi thứ thực tế được số hóa và lưu trữ (Data, Text, Image, Audio, Video)",
-      "Chỉ là mã lệnh máy tính viết bằng hợp ngữ",
-      "Các linh kiện điện tử gắn trên bo mạch chủ"
+      "Chỉ là các đoạn mã lệnh máy tính được viết trực tiếp bằng hợp ngữ và mã máy",
+      "Toàn bộ các linh kiện điện tử và vi mạch bán dẫn gắn trực tiếp trên bo mạch chủ"
     ],
     "answer": 1,
     "explanation": "Bản viết tay trang 5 đánh dấu khung đỏ giải thích Thông tin là tất cả mọi thứ thực tế được số hóa và lưu trữ dưới 5 dạng: Data, Text, Image, Audio, Video."
@@ -141,10 +141,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": true,
     "question": "Trong 7 nhu cầu xử lý thông tin, yếu tố nào được thầy đánh dấu cảnh báo đặc biệt quan trọng trong bản viết tay?",
     "options": [
-      "Thể hiện dữ liệu",
-      "Tìm kiếm dữ liệu",
+      "Thể hiện dữ liệu (Data presentation)",
+      "Tìm kiếm dữ liệu (Data retrieval)",
       "Bảo mật dữ liệu (Data security)",
-      "Truyền dữ liệu"
+      "Truyền dữ liệu (Data transmission)"
     ],
     "answer": 2,
     "explanation": "Bản viết tay trang 6 liệt kê 7 nhu cầu xử lý thông tin (Lưu trữ, Tìm kiếm, Rút trích, Thể hiện, Truyền dữ liệu, Cấp quyền truy cập, Bảo mật) và đánh dấu tam giác cảnh báo đỏ (!) cạnh mục Bảo mật."
@@ -171,10 +171,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": true,
     "question": "Các cột mốc CNTT Việt Nam sau năm 1975 gồm 1988, 1997 và 2002 lần lượt gắn với sự kiện nào?",
     "options": [
-      "1988: Kết nối Internet; 1997: Thành lập VAIP; 2002: Thành lập Viện CNTT",
+      "1988: Kết nối Internet toàn cầu; 1997: Thành lập Hội Tin học VN (VAIP); 2002: Thành lập Viện Công nghệ thông tin",
       "1988: Thành lập Hội Tin học VN (VAIP); 1997: Kết nối Internet toàn cầu; 2002: Thành lập Hiệp hội Phần mềm VN (VINASA)",
-      "1988: Thành lập VINASA; 1997: Thành lập FIT-HCMUS; 2002: Kết nối Internet toàn cầu",
-      "1988: Nhập khẩu IBM 360; 1997: Thành lập VAIP; 2002: Phổ cập Windows"
+      "1988: Thành lập Hiệp hội Phần mềm (VINASA); 1997: Thành lập khoa FIT-HCMUS; 2002: Kết nối Internet toàn cầu",
+      "1988: Nhập khẩu máy tính lớn IBM 360; 1997: Thành lập Hội Tin học VN (VAIP); 2002: Phổ cập hệ điều hành Windows"
     ],
     "answer": 1,
     "explanation": "Theo slide 78 và bản viết tay trang 6: năm 1976 thành lập Viện KH Tính toán & Điều khiển, 1988 thành lập VAIP, 1997 Việt Nam chính thức kết nối Internet toàn cầu và 2002 thành lập VINASA."
@@ -187,9 +187,9 @@ window.NMCNTT_QUESTIONS = [
     "question": "Khoa Công nghệ thông tin Trường ĐH Khoa học Tự nhiên TP.HCM (FIT-HCMUS) thành lập năm nào và có tiền thân từ đâu?",
     "options": [
       "Năm 1995, tiền thân là Bộ môn Khoa học Máy tính thuộc Khoa Toán",
-      "Năm 1988, tiền thân là Trung tâm Máy tính quân đội",
-      "Năm 2002, tiền thân là Khoa Vật lý Tin học",
-      "Năm 1976, tiền thân là Viện Khoa học Tính toán"
+      "Năm 1988, tiền thân là Trung tâm Máy tính trực thuộc khối quân đội",
+      "Năm 2002, tiền thân là Khoa Vật lý Tin học của trường Đại học",
+      "Năm 1976, tiền thân là Viện Khoa học Tính toán và Điều khiển"
     ],
     "answer": 0,
     "explanation": "Theo slide 82 và bản viết tay trang 6: FIT-HCMUS thành lập năm 1995, tiền thân là Bộ môn Khoa học Máy tính thuộc Khoa Toán, và là một trong 7 khoa CNTT trọng điểm của Việt Nam."
@@ -261,10 +261,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Máy tính thế hệ thứ 5 (trong tương lai gần) tập trung phát triển theo hướng công nghệ nào?",
     "options": [
-      "Cơ học chính xác",
+      "Cơ học chính xác và mạch rơ-le điện từ",
       "Trí tuệ nhân tạo (AI) và tính toán song song",
-      "Đèn chân không thu nhỏ",
-      "Thẻ đục lỗ tốc độ cao"
+      "Đèn chân không thu nhỏ và dây dẫn đồng",
+      "Thẻ đục lỗ và băng từ lưu trữ tốc độ cao"
     ],
     "answer": 1,
     "explanation": "Thế hệ 5 hướng tới trí tuệ nhân tạo (AI), giao tiếp trực tiếp với con người bằng ngôn ngữ tự nhiên, học tri thức và bộc lộ cảm xúc."
@@ -306,10 +306,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Hai bộ phận cốt lõi thực hiện điều khiển và tính toán bên trong CPU là gì?",
     "options": [
-      "RAM và ROM",
+      "Bộ nhớ RAM và ROM",
       "ALU và Control Unit (CU)",
-      "Màn hình và Bàn phím",
-      "Đĩa cứng và Bus"
+      "Màn hình và bàn phím nhập",
+      "Ổ đĩa cứng và hệ thống Bus"
     ],
     "answer": 1,
     "explanation": "Control Unit (CU) đảm nhiệm điều khiển hoạt động còn Arithmetic Logic Unit (ALU) thực hiện các phép toán số học và luận lý."
@@ -336,10 +336,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Định luật Moore dự báo điều gì về sự phát triển của phần cứng vi mạch?",
     "options": [
-      "Tốc độ CPU tăng gấp đôi mỗi năm",
+      "Tốc độ xung nhịp CPU tăng gấp đôi sau mỗi năm sử dụng",
       "Số lượng transistor trên vi mạch tăng gấp đôi khoảng mỗi 2 năm",
-      "Giá thành máy tính giảm một nửa mỗi 10 năm",
-      "Dung lượng RAM tăng gấp đôi mỗi 6 tháng"
+      "Giá thành sản xuất máy tính giảm một nửa sau mỗi 10 năm",
+      "Dung lượng bộ nhớ RAM tăng gấp đôi sau mỗi 6 tháng ra mắt"
     ],
     "answer": 1,
     "explanation": "Gordon Moore dự đoán số lượng transistor trên một chip tích hợp sẽ tăng gấp đôi sau khoảng mỗi 2 năm."
@@ -501,10 +501,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Ở thế hệ thứ tư (1970-nay), máy tính điện tử sử dụng linh kiện nào?",
     "options": [
-      "Đèn bán dẫn",
+      "Đèn bán dẫn (transistor) lắp ghép trên bản mạch rời",
       "Mạch tích hợp quy mô lớn (LSI) và rất lớn (VLSI)",
-      "Bóng đèn chân không",
-      "Bản mạch tích hợp IC đơn giản"
+      "Bóng đèn chân không kích thước lớn và dây nối đồng",
+      "Bản mạch tích hợp IC thế hệ đầu quy mô nhỏ"
     ],
     "answer": 1,
     "explanation": "Thế hệ 4 sử dụng mạch tích hợp quy mô lớn (LSI) và quy mô rất lớn (VLSI) tạo nên các bộ vi xử lý hiện đại."
@@ -652,9 +652,9 @@ window.NMCNTT_QUESTIONS = [
     "question": "Đĩa CD và DVD thuộc loại bộ nhớ ngoài nào?",
     "options": [
       "Hệ thống quang học",
-      "Bộ nhớ flash",
-      "Hệ thống từ tính",
-      "Đĩa cứng thể rắn"
+      "Bộ nhớ flash bán dẫn",
+      "Hệ thống đĩa từ tính",
+      "Ổ cứng thể rắn (SSD)"
     ],
     "answer": 0,
     "explanation": "CD (700MB) và DVD (tới 17GB) đọc ghi dữ liệu bằng tia laser nên thuộc hệ thống quang học (Optical system)."
@@ -816,10 +816,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Khi lựa chọn cấu hình lắp ráp máy tính, thành phần nào cần quan tâm đầu tiên để đảm bảo sự tương thích?",
     "options": [
-      "CPU",
-      "RAM",
-      "Mainboard",
-      "Monitor"
+      "CPU (bộ vi xử lý trung tâm)",
+      "RAM (bộ nhớ tạm thời)",
+      "Mainboard (bo mạch chủ)",
+      "Monitor (màn hình hiển thị)"
     ],
     "answer": 2,
     "explanation": "Mainboard (bo mạch chủ) là cầu nối gắn kết tất cả linh kiện (CPU, RAM, ổ cứng, card mở rộng), nên cần chọn Mainboard đầu tiên để xác định chuẩn tương thích."
@@ -876,9 +876,9 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Microsoft Visual Studio thuộc loại phần mềm nào sau đây?",
     "options": [
-      "Phần mềm ứng dụng",
-      "Phần mềm hệ thống",
-      "Phần mềm tiện ích",
+      "Phần mềm ứng dụng cho người dùng",
+      "Phần mềm hệ thống quản trị máy",
+      "Phần mềm tiện ích tối ưu đĩa",
       "Phần mềm hỗ trợ phát triển phần mềm"
     ],
     "answer": 3,
@@ -891,10 +891,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Các thiết bị gia dụng thông minh như máy giặt, máy rửa chén hay máy in sử dụng loại máy tính nào để điều khiển hoạt động?",
     "options": [
-      "Mainframe",
-      "Server",
+      "Mainframe (máy tính lớn)",
+      "Server (máy chủ mạng)",
       "Embedded (máy tính nhúng)",
-      "Supercomputer"
+      "Supercomputer (siêu máy tính)"
     ],
     "answer": 2,
     "explanation": "Máy tính nhúng (Embedded computer) được tích hợp trực tiếp vào bên trong thiết bị chuyên dụng như máy giặt, máy in để điều khiển tự động."
@@ -967,9 +967,9 @@ window.NMCNTT_QUESTIONS = [
     "question": "Trong nghiên cứu khoa học, nghiên cứu cơ bản được hiểu là hoạt động nào?",
     "options": [
       "Chỉ quan sát các quy luật cơ bản của tự nhiên mà không xây dựng lý thuyết",
-      "Phát triển các lý thuyết hiện có nhằm làm cho nó càng gần giống với thế giới tự nhiên",
-      "Đưa ngay các sản phẩm thương mại vào cuộc sống hằng ngày",
-      "Cả ba hoạt động: quan sát tự nhiên, phát triển lý thuyết và thương mại hóa sản phẩm"
+      "Phát triển các lý thuyết hiện có để mô tả càng gần giống thế giới tự nhiên",
+      "Đưa trực tiếp các sản phẩm công nghệ thương mại vào ứng dụng trong đời sống",
+      "Kết hợp cả quan sát tự nhiên, phát triển lý thuyết và thương mại hóa sản phẩm"
     ],
     "answer": 1,
     "explanation": "Theo ngân hàng câu hỏi môn học, nghiên cứu cơ bản tập trung phát triển các lý thuyết hiện có để mô tả sát với thế giới tự nhiên (còn đưa vào cuộc sống là nghiên cứu ứng dụng)."
@@ -1057,9 +1057,9 @@ window.NMCNTT_QUESTIONS = [
     "question": "Công việc chính của Thiết kế viên (Designer) trong dự án phần mềm là gì?",
     "options": [
       "Thiết lập kiến trúc, xác định các thành tố, phác thảo giao diện, dữ liệu và xử lý",
-      "Xây dựng và tích hợp trực tiếp mã nguồn giao diện, dữ liệu, xử lý",
-      "Lập kế hoạch kiểm tra, tạo tình huống kiểm tra và báo cáo lỗi",
-      "Lắp đặt thiết bị phần cứng, hướng dẫn sử dụng và xử lý sự cố"
+      "Xây dựng và tích hợp trực tiếp mã nguồn giao diện, dữ liệu và các khối xử lý",
+      "Lập kế hoạch kiểm tra, xây dựng tình huống kiểm tra và tổng hợp báo cáo lỗi",
+      "Lắp đặt thiết bị phần cứng, hướng dẫn sử dụng phần mềm và hỗ trợ xử lý sự cố"
     ],
     "answer": 0,
     "explanation": "Thiết kế viên chuyển hóa yêu cầu từ phân tích viên thành kiến trúc hệ thống, các thành tố, giao diện, cấu trúc dữ liệu và luồng xử lý."
@@ -1087,9 +1087,9 @@ window.NMCNTT_QUESTIONS = [
     "question": "Thiết kế, lập trình, bảo trì và phát triển các ứng dụng web, duy trì hoạt động trang web là công việc của vị trí nào?",
     "options": [
       "Phát triển ứng dụng web và quản trị website",
-      "Kiến trúc sư và kỹ sư mạng",
-      "Chuyên viên viễn thông",
-      "Quản trị hệ thống mạng và máy tính"
+      "Kiến trúc sư thiết kế và kỹ sư hạ tầng mạng",
+      "Chuyên viên triển khai hệ thống viễn thông",
+      "Quản trị hệ thống mạng và máy tính nội bộ"
     ],
     "answer": 0,
     "explanation": "Đây là mô tả công việc đặc trưng của chuyên viên Phát triển ứng dụng web và quản trị website."
@@ -1101,9 +1101,9 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Năm 1671, Gottfried Leibniz đã cải tiến máy tính cơ học của Pascal để thực hiện được những phép tính nào?",
     "options": [
-      "Chỉ cộng và trừ",
+      "Chỉ cộng và phép trừ",
       "Cộng, trừ, nhân và chia",
-      "Chỉ nhân và chia",
+      "Chỉ nhân và phép chia",
       "Khai căn và tích phân"
     ],
     "answer": 1,
@@ -1147,9 +1147,9 @@ window.NMCNTT_QUESTIONS = [
     "question": "So với ổ cứng HDD thông thường, ổ cứng thể rắn SSD có đặc điểm hiệu năng nào đúng theo bài giảng?",
     "options": [
       "Tốc độ đọc nhanh gấp 3 lần và tốc độ ghi nhanh gấp 1,5 lần, tiêu thụ ít điện",
-      "Tốc độ đọc chậm hơn 2 lần nhưng giá thành rẻ hơn nhiều lần",
-      "Sử dụng đĩa từ quay cơ học nên tiêu thụ nhiều điện năng hơn",
-      "Không thể sử dụng cho các thiết bị di động như Laptop"
+      "Tốc độ đọc chậm hơn 2 lần nhưng giá thành lại rẻ hơn nhiều lần so với HDD",
+      "Sử dụng các phiến đĩa từ quay cơ học bên trong nên tiêu thụ nhiều điện năng hơn",
+      "Hoàn toàn không thể lắp đặt hay sử dụng cho các thiết bị di động như Laptop"
     ],
     "answer": 0,
     "explanation": "Theo slide 46, SSD đọc nhanh gấp 3 lần, ghi nhanh gấp 1,5 lần HDD thường, tiêu thụ điện năng thấp nên rất phù hợp thiết bị di động."
@@ -2376,10 +2376,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": true,
     "question": "Ý tưởng cốt lõi của khái niệm chương trình lưu trữ (Stored Program Concept / Kiến trúc Von Neumann) là gì?",
     "options": [
-      "Chương trình được hàn cứng thành mạch điện và không thể thay đổi",
-      "Chương trình được mã hóa thành mẫu bit và lưu trữ trong bộ nhớ chính để CPU trích xuất và thực thi",
-      "Chương trình chỉ được lưu trong các thanh ghi của ALU",
-      "Dữ liệu lưu trong RAM còn chương trình chỉ được phép chạy từ đĩa cứng"
+      "Chương trình được hàn cứng thành mạch điện vật lý cố định và không thể thay đổi được",
+      "Chương trình được mã hóa thành bit và lưu trong bộ nhớ chính để CPU nạp và thực thi",
+      "Chương trình bắt buộc phải lưu cố định bên trong các thanh ghi số học của khối ALU",
+      "Dữ liệu được lưu trong RAM còn lệnh chương trình chỉ được chạy trực tiếp từ đĩa cứng"
     ],
     "answer": 1,
     "explanation": "Stored Program Concept cho phép mã hóa chương trình thành bit patterns lưu trong Main Memory như dữ liệu, giúp CPU dễ dàng nạp và thay đổi chương trình."
@@ -2391,10 +2391,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": true,
     "question": "Kỹ thuật ép xung (Overclocking) tác động như thế nào đến CPU?",
     "options": [
-      "Giảm xung nhịp để tiết kiệm điện năng tối đa",
-      "Cho phép CPU chạy ở tốc độ cao hơn thông số thiết kế ban đầu nhưng làm CPU nhanh nóng hơn",
-      "Tăng số lượng nhân vật lý bên trong chip CPU",
-      "Tăng dung lượng bộ nhớ chính RAM"
+      "Giảm xung nhịp xuống thấp hơn thiết kế để tiết kiệm điện năng tối đa khi xử lý",
+      "Cho phép CPU chạy nhanh hơn thiết kế ban đầu nhưng đồng thời làm máy nhanh nóng",
+      "Tăng thêm số lượng nhân vật lý bên trong đế chip CPU để xử lý nhiều tiến trình",
+      "Tăng dung lượng bộ nhớ chính RAM nhằm giảm bớt số lần CPU truy cập xuống ổ cứng"
     ],
     "answer": 1,
     "explanation": "Theo bài giảng và vở ghi Trang 14, Overclocking ép chu kỳ chạy nhanh hơn thiết kế gốc của nhà sản xuất, giúp hiệu suất cao hơn nhưng CPU nhanh nóng."
@@ -2422,9 +2422,9 @@ window.NMCNTT_QUESTIONS = [
     "question": "Công nghệ nào tích hợp trên một số CPU để cho phép xử lý nhiều luồng/tiến trình đồng thời nhằm nâng cao hiệu năng CPU?",
     "options": [
       "Hyperthreading (Siêu phân luồng)",
-      "Flat file system",
-      "Memory-mapped I/O",
-      "Circular shift"
+      "Flat file system (Hệ tập tin phẳng)",
+      "Memory-mapped I/O (Ánh xạ I/O)",
+      "Circular shift (Dịch xoay vòng)"
     ],
     "answer": 0,
     "explanation": "Hyperthreading (cùng với Hypertransport) được dùng để tăng khả năng chạy đa luồng và nâng cao hiệu năng xử lý của CPU."
@@ -2436,10 +2436,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": true,
     "question": "Điểm khác biệt nào sau đây là ĐÚNG khi so sánh Thanh ghi (Registers) với Ô nhớ RAM (Memory cells)?",
     "options": [
-      "Thanh ghi được truy cập bằng địa chỉ số từ 00 đến FF, còn ô nhớ truy cập bằng tên chữ cái",
-      "Thanh ghi không có địa chỉ số mà truy cập qua tên định danh (như A, X, R0) và có tốc độ nhanh hơn nhiều so với ô nhớ",
-      "Thanh ghi dùng để lưu trữ lâu dài hàng gigabyte tệp tin",
-      "Ô nhớ RAM nằm bên trong ALU còn thanh ghi nằm trên bo mạch chủ"
+      "Thanh ghi truy cập bằng địa chỉ số 00 đến FF, còn ô nhớ RAM được gọi bằng tên chữ cái",
+      "Thanh ghi truy cập qua tên (A, X, R0) không có địa chỉ số và nhanh hơn ô nhớ RAM",
+      "Thanh ghi dùng để lưu trữ lâu dài hàng gigabyte tệp dữ liệu ngay cả khi đã tắt máy",
+      "Ô nhớ RAM nằm bên trong ALU còn thanh ghi đặt tách rời trên bo mạch chủ"
     ],
     "answer": 1,
     "explanation": "Thanh ghi không có địa chỉ số, được gọi bằng ký hiệu đặc biệt (A, X, R0...), tốc độ nhanh hơn hẳn ô nhớ RAM và dùng cho mục đích chuyên biệt như giữ toán hạng cho ALU."
@@ -2586,10 +2586,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Một lệnh máy (Machine Instruction) thường bao gồm hai phần chính là gì?",
     "options": [
-      "Input và Output",
-      "Op-code và Operand",
-      "Fetch và Execute",
-      "Bit và Byte"
+      "Phần Input và phần Output dữ liệu",
+      "Phần Op-code và phần Operand",
+      "Bước Fetch và bước Execute",
+      "Phần Bit và phần Byte nhớ"
     ],
     "answer": 1,
     "explanation": "Lệnh máy gồm Op-code (mã thao tác, xác định lệnh cần làm gì) và Operand (toán hạng, cung cấp thông tin chi tiết về đối tượng thao tác)."
@@ -2616,10 +2616,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Trong bước Fetch (Nạp lệnh) của chu kỳ máy, chuyện gì xảy ra?",
     "options": [
-      "CPU thực hiện phép tính toán học",
-      "CPU giải mã lệnh để hiểu cần làm gì",
-      "CPU lấy lệnh từ bộ nhớ chính đưa vào thanh ghi IR",
-      "CPU ghi kết quả ra màn hình"
+      "CPU thực hiện phép tính số học trong ALU",
+      "CPU giải mã lệnh để xác định thao tác cần làm",
+      "CPU lấy lệnh từ bộ nhớ chính nạp vào thanh ghi IR",
+      "CPU xuất kết quả xử lý cuối cùng ra màn hình"
     ],
     "answer": 2,
     "explanation": "Ở bước Fetch, CPU đọc lệnh từ địa chỉ mà Program Counter (PC) đang trỏ tới trong bộ nhớ chính, đưa vào Instruction Register (IR) và tăng PC lên."
@@ -2676,10 +2676,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Sự khác biệt giữa phép Logical Shift Right (Dịch phải logic) và Rotate Right (Xoay phải) là gì?",
     "options": [
-      "Dịch phải làm mất bit tràn ra, Xoay phải đưa bit tràn ra quay lại đầu bên kia",
-      "Dịch phải nhanh hơn Xoay phải",
-      "Xoay phải làm mất bit, Dịch phải giữ nguyên bit",
-      "Cả hai phép toán đều chèn bit 0 vào đầu bên trái"
+      "Dịch phải làm mất bit tràn ra, Xoay phải đưa bit tràn quay lại đầu bên kia",
+      "Dịch phải chỉ áp dụng cho số thực, còn Xoay phải chỉ dùng cho số nguyên",
+      "Xoay phải làm mất bit tràn ra, còn Dịch phải giữ nguyên toàn bộ các bit",
+      "Cả hai phép toán đều loại bỏ bit phải cùng và chèn bit 0 vào bên trái"
     ],
     "answer": 0,
     "explanation": "Dịch logic (Shift) làm bit đẩy ra ngoài biến mất và chèn 0 vào chỗ trống. Xoay vòng (Rotate) đưa bit bị đẩy ra vòng lại đầu bên kia nên không mất thông tin."
@@ -2691,10 +2691,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Thuật ngữ DMA (Direct Memory Access) đề cập đến khả năng gì?",
     "options": [
-      "CPU truy cập trực tiếp vào ổ cứng",
-      "Thiết bị ngoại vi (qua bộ điều khiển) truy cập trực tiếp vào RAM mà không cần CPU làm trung gian",
-      "Người dùng truy cập trực tiếp vào nhân hệ điều hành",
-      "Bộ nhớ RAM tự động sao lưu dữ liệu"
+      "CPU đọc ghi trực tiếp vào ổ cứng mà bỏ qua hoàn toàn bộ điều khiển thiết bị",
+      "Thiết bị ngoại vi (qua bộ điều khiển) truy cập thẳng RAM không cần CPU trung gian",
+      "Chương trình ứng dụng truy cập trực tiếp vào nhân hệ điều hành không cần phân quyền",
+      "Bộ nhớ RAM tự động sao lưu toàn bộ dữ liệu sang ổ cứng mỗi khi máy bị mất điện"
     ],
     "answer": 1,
     "explanation": "DMA cho phép Controller của thiết bị chuyển khối dữ liệu trực tiếp giữa thiết bị và RAM sau khi CPU ra lệnh khởi đầu, giúp CPU rảnh tay làm việc khác."
@@ -2706,10 +2706,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Tại sao chuẩn giao tiếp nối tiếp (Serial) như USB, SATA ngày nay lại phổ biến và nhanh hơn giao tiếp song song (Parallel) cũ?",
     "options": [
-      "Vì chuẩn nối tiếp truyền được nhiều bit cùng lúc trên nhiều dây hơn",
-      "Vì ít bị nhiễu xuyên âm (crosstalk) và lệch pha hơn nên đẩy được tần số xung nhịp lên rất cao",
-      "Vì dây cáp của chuẩn nối tiếp to hơn",
-      "Vì chuẩn nối tiếp rẻ tiền hơn dù tốc độ chậm hơn"
+      "Vì chuẩn nối tiếp truyền nhiều bit đồng thời trên nhiều đường dây song song hơn",
+      "Vì ít nhiễu xuyên âm (crosstalk) và lệch pha nên nâng được xung nhịp lên rất cao",
+      "Vì dây cáp nối tiếp có tiết diện lớn hơn nhiều nên tải được tín hiệu điện cao hơn",
+      "Vì chuẩn nối tiếp có giá thành rẻ hơn dù tốc độ truyền thực tế luôn chậm hơn"
     ],
     "answer": 1,
     "explanation": "Giao tiếp song song gặp nhiễu giữa các dây và lệch pha (skew) khi tăng tốc độ. Giao tiếp nối tiếp hiện đại khắc phục được điều này nên đạt tốc độ hàng Gbps."
@@ -2721,9 +2721,9 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Thiết bị phần cứng trung gian nào điều khiển thiết bị ngoại vi vật lý và giao tiếp với bus máy tính (ví dụ: USB controller)?",
     "options": [
-      "Driver",
+      "Device Driver",
       "Controller",
-      "Kernel",
+      "OS Kernel",
       "Compiler"
     ],
     "answer": 1,
@@ -2736,10 +2736,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Kỹ thuật Pipelining (Đường ống) giúp tăng thông lượng xử lý của CPU bằng cách nào?",
     "options": [
-      "Tăng tốc độ xung nhịp lên gấp đôi",
-      "Thực hiện nhiều lệnh cùng một lúc ở các giai đoạn khác nhau (gối đầu)",
-      "Sử dụng nhiều ổ cứng chạy song song",
-      "Bỏ qua bước Decode để tiết kiệm thời gian"
+      "Tăng tốc độ xung nhịp hệ thống lên gấp đôi mức thiết kế gốc",
+      "Thực hiện nhiều lệnh cùng lúc ở các giai đoạn khác nhau (gối đầu)",
+      "Sử dụng nhiều ổ đĩa cứng chạy song song khi nạp chương trình",
+      "Bỏ qua hoàn toàn bước giải mã Decode để rút ngắn thời gian chạy"
     ],
     "answer": 1,
     "explanation": "Pipelining cho phép CPU chồng chéo các bước: trong khi lệnh 1 đang Execute thì lệnh 2 đang Decode và lệnh 3 đang Fetch."
@@ -2886,9 +2886,9 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Tại vị trí nào sau đây, thông tin là sẵn sàng nhất để CPU thao tác trực tiếp?",
     "options": [
-      "Cache memory",
-      "Main memory",
-      "Mass storage",
+      "CPU Cache memory (L1/L2/L3)",
+      "Main memory (bộ nhớ RAM)",
+      "Mass storage (ổ cứng/SSD)",
       "General-purpose registers"
     ],
     "answer": 3,
@@ -3097,9 +3097,9 @@ window.NMCNTT_QUESTIONS = [
     "question": "Thuật ngữ nào chỉ tốc độ khả dụng tối đa để truyền dữ liệu trên một kênh truyền hoặc bus?",
     "options": [
       "Bandwidth (Băng thông)",
-      "Overclocking",
-      "Clock cycle",
-      "Pipelining"
+      "Overclocking (Ép xung)",
+      "Clock cycle (Chu kỳ xung)",
+      "Pipelining (Đường ống)"
     ],
     "answer": 0,
     "explanation": "Bandwidth (Băng thông) là thông số biểu thị tốc độ truyền dữ liệu tối đa của một đường truyền."
@@ -3156,10 +3156,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Kỹ thuật Memory-mapped I/O hoạt động theo nguyên tắc nào?",
     "options": [
-      "Cấp phát riêng tập lệnh phần cứng chỉ dành cho thiết bị ngoại vi và cấm dùng lệnh bộ nhớ",
-      "Gán địa chỉ trong không gian bộ nhớ chính cho các cổng/thanh ghi thiết bị I/O để CPU giao tiếp bằng lệnh đọc/ghi bộ nhớ",
-      "Lưu toàn bộ hệ điều hành lên đĩa cứng thay vì RAM",
-      "Ép CPU chạy ở xung nhịp cao hơn chuẩn nhà sản xuất"
+      "Cấp phát riêng tập lệnh phần cứng cho thiết bị ngoại vi và cấm dùng lệnh đọc/ghi bộ nhớ",
+      "Gán địa chỉ bộ nhớ chính cho thanh ghi thiết bị I/O để CPU dùng lệnh đọc/ghi bộ nhớ",
+      "Lưu toàn bộ nhân hệ điều hành trực tiếp lên đĩa cứng thay vì nạp vào bộ nhớ chính RAM",
+      "Ép bộ xử lý CPU chạy ở xung nhịp cao hơn chuẩn thiết kế của nhà sản xuất"
     ],
     "answer": 1,
     "explanation": "Memory-mapped I/O ánh xạ thanh ghi của bộ điều khiển thiết bị vào không gian địa chỉ bộ nhớ để CPU dùng các lệnh LOAD/STORE thông thường để giao tiếp."
@@ -3171,10 +3171,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Kiến trúc xử lý song song SIMD (Single Instruction, Multiple Data) có đặc điểm gì?",
     "options": [
-      "Một bộ xử lý chạy tuần tự từng lệnh trên một dữ liệu duy nhất",
-      "Nhiều đơn vị xử lý thực thi CÙNG một lệnh/chương trình trên nhiều tập dữ liệu khác nhau tại một thời điểm",
-      "Nhiều bộ xử lý chạy các chương trình hoàn toàn khác nhau trên các dữ liệu khác nhau",
-      "Chỉ có thể dùng cho giao tiếp nối tiếp USB"
+      "Một bộ xử lý duy nhất chỉ thực thi tuần tự từng lệnh trên một luồng dữ liệu riêng",
+      "Nhiều đơn vị xử lý chạy CÙNG một lệnh trên nhiều tập dữ liệu khác nhau cùng lúc",
+      "Nhiều bộ xử lý chạy các chương trình hoàn toàn khác nhau trên từng dữ liệu riêng",
+      "Kiến trúc chỉ hỗ trợ điều khiển truyền dữ liệu nối tiếp qua các cổng ngoại vi USB"
     ],
     "answer": 1,
     "explanation": "SIMD là viết tắt của Single Instruction, Multiple Data: cùng một lệnh/chương trình áp dụng đồng thời lên nhiều dữ liệu khác nhau."
@@ -3186,10 +3186,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": true,
     "question": "Sự khác biệt cốt lõi giữa Database System và Flat File System là gì?",
     "options": [
-      "Flat File System lưu dữ liệu trên đám mây còn Database System chỉ lưu trên đĩa mềm",
-      "Database System có các liên kết nội bộ giúp truy cập thông tin từ nhiều góc nhìn, còn Flat File System là hệ thống tập tin một chiều không liên kết",
-      "Flat File System nhanh hơn và bảo mật hơn Database System trong mọi trường hợp",
-      "Database System không thể lưu trữ dữ liệu dạng bảng"
+      "Flat File System lưu dữ liệu trên đám mây, còn Database System chỉ lưu cục bộ trên đĩa mềm dung lượng nhỏ",
+      "Database System có liên kết nội bộ hỗ trợ truy cập đa chiều, còn Flat File System chỉ có một chiều không liên kết",
+      "Flat File System luôn truy vấn nhanh hơn và có cơ chế bảo mật tốt hơn Database System trong mọi trường hợp",
+      "Database System không thể lưu trữ dữ liệu dạng bảng có dòng cột như các tập tin văn bản thông thường khác"
     ],
     "answer": 1,
     "explanation": "Theo slide 3 và vở ghi Trang 16, Database là tập dữ liệu có liên kết nội bộ (internal links) cho phép truy cập đa chiều; Flat file chỉ trình bày dữ liệu từ một góc nhìn duy nhất."
@@ -3202,9 +3202,9 @@ window.NMCNTT_QUESTIONS = [
     "question": "Trong mô hình kiến trúc ứng dụng có cơ sở dữ liệu (Trang 16), thành phần nào đứng ở giữa kết nối mạng hai chiều với Database Server và phục vụ User?",
     "options": [
       "Application software / Application server",
-      "Flat file system",
-      "Control Unit",
-      "BIOS chip"
+      "Flat file system (Hệ tập tin phẳng)",
+      "Control Unit (Khối điều khiển trong CPU)",
+      "BIOS chip (Vi mạch khởi động phần cứng)"
     ],
     "answer": 0,
     "explanation": "Theo sơ đồ Trang 16: Database Server (quản trị CSDL) <-> (kết nối mạng) <-> Application software <-> User."
@@ -3247,9 +3247,9 @@ window.NMCNTT_QUESTIONS = [
     "question": "Mô hình nào thường được sử dụng ở Bước 1 (Phân tích nghiệp vụ: xác định cần lưu trữ những đối tượng và mối liên hệ nào)?",
     "options": [
       "Entity Relationship Model (ERM)",
-      "Relational Model",
-      "Waterfall Model",
-      "OSI Model"
+      "Relational Database Model",
+      "Waterfall Process Model",
+      "Open Systems Interconnection (OSI)"
     ],
     "answer": 0,
     "explanation": "Bước 1 (Lưu cái gì? Ví dụ SV, GV, dạy-học, điểm) dùng mô hình thực thể kết hợp ERM; Bước 2 (Lưu như thế nào?) dùng Relational Model."
@@ -3276,10 +3276,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": true,
     "question": "Mối quan hệ giữa Hệ thống thông tin (IS) và Công nghệ thông tin (IT) là gì?",
     "options": [
-      "IT bao trùm cả IS và quy trình nghiệp vụ của công ty",
-      "IT là một phần của IS, bao gồm Phần cứng, Phần mềm, Mạng và Cơ sở dữ liệu",
-      "IS và IT là hai hệ thống hoàn toàn tách biệt không liên quan nhau",
-      "IS chỉ gồm máy tính, còn IT bao gồm cả con người và chính sách"
+      "IT bao trùm toàn bộ IS cùng với mọi quy trình nghiệp vụ và chiến lược của doanh nghiệp",
+      "IT là một phần của IS, gồm Phần cứng, Phần mềm, Mạng truyền thông và Cơ sở dữ liệu",
+      "IS và IT là hai hệ thống hoàn toàn tách biệt nhau, không có sự giao thoa hay liên quan",
+      "IS chỉ bao gồm thiết bị máy tính, còn IT bao gồm cả con người, dữ liệu và chính sách"
     ],
     "answer": 1,
     "explanation": "Theo slide 11 và Trang 17: IT (Hardware, Software, Networking, Database) là một trong những thành phần của IS, còn IS bao gồm cả con người và quy trình."
@@ -3291,10 +3291,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": true,
     "question": "Phát biểu nào sau đây ĐÚNG về Paper-based IS và Computer-based IS (CBIS)?",
     "options": [
-      "Về mặt lý thuyết, IS bắt buộc phải có máy tính mới tồn tại được",
-      "Paper-based IS có hàm lượng công nghệ thấp, còn Computer-based IS có hàm lượng công nghệ cao và là trọng tâm ứng dụng hiện nay",
-      "Computer-based IS chỉ dùng sổ sách giấy tờ để lưu trữ dữ liệu",
-      "Paper-based IS xử lý giao dịch tự động nhanh hơn CBIS"
+      "Về mặt lý thuyết, một hệ thống thông tin bắt buộc phải có máy tính điện tử thì mới tồn tại được",
+      "Paper-based IS có hàm lượng công nghệ thấp, còn Computer-based IS công nghệ cao và là trọng tâm hiện nay",
+      "Computer-based IS chỉ dùng sổ sách giấy tờ thủ công để lưu trữ và tra cứu dữ liệu nghiệp vụ hàng ngày",
+      "Paper-based IS có khả năng tự động hóa và xử lý giao dịch quy mô lớn nhanh hơn nhiều so với hệ thống CBIS"
     ],
     "answer": 1,
     "explanation": "Theo Trang 17 và slide 11: về lý thuyết IS có thể chạy trên giấy (Paper-based, công nghệ thấp/lạc hậu), nhưng hiện nay tập trung vào Computer-based IS (CBIS)."
@@ -3306,10 +3306,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": true,
     "question": "Theo bài giảng (Trang 18), người làm phân tích nghiệp vụ (tuyến đầu tiên để lập dữ liệu) cần trang bị những yếu tố nào?",
     "options": [
-      "Chỉ cần biết lắp ráp phần cứng bo mạch chủ",
-      "Kiến thức chuyên ngành (y tế, ngân hàng, giáo dục...), kiến thức CNTT và kỹ năng mềm (Soft skills) để giao tiếp với nhân viên nghiệp vụ",
-      "Chỉ cần thuộc bảng mã lệnh Vole 16-bit",
-      "Không cần hiểu nghiệp vụ của tổ chức"
+      "Chỉ cần thành thạo kỹ thuật lắp ráp phần cứng bo mạch chủ, cài đặt hệ điều hành và sửa lỗi thiết bị ngoại vi",
+      "Kiến thức chuyên ngành, kiến thức CNTT và kỹ năng mềm (Soft skills) để giao tiếp với nhân viên nghiệp vụ",
+      "Chỉ cần ghi nhớ toàn bộ bảng mã lệnh máy Vole 16-bit và cách chuyển đổi số thực dấu phẩy động thủ công",
+      "Chỉ cần lập trình giỏi các thuật toán cấp thấp và hoàn toàn không cần tìm hiểu quy trình nghiệp vụ công ty"
     ],
     "answer": 1,
     "explanation": "Trang 18 ghi rõ: phân tích nghiệp vụ đòi hỏi kiến thức ngành (y, ngân hàng, giáo dục...), kiến thức CNTT và Soft skills tốt vì phải tiếp xúc trực tiếp với nghiệp vụ và nhân viên nghiệp vụ."
@@ -3321,10 +3321,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": true,
     "question": "Theo số liệu phân bổ công việc và chi phí triển khai một hệ thống thông tin mới trong bài giảng (Trang 18), hạng mục nào chiếm tỷ trọng LỚN NHẤT (khoảng 43%)?",
     "options": [
-      "Mua sắm phần cứng và phần mềm",
-      "Phân tích dữ liệu / nghiệp vụ để cải tiến",
-      "Huấn luyện sự thay đổi cho nhân viên",
-      "Chuyển đổi dữ liệu từ hệ thống cũ"
+      "Mua sắm thiết bị phần cứng và bản quyền phần mềm",
+      "Phân tích dữ liệu và nghiệp vụ để cải tiến",
+      "Huấn luyện thích nghi thay đổi cho nhân viên",
+      "Chuyển đổi dữ liệu từ hệ thống cũ sang hệ mới"
     ],
     "answer": 1,
     "explanation": "Theo vở ghi Trang 18: Phân tích dữ liệu/nghiệp vụ để cải tiến chiếm 43%, lớn hơn nhiều so với phần cứng/phần mềm (12-15%), huấn luyện (15%) và chuyển đổi dữ liệu (15%)."
@@ -3366,10 +3366,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Sự khác biệt cơ bản giữa Dữ liệu (Data) và Thông tin (Information) là gì?",
     "options": [
-      "Dữ liệu là thông tin đã qua xử lý",
-      "Thông tin là dữ liệu thô chưa có ý nghĩa",
-      "Dữ liệu là các sự kiện thô, còn Thông tin là dữ liệu đã được xử lý để mang lại ý nghĩa",
-      "Hai thuật ngữ này có nghĩa hoàn toàn giống nhau và luôn thay thế cho nhau được"
+      "Dữ liệu là các thông tin đã được xử lý, phân tích và tổng hợp thành báo cáo rõ ràng",
+      "Thông tin là các sự kiện thô ban đầu chưa được sắp xếp hay gắn vào bất kỳ ngữ cảnh nào",
+      "Dữ liệu là các sự kiện thô, còn Thông tin là dữ liệu đã xử lý để mang lại ý nghĩa",
+      "Hai thuật ngữ có ý nghĩa hoàn toàn tương đương và luôn thay thế cho nhau được"
     ],
     "answer": 2,
     "explanation": "Data là dòng sự kiện thô chưa xử lý (ví dụ con số 37.5). Khi đặt vào ngữ cảnh và xử lý thành dạng có ý nghĩa (nhiệt độ cơ thể là 37.5 độ C), nó trở thành Information."
@@ -3411,10 +3411,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Hệ thống DSS (Decision Support System) được thiết kế để hỗ trợ ai và làm gì?",
     "options": [
-      "Hỗ trợ nhân viên thu ngân in hóa đơn bán lẻ",
-      "Hỗ trợ quản lý cấp trung/cao giải quyết các vấn đề bán cấu trúc hoặc không có cấu trúc (phân tích What-if)",
-      "Chỉ dùng để lưu trữ bản sao dự phòng hàng đêm",
-      "Hỗ trợ khách hàng quét mã QR thanh toán tại quầy"
+      "Hỗ trợ nhân viên thu ngân xử lý giao dịch bán lẻ và in hóa đơn hàng ngày tại quầy",
+      "Hỗ trợ quản lý giải quyết bài toán bán cấu trúc hoặc phi cấu trúc (phân tích What-if)",
+      "Chuyên dùng để tự động sao lưu dữ liệu dự phòng định kỳ vào ban đêm trên máy chủ",
+      "Hỗ trợ khách hàng tự quét mã QR thanh toán và tra cứu giá sản phẩm tại siêu thị"
     ],
     "answer": 1,
     "explanation": "DSS giúp trả lời các câu hỏi giả định 'Nếu... thì...' (What-if analysis) để hỗ trợ ra quyết định quản lý phức tạp."
@@ -3442,9 +3442,9 @@ window.NMCNTT_QUESTIONS = [
     "question": "Hệ thống MIS (Management Information System) chủ yếu cung cấp loại thông tin gì?",
     "options": [
       "Các báo cáo tóm tắt định kỳ (tuần/tháng) dựa trên dữ liệu tổng hợp từ TPS",
-      "Các dự báo chiến lược vĩ mô dài hạn 10 năm không dựa vào dữ liệu nội bộ",
-      "Dữ liệu giao dịch thô từng giây chưa tổng hợp",
-      "Thông tin mật khẩu cá nhân của nhân viên"
+      "Các dự báo chiến lược vĩ mô dài hạn 10 năm không sử dụng dữ liệu nội bộ",
+      "Các dữ liệu giao dịch thô phát sinh theo từng giây và chưa qua xử lý tổng hợp",
+      "Các thông tin định danh và mật khẩu đăng nhập cá nhân của toàn bộ nhân viên"
     ],
     "answer": 0,
     "explanation": "MIS lấy dữ liệu từ TPS để tạo các báo cáo quản lý chuẩn hóa theo định kỳ (ví dụ báo cáo doanh thu tháng) giúp nhà quản lý giám sát hoạt động."
@@ -3456,10 +3456,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Trong mô hình cơ sở dữ liệu quan hệ, một Record (Bản ghi / Tuple / Dòng) tương ứng với cái gì?",
     "options": [
-      "Một thuộc tính của đối tượng (ví dụ: Họ tên)",
+      "Một thuộc tính riêng lẻ của đối tượng (ví dụ: Họ tên)",
       "Một đối tượng cụ thể (ví dụ: Sinh viên Nguyễn Văn A)",
-      "Toàn bộ bảng dữ liệu",
-      "Một tập tin văn bản thô"
+      "Toàn bộ một bảng dữ liệu hoàn chỉnh gồm nhiều cột, dòng",
+      "Một tập tin văn bản thô chưa có cấu trúc bảng dữ liệu"
     ],
     "answer": 1,
     "explanation": "Một Record (dòng/bộ) chứa đầy đủ thông tin về một thực thể/đối tượng cụ thể, còn mỗi Column (cột/trường) lưu một thuộc tính (Attribute)."
@@ -3486,10 +3486,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Phần mềm nào đóng vai trò trung gian cho phép người dùng tạo, truy xuất và quản lý cơ sở dữ liệu (ví dụ: MySQL, SQL Server)?",
     "options": [
-      "OS (Operating System)",
+      "OS (Operating System / Hệ điều hành)",
       "DBMS (Database Management System)",
-      "Spreadsheet (Excel)",
-      "Web Browser"
+      "Spreadsheet (Bảng tính như Excel)",
+      "Web Browser (Trình duyệt mạng)"
     ],
     "answer": 1,
     "explanation": "DBMS (Hệ quản trị cơ sở dữ liệu) là phần mềm chuyên dụng dùng để xây dựng, quản trị và truy vấn CSDL."
@@ -3502,9 +3502,9 @@ window.NMCNTT_QUESTIONS = [
     "question": "Thứ tự nào sau đây là đúng trong hệ thống phân cấp dữ liệu từ nhỏ đến lớn?",
     "options": [
       "Bit -> Byte -> Field -> Record -> File -> Database",
-      "Bit -> Field -> Byte -> Record -> Database",
-      "Byte -> Bit -> Record -> Field -> Database",
-      "Database -> File -> Record -> Field -> Bit"
+      "Bit -> Field -> Byte -> Record -> File -> Database",
+      "Byte -> Bit -> Record -> Field -> File -> Database",
+      "Database -> File -> Record -> Field -> Byte -> Bit"
     ],
     "answer": 0,
     "explanation": "Phân cấp dữ liệu tăng dần từ Bit (nhỏ nhất) -> Byte (ký tự) -> Field (trường/cột) -> Record (bản ghi/dòng) -> File (bảng) -> Database (CSDL)."
@@ -3531,10 +3531,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Trong giai đoạn Analysis (Phân tích), mục tiêu chính là gì?",
     "options": [
-      "Viết mã nguồn (Coding) cho phần mềm",
+      "Viết mã nguồn (Coding) và kiểm thử trực tiếp các hàm chức năng phần mềm",
       "Xác định hệ thống CẦN LÀM GÌ (What) để đáp ứng nhu cầu người dùng",
-      "Thiết kế giao diện đồ họa chi tiết cho ứng dụng",
-      "Lắp đặt phần cứng máy chủ tại phòng server"
+      "Thiết kế giao diện đồ họa chi tiết và bố cục màn hình cho ứng dụng",
+      "Lắp đặt phần cứng máy chủ và kéo đường cáp mạng nội bộ tại phòng server"
     ],
     "answer": 1,
     "explanation": "Phân tích tập trung vào câu hỏi 'What' (yêu cầu nghiệp vụ cần đáp ứng), còn giai đoạn Thiết kế mới tập trung vào 'How' (cách thức kỹ thuật)."
@@ -3546,10 +3546,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Công việc chính của một Systems Analyst / Business Analyst (Phân tích viên hệ thống/nghiệp vụ) là gì?",
     "options": [
-      "Chuyên sửa chữa linh kiện phần cứng máy tính",
-      "Chỉ viết mã lệnh cấp thấp cho CPU",
-      "Làm cầu nối giữa người dùng/khách hàng nghiệp vụ và đội ngũ kỹ thuật để xác định yêu cầu hệ thống",
-      "Chỉ phụ trách dọn dẹp dữ liệu rác"
+      "Chuyên sửa chữa, thay thế linh kiện phần cứng máy tính và bảo trì hệ thống mạng nội bộ",
+      "Chỉ viết mã lệnh hợp ngữ cấp thấp để điều khiển trực tiếp thanh ghi bên trong CPU",
+      "Làm cầu nối giữa người dùng nghiệp vụ và đội kỹ thuật để xác định yêu cầu hệ thống",
+      "Chỉ phụ trách rà soát, xóa bỏ dữ liệu rác và sao lưu tập tin trên máy tính cá nhân"
     ],
     "answer": 2,
     "explanation": "Phân tích viên làm việc trực tiếp với nhân viên nghiệp vụ/khách hàng để hiểu quy trình và yêu cầu, rồi đặc tả lại cho đội ngũ kỹ thuật phát triển."
@@ -3577,9 +3577,9 @@ window.NMCNTT_QUESTIONS = [
     "question": "Tập hợp đầy đủ 6 thành phần nguồn lực cấu thành một Hệ thống thông tin (IS) theo slide bài giảng gồm những gì?",
     "options": [
       "Con người, Phần cứng, Phần mềm, Mạng truyền thông, Tài nguyên dữ liệu, Chính sách và quy trình",
-      "CPU, RAM, Ổ cứng, Màn hình, Bàn phím, Chuột",
-      "Chỉ gồm Phần cứng và Phần mềm",
-      "Chỉ gồm Dữ liệu, Hệ điều hành và Ngôn ngữ máy"
+      "Bộ xử lý CPU, Bộ nhớ RAM, Ổ cứng lưu trữ, Màn hình hiển thị, Bàn phím và Chuột máy tính",
+      "Phần cứng máy tính, Hệ điều hành, Ứng dụng văn phòng, Trình duyệt web, Mạng LAN và Cáp quang",
+      "Tài nguyên dữ liệu, Hệ điều hành, Ngôn ngữ lập trình, Trình biên dịch, Mã nguồn và Tệp tin"
     ],
     "answer": 0,
     "explanation": "Slide 8 liệt kê 6 thành phần của IS: People, Hardware, Software, Communications networks, Data resources, Policies and procedures."
@@ -3591,10 +3591,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Khái niệm Tri thức (Knowledge) khác với Dữ liệu và Thông tin ở điểm nào?",
     "options": [
-      "Tri thức là các con số thô chưa qua bất kỳ xử lý nào",
+      "Tri thức là các con số và ký tự thô ban đầu chưa qua bất kỳ bước xử lý nào cả",
       "Tri thức là thông tin được tích lũy thông qua quá trình học tập và trải nghiệm",
-      "Tri thức luôn nhỏ hơn 1 byte",
-      "Tri thức đồng nghĩa hoàn toàn với dữ liệu thô"
+      "Tri thức là đơn vị lưu trữ nhỏ nhất trong máy tính và có kích thước dưới 1 byte",
+      "Tri thức có ý nghĩa hoàn toàn đồng nhất với dữ liệu thô và không cần ngữ cảnh"
     ],
     "answer": 1,
     "explanation": "Theo tài liệu studocu3/ch_09: Data là đầu vào thô, Information là dữ liệu đã xử lý có ý nghĩa, còn Knowledge là thông tin tích lũy từ học tập và trải nghiệm."
@@ -3606,10 +3606,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Ví dụ nào sau đây thể hiện rõ nhất khái niệm Thông tin (Information) thay vì chỉ là dữ liệu thô rời rạc hay tên trường dữ liệu?",
     "options": [
-      "Con số đơn lẻ 8.5 đứng một mình không kèm chú thích",
-      "Tên cột 'Điểm trung bình'",
-      "Bảng điểm tổng kết: Sinh viên Nguyễn Văn B đạt điểm trung bình học kỳ là 8.5 (Xếp loại Giỏi)",
-      "Ký tự đơn lẻ 'B'"
+      "Con số thực đơn lẻ 8.5 đứng tách biệt một mình và không kèm theo bất kỳ chú thích nào",
+      "Tên tiêu đề cột 'Điểm trung bình' trong một biểu mẫu trống chưa hề có dữ liệu nhập vào",
+      "Bảng điểm tổng kết: Sinh viên Nguyễn Văn B đạt điểm trung bình học kỳ 8.5 (Xếp loại Giỏi)",
+      "Ký tự đơn lẻ 'B' nằm trong danh sách các chữ cái ngẫu nhiên chưa được ghép thành từ"
     ],
     "answer": 2,
     "explanation": "Thông tin là dữ liệu đã được xử lý và đặt trong ngữ cảnh cụ thể mang lại ý nghĩa cho người đọc/ra quyết định."
@@ -3621,10 +3621,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Quy trình nghiệp vụ (Business Process) được định nghĩa như thế nào?",
     "options": [
-      "Một tập hợp phần cứng máy chủ kết nối mạng LAN",
-      "Một chuỗi các hoạt động/công việc theo thứ tự nhất định được tổ chức và phối hợp để tạo ra sản phẩm/dịch vụ hoặc đạt mục tiêu kinh doanh",
-      "Một bảng danh sách địa chỉ IP của công ty",
-      "Một lệnh máy 16-bit dùng để cộng hai số bù 2"
+      "Một tập hợp thiết bị phần cứng máy chủ và bộ định tuyến kết nối chung trong mạng nội bộ LAN của công ty",
+      "Một chuỗi hoạt động theo thứ tự được phối hợp để tạo ra sản phẩm, dịch vụ hoặc đạt mục tiêu kinh doanh",
+      "Một bảng danh sách liệt kê toàn bộ địa chỉ IP tĩnh và tên miền nội bộ được cấp phát cho nhân viên",
+      "Một câu lệnh máy 16-bit chuyên dụng trong kiến trúc CPU dùng để thực hiện phép cộng hai số nguyên bù 2"
     ],
     "answer": 1,
     "explanation": "Business Process là tập hợp các hoạt động có thứ tự nhằm tạo ra sản phẩm/dịch vụ có giá trị, thường được minh họa bằng Flowchart."
@@ -3651,10 +3651,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Các thành phần điển hình của một Hệ thống hỗ trợ ra quyết định (DSS) theo tài liệu gồm những gì?",
     "options": [
-      "Model base (Cơ sở mô hình), Database (CSDL), User Interface (Giao diện người dùng) và Dialogue manager",
-      "ALU, Control Unit, Registers và System Bus",
-      "VGA, DVI, HDMI và USB hub",
-      "Chỉ gồm một bảng tính giấy"
+      "Model base (Cơ sở mô hình), Database (CSDL), User Interface (Giao diện) và Dialogue manager",
+      "ALU (Khối số học logic), Control Unit (Điều khiển), Registers (Thanh ghi) và System Bus",
+      "Cổng VGA (Analog), DVI (Hình ảnh số), HDMI (Âm thanh/hình ảnh) và bộ chia cổng USB hub",
+      "Chỉ gồm một bảng tính giấy thủ công kèm theo sổ ghi chép doanh thu định kỳ của cửa hàng"
     ],
     "answer": 0,
     "explanation": "Theo tài liệu studocu3/ch_09, DSS gồm Cơ sở mô hình (Model base), Cơ sở dữ liệu (Database), Giao diện người dùng (User Interface) và Dialogue manager."
@@ -3669,7 +3669,7 @@ window.NMCNTT_QUESTIONS = [
       "TPS (Transaction Processing System)",
       "ESS (Executive Support System)",
       "KMS (Knowledge Management System)",
-      "Expert System"
+      "KBES (Knowledge-Based Expert System)"
     ],
     "answer": 0,
     "explanation": "Việc ghi nhận hóa đơn bán hàng hàng ngày với tần suất cao ở quầy thu ngân là chức năng cốt lõi của hệ thống xử lý giao dịch TPS."
@@ -3742,9 +3742,9 @@ window.NMCNTT_QUESTIONS = [
     "question": "Trong bảng quan hệ SINH_VIEN(MaSV, HoTen, NgaySinh, MaLop) và LOP(MaLop, TenLop), thuộc tính MaLop trong bảng SINH_VIEN đóng vai trò gì để liên kết sang bảng LOP?",
     "options": [
       "Foreign Key (Khóa ngoại)",
-      "Flat File Link",
-      "Data Bus",
-      "Feedback Mechanism"
+      "Flat File Link (Tệp phẳng)",
+      "Data Bus (Bus truyền dữ liệu)",
+      "Feedback (Cơ chế phản hồi)"
     ],
     "answer": 0,
     "explanation": "Khóa ngoại (Foreign Key) là trường trong bảng này tham chiếu tới Khóa chính (Primary Key) của bảng khác để tạo mối liên kết dữ liệu."
@@ -3786,8 +3786,8 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": true,
     "question": "Trong phân lớp hệ thống máy tính, hệ điều hành nằm ở vị trí nào?",
     "options": [
-      "Thuộc lớp dưới cùng, nằm bên dưới lớp phần cứng",
-      "Thuộc lớp trên cùng, nằm phía trên lớp ứng dụng và người dùng",
+      "Thuộc lớp dưới cùng, nằm bên dưới lớp phần cứng vật lý",
+      "Thuộc lớp trên cùng, nằm phía trên cả ứng dụng và người dùng",
       "Nằm giữa lớp phần cứng và lớp chương trình ứng dụng hoặc người dùng",
       "Nằm song song bên ngoài phần cứng và không tương tác với phần mềm"
     ],
@@ -3801,10 +3801,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": true,
     "question": "Trong lịch sử phát triển HĐH, kỹ thuật \"Xử lý theo lô\" (Batch Processing) có đặc điểm gì?",
     "options": [
-      "Người dùng tương tác trực tiếp với máy tính qua màn hình và chuột",
-      "Nhiều công việc (Jobs) được gom lại và thực thi tuần tự từng chương trình, không có tương tác người dùng khi chạy",
-      "Cho phép nhiều người dùng chia sẻ từng lát cắt thời gian CPU cùng lúc",
-      "Sử dụng giao diện đồ họa cửa sổ đa phương tiện"
+      "Người dùng tương tác trực tiếp với máy tính qua màn hình đồ họa, bàn phím và chuột trong lúc chạy",
+      "Nhiều công việc được gom lại và thực thi tuần tự từng chương trình, không có tương tác khi chạy",
+      "Cho phép nhiều người dùng chia sẻ từng lát cắt thời gian CPU luân phiên cùng lúc trên một hệ thống",
+      "Sử dụng giao diện đồ họa cửa sổ đa phương tiện hỗ trợ thao tác kéo thả trực quan bằng con trỏ chuột"
     ],
     "answer": 1,
     "explanation": "Batch Processing cấp CPU cho từng chương trình chạy tuần tự hết lượt rồi mới chuyển sang chương trình khác, người dùng không tương tác trực tiếp trong lúc chạy."
@@ -3831,10 +3831,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": true,
     "question": "Hạn chế tiềm ẩn của hệ điều hành đa chương (Multiprogramming) so với chia sẻ thời gian là gì?",
     "options": [
-      "Không thể nạp nhiều hơn một chương trình vào bộ nhớ chính",
-      "Không hỗ trợ bất kỳ thiết bị nhập xuất nào",
-      "Một chương trình khác có thể phải chờ đợi vô hạn nếu chương trình đang giữ CPU không tự nhả CPU",
-      "Không cho phép sử dụng thiết bị lưu trữ ngoài"
+      "Không thể nạp đồng thời nhiều hơn một chương trình vào không gian bộ nhớ chính RAM",
+      "Không hỗ trợ kết nối hoặc điều khiển bất kỳ thiết bị nhập xuất ngoại vi nào trên máy",
+      "Một chương trình có thể chờ vô hạn nếu chương trình đang giữ CPU không tự nhả CPU",
+      "Không cho phép hệ thống sử dụng thiết bị lưu trữ ngoài như ổ đĩa cứng hay băng từ"
     ],
     "answer": 2,
     "explanation": "HĐH đa chương không ép buộc thu hồi CPU mà phải đợi chương trình tự rời bỏ CPU (khi chờ I/O hoặc kết thúc), do đó có nguy cơ khiến chương trình khác chờ vô hạn."
@@ -3846,10 +3846,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": true,
     "question": "Chương trình khởi động (Boot loader) được lưu ở đâu và thực hiện nhiệm vụ gì?",
     "options": [
-      "Lưu sẵn trong ROM; chạy khi có nguồn để chuyển hệ điều hành từ bộ nhớ ngoài vào RAM và trao quyền điều khiển",
-      "Lưu trên ổ đĩa quang; dùng để cài đặt mới phần mềm diệt virus",
-      "Lưu trong thanh ghi CPU; dùng để định tuyến gói tin mạng Internet",
-      "Lưu trong tệp hoán đổi; dùng để xóa toàn bộ dữ liệu người dùng"
+      "Lưu trong ROM; nạp hệ điều hành từ bộ nhớ ngoài vào RAM rồi trao quyền điều khiển",
+      "Lưu trên ổ đĩa quang; chạy khi mở trình duyệt để cài mới phần mềm diệt virus",
+      "Lưu trong thanh ghi CPU; hoạt động liên tục để định tuyến các gói tin mạng Internet",
+      "Lưu trong tệp hoán đổi; khởi chạy khi tắt máy để xóa sạch toàn bộ dữ liệu người dùng"
     ],
     "answer": 0,
     "explanation": "Theo bản viết tay (Trang 26) và slide (Trang 35), Boot loader nằm trong ROM, nạp HĐH từ mass storage vào main memory (RAM) và nhảy tới vùng nhớ của HĐH."
@@ -3861,10 +3861,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": true,
     "question": "Sự khác biệt giữa Khởi động lạnh (Cold boot) và Khởi động nóng (Warm boot) là gì?",
     "options": [
-      "Cold boot chỉ chạy trên Linux, còn Warm boot chỉ chạy trên Windows",
-      "Cold boot không cần kiểm tra BIOS, còn Warm boot bắt buộc tháo nguồn điện",
-      "Cold boot là bật máy khi máy đang tắt nguồn; Warm boot là khởi động lại máy khi máy đang bật",
-      "Cold boot nạp ứng dụng vào ROM, còn Warm boot xóa sạch ổ cứng"
+      "Cold boot chỉ chạy trên nền tảng Linux, còn Warm boot chỉ chạy trên hệ điều hành Windows",
+      "Cold boot bỏ qua bước kiểm tra BIOS, còn Warm boot bắt buộc phải rút hẳn phích nguồn điện",
+      "Cold boot là bật máy từ trạng thái tắt nguồn; Warm boot là khởi động lại khi máy đang bật",
+      "Cold boot nạp ứng dụng người dùng vào ROM, còn Warm boot tự động định dạng sạch ổ đĩa cứng"
     ],
     "answer": 2,
     "explanation": "Cold boot là khởi động máy từ trạng thái tắt nguồn hoàn toàn; Warm boot là khởi động lại (restart) một máy tính đang hoạt động."
@@ -3876,10 +3876,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": true,
     "question": "Trong quy trình 6 bước khởi động máy tính (Booting Process), Bước 1 thực hiện công việc gì?",
     "options": [
-      "Kích hoạt BIOS (chương trình mô tả thiết bị nội bộ trên ROM) và chương trình Setup",
-      "Xác thực tên đăng nhập và mật khẩu người dùng",
-      "Nạp phần mềm diệt virus và điều khiển âm lượng loa",
-      "Kiểm tra cơ sở dữ liệu Registry để phát hiện thiết bị Plug-and-Play"
+      "Kích hoạt chương trình BIOS lưu trên ROM cùng trình thiết lập cấu hình Setup",
+      "Kiểm tra và xác thực tên đăng nhập cùng mật khẩu tài khoản của người dùng cuối",
+      "Nạp phần mềm diệt virus chạy nền và khởi tạo trình điều khiển âm lượng cho loa",
+      "Quét cơ sở dữ liệu Registry để phát hiện và cấu hình các thiết bị Plug-and-Play"
     ],
     "answer": 0,
     "explanation": "6 bước khởi động gồm: (1) Kích hoạt BIOS & Setup, (2) Chạy POST, (3) Tải Kernel HĐH vào RAM, (4) Cấu hình hệ thống/Registry/Driver, (5) Tải tiện ích hệ thống, (6) Xác thực người dùng."
@@ -3891,10 +3891,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Hệ điều hành (OS) được định nghĩa chính xác nhất là gì?",
     "options": [
-      "Phần mềm ứng dụng giúp người dùng soạn thảo văn bản",
+      "Phần mềm ứng dụng chuyên dùng giúp người dùng soạn thảo, trình chiếu và xử lý văn bản hằng ngày",
       "Phần mềm hệ thống đóng vai trò trung gian giữa phần cứng và người dùng hoặc ứng dụng",
-      "Thiết bị phần cứng điều khiển trực tiếp hoạt động của CPU",
-      "Ngôn ngữ lập trình cấp thấp dùng để viết trình điều khiển"
+      "Thiết bị phần cứng đảm nhận việc điều khiển trực tiếp mọi hoạt động tính toán của CPU và RAM",
+      "Ngôn ngữ lập trình cấp thấp dùng để viết trình điều khiển và biên dịch trực tiếp mã máy"
     ],
     "answer": 1,
     "explanation": "Hệ điều hành là phần mềm hệ thống nằm giữa phần cứng và ứng dụng/người dùng, giúp quản lý tài nguyên phần cứng và cung cấp giao diện máy ảo dễ sử dụng, an toàn."
@@ -3906,10 +3906,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Phát biểu nào dưới đây KHÔNG ĐÚNG về Hệ điều hành?",
     "options": [
-      "Hệ điều hành quản lý và điều phối các tài nguyên phần cứng máy tính",
-      "Hệ điều hành trực tiếp điều khiển chi tiết mọi tín hiệu điện của từng thiết bị phần cứng mà không cần trình điều khiển",
-      "Hệ điều hành hỗ trợ phần mềm ứng dụng giao tiếp với phần cứng máy tính",
-      "Hệ điều hành cung cấp giao diện hỗ trợ người dùng điều hành máy tính"
+      "Hệ điều hành quản lý, phân bổ và điều phối các tài nguyên phần cứng của hệ thống máy tính",
+      "Hệ điều hành trực tiếp điều khiển chi tiết mọi tín hiệu điện của thiết bị phần cứng mà không cần driver",
+      "Hệ điều hành hỗ trợ phần mềm ứng dụng giao tiếp an toàn, thuận tiện với các thiết bị phần cứng máy tính",
+      "Hệ điều hành cung cấp giao diện làm việc để hỗ trợ người dùng vận hành và điều khiển máy tính dễ dàng"
     ],
     "answer": 1,
     "explanation": "Hệ điều hành giao tiếp với thiết bị ngoại vi thông qua trình điều khiển thiết bị (Device Drivers) chứ không tự mình điều khiển trực tiếp mọi tín hiệu điện chi tiết của từng thiết bị."
@@ -3921,10 +3921,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Điều gì là ĐÚNG khi một máy tính hiện đại không được cài đặt Hệ điều hành?",
     "options": [
-      "Các ứng dụng văn phòng vẫn chạy bình thường trên máy tính đó",
-      "Người dùng vẫn cài đặt phần mềm ứng dụng vào máy tính như bình thường",
+      "Các ứng dụng văn phòng vẫn chạy bình thường trực tiếp trên phần cứng",
+      "Người dùng vẫn cài đặt phần mềm ứng dụng mới vào ổ đĩa như bình thường",
       "Các ứng dụng và lệnh người dùng thông thường không thể thực thi trên máy tính",
-      "Máy tính tự động tải các tiện ích người dùng từ Internet để chạy"
+      "Máy tính tự động tải các tiện ích người dùng từ Internet để chạy cục bộ"
     ],
     "answer": 2,
     "explanation": "Không có hệ điều hành làm cầu nối cung cấp môi trường thực thi và quản lý tài nguyên thì các phần mềm ứng dụng và lệnh người dùng thông thường không thể chạy được."
@@ -3951,10 +3951,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Nhóm chức năng cốt lõi của Hệ điều hành là gì?",
     "options": [
-      "Chỉ dùng để biên dịch mã nguồn C++ và thiết kế giao diện đồ họa",
-      "Chỉ dùng để soạn thảo văn bản và duyệt trang web",
-      "Chỉ dùng để kết nối cáp mạng vật lý giữa các máy tính",
-      "Cấp phát tài nguyên phần cứng, điều khiển định thời thực thi chương trình và hỗ trợ giao tiếp với máy tính"
+      "Chỉ dùng để biên dịch mã nguồn C++, gỡ lỗi chương trình và thiết kế giao diện đồ họa chuyên sâu",
+      "Chỉ dùng để soạn thảo văn bản văn phòng, tạo bảng tính dữ liệu và duyệt các trang web trực tuyến",
+      "Chỉ dùng để kết nối cáp mạng vật lý, cấp phát địa chỉ IP và truyền tải gói tin giữa các máy tính",
+      "Cấp phát tài nguyên phần cứng, điều khiển định thời thực thi chương trình và hỗ trợ giao tiếp người dùng"
     ],
     "answer": 3,
     "explanation": "Hệ điều hành thực hiện 5 chức năng cơ bản: khởi động máy, quản lý ứng dụng và định thời, quản lý bộ nhớ, xử lý I/O và cung cấp giao diện người dùng."
@@ -3996,10 +3996,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Kỹ thuật \"Cuộn\" (Spooling) trong hệ điều hành xử lý theo lô nhằm mục đích gì?",
     "options": [
-      "Cho phép máy tính đồng thời đọc đầu vào của chương trình sau, xử lý chương trình hiện tại và xuất kết quả chương trình trước",
-      "Chia nhỏ một tiến trình ra nhiều CPU để chạy song song",
-      "Ép buộc chương trình đang chạy phải dừng khi hết thời gian quy định",
-      "Dùng đĩa cứng làm bộ nhớ ảo để mở rộng dung lượng RAM"
+      "Đồng thời đọc đầu vào chương trình sau, xử lý chương trình hiện tại và xuất kết quả chương trình trước",
+      "Chia nhỏ một tiến trình duy nhất thành nhiều luồng rồi phân phối sang nhiều CPU vật lý chạy song song",
+      "Ép buộc chương trình đang chiếm CPU phải tạm dừng ngay lập tức khi hết lát cắt thời gian đã quy định",
+      "Dùng một phần dung lượng đĩa cứng làm bộ nhớ ảo để mở rộng không gian lưu trữ tạm thời cho RAM"
     ],
     "answer": 0,
     "explanation": "Theo tài liệu Chương 5, Spooling giúp chồng lấn thao tác xuất kết quả của chương trình 1, xử lý chương trình 2 và đọc đầu vào của chương trình 3."
@@ -4011,10 +4011,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Tính năng \"Chia sẻ thời gian\" (Time-sharing) xuất hiện ở thế hệ HĐH thứ 3 cho phép điều gì?",
     "options": [
-      "Máy tính chỉ nạp và chạy duy nhất một chương trình tại một thời điểm",
+      "Máy tính chỉ được phép nạp và thực thi duy nhất một chương trình trong suốt một thời điểm xử lý",
       "Nhiều người dùng hoặc tiến trình có thể truy cập và tương tác với hệ thống gần như cùng một lúc",
-      "Máy tính tự động tắt nguồn khi không phát hiện nhập liệu từ bàn phím",
-      "Chia sẻ dữ liệu trực tiếp qua mạng Internet tốc độ cao toàn cầu"
+      "Máy tính tự động ngắt nguồn điện sau vài giây nếu không phát hiện thao tác nhập liệu từ bàn phím",
+      "Cho phép người dùng chia sẻ dữ liệu trực tiếp qua mạng Internet tốc độ cao trên phạm vi toàn cầu"
     ],
     "answer": 1,
     "explanation": "Time-sharing chia nhỏ thời gian CPU thành các time slice đều nhau để luân phiên phục vụ nhiều tiến trình/người dùng, giảm thiểu thời gian phản hồi."
@@ -4026,10 +4026,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Mục đích chính của Hệ thống xử lý đa chương (Multiprogramming system) là gì?",
     "options": [
-      "Thực hiện tính toán một tác vụ trên nhiều CPU vật lý cùng lúc",
+      "Thực hiện đồng thời các phép tính của một tác vụ lớn trên nhiều CPU vật lý khác nhau",
       "Tận dụng thời gian nhàn rỗi của CPU khi một chương trình đang chờ nhập xuất dữ liệu",
-      "Chia đều thời gian CPU thành các khoảng bằng nhau để ép buộc dừng chương trình",
-      "Mở rộng dung lượng lưu trữ của bộ nhớ chỉ đọc ROM"
+      "Chia đều thời gian CPU thành các khoảng bằng nhau để ép buộc dừng chương trình đang chạy",
+      "Mở rộng dung lượng lưu trữ cố định của bộ nhớ chỉ đọc ROM để chứa thêm ứng dụng hệ thống"
     ],
     "answer": 1,
     "explanation": "Trong hệ đa chương, khi chương trình đang chờ người dùng nhập liệu (I/O), HĐH chuyển CPU cho chương trình khác thực thi để tận dụng tối đa năng lực CPU."
@@ -4041,9 +4041,9 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Điều kiện nào sau đây KHÔNG CẦN thiết cho hoạt động đa chương của hệ điều hành?",
     "options": [
-      "Định thời CPU (CPU scheduling)",
-      "Quản lý bộ nhớ (Memory management)",
-      "Quản lý cấp phát tài nguyên như đĩa cứng, máy in",
+      "Cơ chế định thời CPU (CPU scheduling) để chọn tiến trình kế tiếp được cấp quyền xử lý",
+      "Cơ chế quản lý bộ nhớ (Memory management) để cấp phát vùng nhớ cho từng chương trình",
+      "Cơ chế quản lý cấp phát các tài nguyên dùng chung như đĩa cứng, máy in và ngoại vi",
       "Ứng dụng bắt buộc phải được lập trình theo kỹ thuật đa nhiệm hoặc đa luồng"
     ],
     "answer": 3,
@@ -4056,10 +4056,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Phát biểu nào sau đây KHÔNG ĐÚNG với hệ thống chia sẻ thời gian (Time-sharing)?",
     "options": [
-      "Time-sharing là một dạng hệ thống đa nhiệm",
-      "Time-sharing chia thời gian CPU thành các khoảng bằng nhau (time slices)",
-      "Time-sharing yêu cầu định thời và chuyển đổi nhanh giữa các tác vụ",
-      "Time-sharing yêu cầu hoàn thành xong hoàn toàn nhiệm vụ thứ nhất mới chia sẻ CPU cho nhiệm vụ thứ hai"
+      "Time-sharing là một dạng hệ thống đa nhiệm cho phép xử lý xen kẽ nhiều tác vụ khác nhau",
+      "Time-sharing chia thời gian CPU thành các khoảng ngắn bằng nhau gọi là các time slices",
+      "Time-sharing yêu cầu cơ chế định thời và chuyển đổi nhanh giữa các tác vụ đang hoạt động",
+      "Time-sharing yêu cầu hoàn thành xong nhiệm vụ thứ nhất mới cấp CPU cho nhiệm vụ thứ hai"
     ],
     "answer": 3,
     "explanation": "Hệ thống chia sẻ thời gian luân phiên cấp CPU theo từng time slice và có thể tạm dừng chương trình khi hết thời gian quy định mà không cần đợi chương trình đó hoàn thành."
@@ -4071,10 +4071,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Ưu điểm chính của hệ thống chia sẻ thời gian (Time-sharing) so với hệ thống đa chương là gì?",
     "options": [
-      "Chi phí quản lý bảng tiến trình nhỏ hơn",
-      "Loại bỏ hoàn toàn hiện tượng chuyển ngữ cảnh",
+      "Chi phí quản lý bảng tiến trình trong bộ nhớ nhỏ hơn đáng kể",
+      "Loại bỏ hoàn toàn hiện tượng chuyển ngữ cảnh giữa các tác vụ",
       "Thời gian đáp ứng (response time) cho người dùng nhỏ hơn",
-      "Tự động nhân đôi tốc độ xung nhịp của CPU"
+      "Tự động nhân đôi tốc độ xung nhịp của bộ vi xử lý CPU"
     ],
     "answer": 2,
     "explanation": "Mục tiêu của hệ chia sẻ thời gian là giảm thiểu thời gian phản hồi cho người dùng nhờ cơ chế xoay vòng time slice."
@@ -4086,10 +4086,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Khi so sánh thông lượng (Throughput: số chương trình hoàn thành trên một đơn vị thời gian) giữa hệ đa chương và hệ chia sẻ thời gian, nhận định nào chính xác?",
     "options": [
-      "Hệ đa chương cho thông lượng tốt hơn vì ít tốn thời gian chuyển đổi qua lại giữa các tiến trình",
-      "Hệ chia sẻ thời gian luôn cho thông lượng gấp đôi hệ đa chương",
-      "Hai hệ thống luôn có thông lượng bằng nhau tuyệt đối",
-      "Hệ xử lý theo lô cho thông lượng bằng không"
+      "Hệ đa chương có thông lượng tốt hơn vì ít tốn thời gian chuyển đổi giữa các tiến trình",
+      "Hệ chia sẻ thời gian luôn cho thông lượng xử lý cao gấp đôi so với hệ thống đa chương",
+      "Cả hai mô hình hệ thống luôn đạt thông lượng hoàn thành công việc bằng nhau tuyệt đối",
+      "Hệ xử lý theo lô đơn giản luôn cho thông lượng hoàn thành chương trình bằng đúng không"
     ],
     "answer": 0,
     "explanation": "Hệ đa chương tập trung tối đa hóa công suất sử dụng CPU và không bị gián đoạn liên tục theo time slice nên có throughput tốt hơn, trong khi chia sẻ thời gian ưu tiên response time."
@@ -4101,10 +4101,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Trong hệ thống chia sẻ thời gian đa nhiệm (Time-sharing / Multitasking), việc chuyển đổi giữa các công việc diễn ra như thế nào?",
     "options": [
-      "Chỉ chuyển đổi khi công việc đang chạy hoàn tất toàn bộ",
-      "Chỉ chuyển đổi khi người dùng tắt nguồn và bật lại máy",
-      "Chạy ngẫu nhiên một công việc duy nhất cho tới khi hết bộ nhớ",
-      "Luân phiên xoay vòng theo các khoảng thời gian cấp phát, không đợi công việc hoàn thành"
+      "Chỉ chuyển đổi khi công việc đang chạy đã thực thi và hoàn tất toàn bộ câu lệnh",
+      "Chỉ chuyển đổi sau khi người dùng chủ động tắt nguồn điện và khởi động lại máy",
+      "Chọn ngẫu nhiên một công việc duy nhất chạy liên tục cho đến khi cạn sạch bộ nhớ",
+      "Luân phiên xoay vòng theo khoảng thời gian cấp phát, không đợi công việc hoàn thành"
     ],
     "answer": 3,
     "explanation": "Mỗi tiến trình được chiếm CPU trong một khoảng thời gian ngắn (time slice); hết thời gian này sẽ tạm dừng nhường cho tiến trình kế tiếp."
@@ -4116,10 +4116,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Khác với HĐH đa chương, HĐH chia sẻ thời gian có thể thu hồi CPU của tiến trình đang chạy ngay cả khi tiến trình chưa kết thúc hoặc chưa chờ I/O trong trường hợp nào?",
     "options": [
-      "Khi ổ cứng bị đầy dữ liệu",
-      "Khi máy in bị kẹt giấy",
+      "Khi dung lượng lưu trữ trống trên ổ đĩa cứng bị lấp đầy",
+      "Khi máy in văn phòng phát sinh sự cố kẹt giấy khi đang in",
       "Khi hết khoảng thời gian (time slice) đã cấp phát cho tiến trình đó",
-      "Khi trình duyệt web bị đóng"
+      "Khi người dùng chủ động đóng cửa sổ trình duyệt web đang mở"
     ],
     "answer": 2,
     "explanation": "Hệ chia sẻ thời gian dùng cơ chế ngắt đồng hồ (preemptive) để ép buộc tiến trình tạm dừng và trả CPU khi hết time slice."
@@ -4131,10 +4131,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Trong các mô hình hệ điều hành dưới đây, loại nào dùng cho máy tính có nhiều bộ xử lý cùng chia sẻ hệ thống đường truyền, bộ nhớ và thiết bị ngoại vi?",
     "options": [
-      "Hệ thống xử lý theo lô đơn giản",
-      "Hệ thống xử lý đa chương một nhân",
-      "Hệ thống xử lý song song (Parallel system)",
-      "Hệ thống xử lý thời gian thực đơn nhân"
+      "Hệ thống xử lý theo lô đơn giản chạy tuần tự từng việc",
+      "Hệ thống xử lý đa chương một nhân tối ưu chờ I/O",
+      "Hệ thống xử lý song song (Parallel system) đa bộ xử lý",
+      "Hệ thống xử lý thời gian thực đơn nhân hạn định chặt"
     ],
     "answer": 2,
     "explanation": "Hệ thống xử lý song song (đa bộ xử lý) chạy các tác vụ đồng thời trên nhiều CPU cùng chia sẻ bộ nhớ và đường truyền dữ liệu."
@@ -4146,10 +4146,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Phát biểu nào sau đây KHÔNG ĐÚNG với Hệ điều hành xử lý song song?",
     "options": [
-      "Có khả năng thực thi nhiều công việc đồng thời trên các bộ xử lý khác nhau",
-      "Dùng cho máy tính được trang bị từ 2 bộ xử lý (CPU) trở lên",
+      "Có khả năng thực thi nhiều công việc đồng thời trên nhiều bộ xử lý khác nhau",
+      "Dùng cho hệ thống máy tính được trang bị từ 2 bộ xử lý (CPU) trở lên",
       "Thường ứng dụng trong dự báo thời tiết và các bài toán mô phỏng lớn",
-      "Chỉ hoạt động trên máy tính có duy nhất một bộ xử lý và thực hiện tuần tự từng lệnh"
+      "Chỉ hoạt động trên máy tính một bộ xử lý và thực hiện tuần tự từng câu lệnh"
     ],
     "answer": 3,
     "explanation": "Hệ điều hành song song đòi hỏi nhiều bộ xử lý và sự hỗ trợ của HĐH, ngôn ngữ lập trình để chia nhỏ công việc thực thi đồng thời."
@@ -4161,10 +4161,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Hệ thống đa bộ xử lý (Multi-processors) được phân loại thành hai mô hình chính nào?",
     "options": [
-      "Đồng bộ và bất đồng bộ",
+      "Đồng bộ (Synchronous) và bất đồng bộ (Asynchronous)",
       "Đối xứng (Symmetric) và bất đối xứng (Asymmetric)",
-      "Ngẫu nhiên và tuần tự",
-      "Cục bộ và diện rộng"
+      "Ngẫu nhiên (Random) và tuần tự (Sequential)",
+      "Cục bộ (Local area) và diện rộng (Wide area)"
     ],
     "answer": 1,
     "explanation": "Hệ thống đa bộ xử lý được chia thành đa xử lý đối xứng (SMP) và đa xử lý bất đối xứng (AMP)."
@@ -4176,10 +4176,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Hệ thống xử lý phân tán (Distributed OS) có đặc điểm nổi bật nào?",
     "options": [
-      "Sử dụng tài nguyên của nhiều máy tính vật lý kết nối mạng, mỗi máy có bộ nhớ riêng",
-      "Các bộ xử lý đặt chung một bo mạch và hoàn toàn không liên lạc với nhau",
+      "Dùng tài nguyên của nhiều máy vật lý nối mạng, mỗi máy có bộ nhớ riêng",
+      "Các bộ xử lý gắn chung một bo mạch và hoàn toàn không liên lạc với nhau",
       "Bắt buộc mọi nút mạng phải chia sẻ chung một thanh RAM vật lý duy nhất",
-      "Chỉ chạy được một chương trình đơn giản không kết nối mạng"
+      "Chỉ chạy được một chương trình đơn giản và không có kết nối mạng ngoài"
     ],
     "answer": 0,
     "explanation": "Hệ điều hành phân tán kết nối nhiều máy tính vật lý qua mạng (mỗi nút có bộ nhớ riêng) và tạo góc nhìn cho người dùng như một máy tính đơn có năng lực lớn hơn."
@@ -4207,9 +4207,9 @@ window.NMCNTT_QUESTIONS = [
     "question": "Sự khác biệt giữa hệ thống thời gian thực cứng (Hard real-time) và thời gian thực mềm (Soft real-time) là gì?",
     "options": [
       "Hard real-time dùng cho giải trí đa phương tiện, còn Soft real-time dùng cho điều khiển tên lửa",
-      "Trễ thời hạn trong Hard real-time sẽ gây thảm họa, còn trong Soft real-time chỉ gây khó chịu nhưng không gây thảm họa",
-      "Hard real-time không có bất kỳ thời hạn (deadline) nào cho trước",
-      "Soft real-time chỉ chạy được trên máy chủ siêu máy tính"
+      "Trễ hạn ở Hard real-time gây thảm họa, còn ở Soft real-time chỉ gây khó chịu cho người dùng",
+      "Hard real-time không có thời hạn (deadline) nào còn Soft real-time luôn đòi hỏi phản hồi tức thì",
+      "Soft real-time chỉ có thể vận hành trên các hệ thống siêu máy tính chuyên dụng cỡ lớn"
     ],
     "answer": 1,
     "explanation": "Hard real-time (điều khiển bay, công nghiệp) tuyệt đối không được trễ hạn; Soft real-time (ứng dụng multimedia) có thể chấp nhận trễ nhẹ đôi chút."
@@ -4221,10 +4221,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Hệ điều hành nhúng (Embedded OS) có đặc tính nào sau đây?",
     "options": [
-      "Tài nguyên hạn hẹp (CPU chậm, bộ nhớ nhỏ, nguồn pin giới hạn) trên thiết bị cầm tay và thiết bị thông minh",
-      "Luôn yêu cầu tối thiểu 64 GB RAM và nguồn điện xoay chiều công nghiệp",
-      "Chỉ tồn tại trên các máy chủ trung tâm dữ liệu lớn",
-      "Không bao giờ có chức năng quản lý năng lượng"
+      "Tài nguyên hạn hẹp (CPU chậm, bộ nhớ nhỏ, pin giới hạn) trên thiết bị thông minh",
+      "Luôn yêu cầu tối thiểu 64 GB RAM vật lý cùng nguồn điện xoay chiều công nghiệp",
+      "Chỉ được cài đặt và tồn tại trên các máy chủ tại trung tâm dữ liệu quy mô lớn",
+      "Không bao giờ tích hợp chức năng kiểm soát hay tiết kiệm năng lượng cho thiết bị"
     ],
     "answer": 0,
     "explanation": "Theo tài liệu Chương 5, Embedded OS hoạt động trên điện thoại, PDA, thiết bị mọi nơi với tài nguyên hạn hẹp và nguồn pin giới hạn."
@@ -4251,10 +4251,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Shell của Hệ điều hành có vai trò gì?",
     "options": [
-      "Là lớp nhân quản lý bộ nhớ ảo và bảng phân trang",
-      "Là các thanh ghi phần cứng nằm bên trong bộ vi xử lý",
-      "Là lớp chương trình giao diện hỗ trợ người dùng giao tiếp và phát lệnh cho Kernel",
-      "Là bộ nhớ ROM chứa chương trình tự kiểm tra POST"
+      "Là lớp nhân hệ thống trực tiếp quản lý bộ nhớ ảo và các bảng phân trang dữ liệu",
+      "Là tập hợp các thanh ghi phần cứng tốc độ cao nằm bên trong bộ vi xử lý CPU",
+      "Là lớp giao diện hỗ trợ người dùng giao tiếp và phát lệnh xuống cho Kernel",
+      "Là vùng bộ nhớ ROM chuyên chứa chương trình tự kiểm tra phần cứng POST khi bật máy"
     ],
     "answer": 2,
     "explanation": "Người dùng giao tiếp và phát lệnh cho Hệ điều hành thông qua lớp Shell (dạng dòng lệnh CLI hoặc đồ họa GUI) để chuyển xuống Kernel xử lý."
@@ -4267,9 +4267,9 @@ window.NMCNTT_QUESTIONS = [
     "question": "Giao diện người dùng (User Interface) của hệ điều hành hiện đại như Windows thường cung cấp hai dạng phổ biến nào?",
     "options": [
       "Giao diện dòng lệnh (CLI) và Giao diện đồ họa (GUI)",
-      "Giao diện nhị phân và Giao diện hợp ngữ",
-      "Giao diện phần cứng và Giao diện điện tử",
-      "Giao diện đóng và Giao diện định tuyến"
+      "Giao diện nhị phân (Binary) và Giao diện hợp ngữ (ASM)",
+      "Giao diện phần cứng (Hardware) và Giao diện điện tử",
+      "Giao diện đóng gói (Closed) và Giao diện định tuyến"
     ],
     "answer": 0,
     "explanation": "Hệ điều hành như Windows 10 cung cấp cả giao diện đồ họa người dùng (GUI) lẫn giao diện dòng lệnh (CLI như Command Prompt / PowerShell)."
@@ -4281,10 +4281,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Command Prompt trong Windows và Terminal trong Linux thuộc dạng thành phần nào của hệ điều hành?",
     "options": [
-      "Là nhân Kernel đặt bên trong phần cứng CPU",
-      "Là trình điều khiển thiết bị ngoại vi (Device Driver)",
-      "Là bảng vectơ ngắt lưu trữ trong ROM",
-      "Là lớp Shell giao diện dòng lệnh dưới dạng một ứng dụng"
+      "Là nhân Kernel được nạp cố định ngay bên trong mạch phần cứng của CPU",
+      "Là trình điều khiển thiết bị ngoại vi (Device Driver) do hãng sản xuất viết",
+      "Là bảng vectơ ngắt phần cứng được lưu trữ sẵn trong bộ nhớ chỉ đọc ROM",
+      "Là lớp Shell giao diện dòng lệnh được cung cấp dưới dạng một ứng dụng"
     ],
     "answer": 3,
     "explanation": "Command Prompt (Windows) và Terminal (Linux) là giao diện dòng lệnh thuộc lớp Shell giúp người dùng nhập lệnh tương tác với hệ điều hành."
@@ -4296,10 +4296,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Khi nào cần sử dụng đến System call (Lời gọi hệ thống)?",
     "options": [
-      "Khi người dùng muốn tắt màn hình bằng nút vật lý",
-      "Khi một chương trình ứng dụng yêu cầu dịch vụ hoặc tài nguyên từ Kernel của Hệ điều hành",
-      "Khi Hệ điều hành cần người dùng tháo rời thanh RAM",
-      "Khi máy tính chưa được cấp nguồn điện"
+      "Khi người dùng muốn tắt màn hình hiển thị bằng cách bấm nút nguồn vật lý trên vỏ",
+      "Khi một chương trình ứng dụng yêu cầu dịch vụ hoặc tài nguyên từ Kernel của HĐH",
+      "Khi Hệ điều hành cần người dùng mở thùng máy và tháo rời thanh RAM đang cắm",
+      "Khi hệ thống máy tính chưa được cấp nguồn điện xoay chiều hay chưa khởi động"
     ],
     "answer": 1,
     "explanation": "System call là giao diện lập trình cho phép chương trình ở mức người dùng yêu cầu các dịch vụ đặc quyền từ Kernel (quản lý tiến trình, tệp tin, thiết bị, giao tiếp)."
@@ -4326,10 +4326,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Lời gọi hệ thống (System call) nhóm \"Device management\" thực hiện những tác vụ nào?",
     "options": [
-      "load, execute, create process, terminate process",
+      "load, execute, create process, terminate process, wait event",
       "request device, release device, read from device, write to device",
-      "create file, delete file, open file, close file",
-      "create messages, delete messages, send messages"
+      "create file, delete file, open file, close file, reposition",
+      "create messages, delete messages, send messages, receive messages"
     ],
     "answer": 1,
     "explanation": "Device management yêu cầu thiết bị, giải phóng thiết bị, đọc và ghi dữ liệu với thiết bị."
@@ -4357,9 +4357,9 @@ window.NMCNTT_QUESTIONS = [
     "question": "Trong kiến trúc Hệ điều hành Microkernel, nhân (Kernel) giữ hai vai trò cốt lõi nào?",
     "options": [
       "Quản lý bộ nhớ và liên lạc giữa các tiến trình (IPC)",
-      "Thiết kế giao diện đồ họa và trình duyệt web",
-      "Biên dịch mã nguồn và kiểm thử phần mềm",
-      "Định tuyến gói tin giữa các mạng WAN"
+      "Thiết kế giao diện đồ họa và trình duyệt web tích hợp",
+      "Biên dịch mã nguồn chương trình và kiểm thử phần mềm",
+      "Định tuyến gói tin IP giữa các mạng diện rộng WAN"
     ],
     "answer": 0,
     "explanation": "Microkernel tách hầu hết các module ra ngoài không gian người dùng, Kernel chỉ giữ lại các chức năng tối thiểu như quản lý bộ nhớ và giao tiếp giữa các tiến trình."
@@ -4371,10 +4371,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Sự khác biệt cơ bản giữa \"Chương trình\" (Program) và \"Tiến trình\" (Process) là gì?",
     "options": [
-      "Chương trình là thực thể động đang chạy, Tiến trình là thực thể tĩnh trên đĩa",
-      "Chương trình là tập hợp chỉ thị tĩnh lưu trên đĩa, Tiến trình là hoạt động thực thi chương trình đó trong RAM",
-      "Chương trình và Tiến trình là hai khái niệm hoàn toàn giống nhau",
-      "Tiến trình luôn nằm trong bộ nhớ ROM và không thay đổi trạng thái"
+      "Chương trình là thực thể động đang chạy, còn Tiến trình là thực thể tĩnh lưu trên đĩa",
+      "Chương trình là tập chỉ thị tĩnh trên đĩa, Tiến trình là hoạt động thực thi trong RAM",
+      "Chương trình và Tiến trình là hai tên gọi hoàn toàn đồng nghĩa cho cùng một khái niệm",
+      "Tiến trình luôn nằm cố định trong bộ nhớ ROM và không bao giờ thay đổi trạng thái"
     ],
     "answer": 1,
     "explanation": "Program là tập lệnh tĩnh trên bộ nhớ ngoài; khi được nạp vào RAM để thực thi thì trở thành Process (thực thể động)."
@@ -4386,10 +4386,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Trạng thái của một tiến trình (Process State) được xác định bởi những thành phần nào?",
     "options": [
-      "Tên thư mục chứa tệp tin và mật khẩu người dùng",
-      "Địa chỉ MAC của card mạng và cổng USB",
-      "Bộ đếm chương trình (Program Counter), các thanh ghi mục đích chung và vùng bộ nhớ chính liên quan",
-      "Dung lượng ổ đĩa quang và tốc độ quạt tản nhiệt"
+      "Tên thư mục chứa tệp tin thực thi, kích thước ổ đĩa và mật khẩu người dùng",
+      "Địa chỉ MAC của card mạng nội bộ, địa chỉ IP và số lượng cổng kết nối USB",
+      "Bộ đếm chương trình (PC), các thanh ghi đa dụng và vùng bộ nhớ chính liên quan",
+      "Dung lượng tối đa của ổ đĩa quang, độ phân giải màn hình và tốc độ quạt tản nhiệt"
     ],
     "answer": 2,
     "explanation": "Theo slide Chương 5 (Trang 54), Process State là trạng thái hiện hành của hoạt động thực thi gồm Program counter, General purpose registers và Related portion of main memory."
@@ -4401,10 +4401,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Trong quản lý tiến trình của Kernel, vai trò của Scheduler và Dispatcher khác nhau như thế nào?",
     "options": [
-      "Scheduler kiểm tra virus trên ổ cứng; Dispatcher quản lý thư mục",
-      "Scheduler cài đặt trình điều khiển chuột; Dispatcher hiển thị màn hình đăng nhập",
-      "Scheduler duy trì bảng tiến trình (thêm/xóa tiến trình); Dispatcher phân bổ time slice và giao CPU cho tiến trình sẵn sàng",
-      "Scheduler và Dispatcher chỉ dùng để cấp phát địa chỉ IP cho mạng LAN"
+      "Scheduler quét và diệt virus trên ổ cứng; Dispatcher sắp xếp và đổi tên thư mục dữ liệu",
+      "Scheduler cài đặt trình điều khiển chuột; Dispatcher hiển thị màn hình đăng nhập hệ thống",
+      "Scheduler duy trì bảng tiến trình; Dispatcher phân bổ time slice và giao CPU cho tiến trình",
+      "Scheduler và Dispatcher chỉ dùng để cấp phát tự động địa chỉ IP cho các máy trong mạng LAN"
     ],
     "answer": 2,
     "explanation": "Scheduler thêm tiến trình mới vào Process table và xóa khi hoàn tất; Dispatcher kiểm soát phân bổ time slice và điều phối CPU cho tiến trình sẵn sàng."
@@ -4416,10 +4416,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Khi CPU chuyển từ thực thi tiến trình A sang tiến trình B, Hệ điều hành phải thực hiện thao tác gì?",
     "options": [
-      "System Call",
+      "System Call (Lời gọi hệ thống)",
       "Context Switch (Chuyển ngữ cảnh)",
-      "Deadlock",
-      "Formatting"
+      "Deadlock (Tắc nghẽn tài nguyên)",
+      "Disk Formatting (Định dạng đĩa)"
     ],
     "answer": 1,
     "explanation": "Context Switch lưu lại trạng thái hiện tại của tiến trình A (thanh ghi, Program Counter...) và nạp lại trạng thái đã lưu của tiến trình B."
@@ -4431,10 +4431,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Tình trạng \"Tắc nghẽn\" (Deadlock) xảy ra khi nào?",
     "options": [
-      "Khi hệ thống hết dung lượng lưu trữ trên đĩa cứng",
-      "Khi hai hay nhiều tiến trình chặn lẫn nhau, chờ đợi nhau giải phóng tài nguyên vô hạn định",
-      "Khi CPU xử lý xong toàn bộ hàng đợi công việc",
-      "Khi người dùng nhập sai mật khẩu đăng nhập"
+      "Khi hệ thống hết sạch dung lượng lưu trữ trống trên các phân vùng của đĩa cứng",
+      "Khi các tiến trình chặn lẫn nhau, chờ nhau giải phóng tài nguyên vô hạn định",
+      "Khi bộ vi xử lý CPU đã thực thi xong toàn bộ tiến trình nằm trong hàng đợi",
+      "Khi người dùng nhập sai mật khẩu đăng nhập nhiều lần liên tiếp ở màn hình khóa"
     ],
     "answer": 1,
     "explanation": "Deadlock xảy ra khi các tiến trình giữ tài nguyên và chờ tài nguyên của nhau mà không tiến trình nào chịu nhường hoặc bị thu hồi."
@@ -4446,10 +4446,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Theo giáo trình Nhập môn CNTT, 3 điều kiện cần để xảy ra Deadlock bao gồm những điều kiện nào?",
     "options": [
-      "Có nhiều màn hình, có kết nối Internet và dùng chung máy in",
-      "CPU có ít nhất 4 nhân, RAM dưới 4 GB và chạy trên hệ thống phân tán",
-      "Tiến trình chạy bằng giao diện CLI, không có phần mềm diệt virus và bị mất điện",
-      "Cạnh tranh tài nguyên không chia sẻ được, yêu cầu tài nguyên từng phần và tài nguyên đã cấp không thể thu hồi cưỡng bức"
+      "Kết nối nhiều màn hình rời, truy cập mạng Internet liên tục và dùng chung một máy in",
+      "Trang bị CPU tối thiểu 4 nhân, dung lượng RAM dưới 4 GB và chạy trên hệ thống phân tán",
+      "Tiến trình chạy bằng giao diện dòng lệnh CLI, tắt phần mềm diệt virus và bị mất điện",
+      "Cạnh tranh tài nguyên không chia sẻ, yêu cầu từng phần và không thể thu hồi cưỡng bức"
     ],
     "answer": 3,
     "explanation": "Theo slide 08_os (Trang 59), 3 điều kiện cần là: (1) Competition for non-sharable resources, (2) Resources requested on a partial basis, (3) An allocated resource cannot be forcibly retrieved."
@@ -4461,10 +4461,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "\"Semaphore\" trong hệ điều hành được sử dụng để làm gì?",
     "options": [
-      "Để nén dữ liệu và giảm dung lượng tệp tin trên đĩa cứng",
-      "Để làm cờ điều khiển (control flag) điều phối truy cập tài nguyên chia sẻ và ngăn chặn xung đột",
-      "Để tăng tốc độ truyền tải dữ liệu trên mạng không dây Wi-Fi",
-      "Để kiểm tra lỗi vật lý của bàn phím khi khởi động máy"
+      "Để nén dữ liệu văn bản nhằm giảm dung lượng chiếm dụng của tệp tin trên đĩa cứng",
+      "Làm cờ điều khiển (control flag) điều phối truy cập tài nguyên chung, tránh xung đột",
+      "Để mở rộng băng thông và tăng tốc độ truyền tải dữ liệu trên mạng không dây Wi-Fi",
+      "Để tự động phát hiện và báo lỗi vật lý của bàn phím ngay khi máy tính vừa khởi động"
     ],
     "answer": 1,
     "explanation": "Semaphore đóng vai trò biến cờ báo hiệu tài nguyên đang được sử dụng hay rảnh để đảm bảo loại trừ lẫn nhau trong miền găng."
@@ -4476,10 +4476,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Khái niệm \"Miền găng\" (Critical Region) trong xử lý tranh chấp tài nguyên là gì?",
     "options": [
-      "Một nhóm các câu lệnh chỉ nên được thực thi bởi duy nhất một tiến trình tại một thời điểm",
-      "Vùng ổ đĩa cứng chuyên dùng để chứa tệp hoán đổi của bộ nhớ ảo",
-      "Khoảng thời gian chờ đợi của người dùng trước khi máy tính hoàn tất POST",
-      "Khu vực bộ nhớ ROM lưu trữ mật khẩu BIOS"
+      "Nhóm câu lệnh chỉ được thực thi bởi duy nhất một tiến trình tại một thời điểm",
+      "Vùng phân vùng ổ đĩa cứng chuyên dùng để chứa tệp hoán đổi của bộ nhớ ảo",
+      "Khoảng thời gian chờ đợi của người dùng trước khi hệ thống hoàn tất bước POST",
+      "Khu vực bộ nhớ chỉ đọc ROM lưu trữ cấu hình và mật khẩu truy cập BIOS"
     ],
     "answer": 0,
     "explanation": "Critical Region đòi hỏi tính loại trừ lẫn nhau (Mutual Exclusion), tức tại mỗi thời điểm chỉ có tối đa một tiến trình được thực thi nhóm lệnh đó."
@@ -4491,10 +4491,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Mục đích chính của kỹ thuật \"Bộ nhớ ảo\" (Virtual Memory) là gì?",
     "options": [
-      "Biến ổ đĩa cứng đạt tốc độ truy xuất ngang bằng thanh ghi CPU",
-      "Dùng một phần đĩa cứng mở rộng RAM để chạy các chương trình lớn hơn dung lượng RAM vật lý",
-      "Tăng dung lượng lưu trữ lâu dài của thẻ nhớ USB",
-      "Loại bỏ hoàn toàn nhu cầu sử dụng bộ nhớ chính RAM"
+      "Biến tốc độ truy xuất của ổ đĩa cứng ngang bằng với các thanh ghi trong CPU",
+      "Dùng một phần đĩa cứng mở rộng RAM để chạy chương trình lớn hơn RAM vật lý",
+      "Tăng thêm dung lượng lưu trữ lâu dài cho các thiết bị ngoại vi như thẻ nhớ USB",
+      "Loại bỏ hoàn toàn nhu cầu lắp đặt và sử dụng bộ nhớ chính RAM trên máy tính"
     ],
     "answer": 1,
     "explanation": "Bộ nhớ ảo kết hợp kỹ thuật phân trang (Paging) và tệp hoán đổi (Swap file) trên đĩa cứng để tạo không gian bộ nhớ lớn hơn RAM vật lý."
@@ -4506,10 +4506,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Hiện tượng \"Thrashing\" xảy ra khi nào?",
     "options": [
-      "Khi CPU xử lý các phép tính số thực quá nhanh",
-      "Khi hệ thống phải hoán đổi trang (swapping/paging) giữa RAM và đĩa cứng quá nhiều làm giảm hiệu suất nghiêm trọng",
-      "Khi bộ nhớ ROM bị ghi đè bởi phần mềm văn phòng",
-      "Khi người dùng cắm đồng thời hai con chuột vào cổng USB"
+      "Khi CPU thực thi các phép tính số thực dấu phẩy động ở tốc độ xung nhịp quá cao",
+      "Khi hệ thống hoán đổi trang giữa RAM và đĩa cứng quá nhiều làm giảm mạnh hiệu suất",
+      "Khi nội dung của bộ nhớ chỉ đọc ROM bị phần mềm văn phòng vô tình ghi đè lên",
+      "Khi người dùng cắm đồng thời hai con chuột máy tính vào hai cổng USB liền kề"
     ],
     "answer": 1,
     "explanation": "Thrashing (phân trang quá mức) xảy ra khi RAM quá thiếu, HĐH dành phần lớn thời gian tráo trang với đĩa cứng chậm chạp thay vì chạy lệnh."
@@ -4551,10 +4551,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Nếu quá trình kiểm tra POST (Bước 2 của quy trình khởi động) phát hiện lỗi phần cứng, hệ thống sẽ biểu hiện như thế nào?",
     "options": [
-      "Tự động bỏ qua phần cứng hỏng và mở ngay trình duyệt web",
-      "Tự động định dạng lại toàn bộ dữ liệu trên ổ đĩa cứng",
-      "Chuyển ngay sang Bước 6 để yêu cầu người dùng đổi hình nền",
-      "Phát ra tiếng bíp cảnh báo, hiển thị thông báo lỗi trên màn hình và dừng hoạt động"
+      "Tự động bỏ qua thiết bị phần cứng hỏng hóc rồi mở ngay trình duyệt web cho người dùng",
+      "Tự động xóa sạch dữ liệu và định dạng lại toàn bộ phân vùng trên ổ đĩa cứng gắn trong",
+      "Chuyển ngay sang Bước 6 để yêu cầu người dùng đăng nhập và chọn lại hình nền mặc định",
+      "Phát tiếng bíp cảnh báo, hiện thông báo lỗi lên màn hình và dừng quá trình khởi động"
     ],
     "answer": 3,
     "explanation": "Theo slide 08_os (Trang 40), khi POST thất bại: máy phát tiếng bíp, hiện thông báo lỗi và ngừng quá trình khởi động."
@@ -4566,10 +4566,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Điểm khác biệt về cấu trúc giữa tập tin văn bản thô (Plain text) và tập tin nhị phân (Binary file) là gì?",
     "options": [
-      "Tập tin văn bản thô chỉ mở được bằng phần mềm chuyên dụng đóng gói",
-      "Tập tin văn bản thô không có phần header, còn tập tin nhị phân thường có header mô tả bố trí dữ liệu phía sau",
-      "Tập tin nhị phân luôn chỉ chứa các ký tự bảng mã ASCII 7-bit",
-      "Tập tin văn bản thô không thể lưu trữ mã nguồn lập trình"
+      "Tập tin văn bản thô luôn bắt buộc phải mở bằng phần mềm chuyên dụng đã đóng gói sẵn",
+      "Văn bản thô không có header, còn tập tin nhị phân thường có header mô tả dữ liệu",
+      "Tập tin nhị phân luôn chỉ được phép chứa các ký tự thuộc bảng mã ASCII chuẩn 7-bit",
+      "Tập tin văn bản thô hoàn toàn không thể dùng để lưu trữ mã nguồn các ngôn ngữ lập trình"
     ],
     "answer": 1,
     "explanation": "Plain text (như .txt, .cpp) không có header và đọc sửa trực tiếp được; Binary file (như .exe, .doc, .jpg, .mp3) thường có header mô tả cấu trúc byte."
@@ -4581,10 +4581,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Các phần mềm nào thường dùng để đọc tệp `.pdf`, và tệp có phần mở rộng `.ppt`, `.wma` tương ứng với ứng dụng nào?",
     "options": [
-      "Notepad đọc .pdf; Paint đọc .ppt; WordPad đọc .wma",
-      "Microsoft Excel đọc .pdf; Acrobat Reader đọc .ppt; Paint đọc .wma",
-      "Acrobat Reader hoặc Foxit Reader đọc .pdf; PowerPoint đọc .ppt; Windows Media Player đọc .wma",
-      "Windows Media Player đọc .pdf; Foxit Reader đọc .ppt; PowerPoint đọc .wma"
+      "Microsoft Notepad đọc .pdf; Microsoft Paint mở .ppt; Microsoft WordPad phát .wma",
+      "Microsoft Excel đọc .pdf; Adobe Acrobat Reader mở .ppt; Microsoft Paint phát .wma",
+      "Acrobat hoặc Foxit Reader đọc .pdf; PowerPoint mở .ppt; Windows Media Player phát .wma",
+      "Windows Media Player đọc .pdf; Foxit PDF Reader mở .ppt; PowerPoint phát .wma"
     ],
     "answer": 2,
     "explanation": "Acrobat Reader và Foxit Reader dùng để đọc .pdf; Microsoft PowerPoint mở .ppt; Windows Media Player phát tệp âm thanh .wma."
@@ -4596,10 +4596,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Hệ điều hành nào dưới đây KHÔNG phải hệ điều hành đa nhiệm nhiều người dùng, và hệ điều hành mã nguồn mở thông dụng nhất hiện nay là gì?",
     "options": [
-      "UNIX không phải đa nhiệm; Windows XP là mã nguồn mở",
-      "MS-DOS không phải đa nhiệm nhiều người dùng; Linux là hệ điều hành mã nguồn mở thông dụng nhất",
-      "Linux không phải đa nhiệm; macOS là hệ điều hành mã nguồn mở",
-      "Windows 2000 không phải đa nhiệm; MS-DOS là hệ điều hành mã nguồn mở"
+      "UNIX không phải đa nhiệm nhiều người dùng; Windows XP là hệ điều hành mã nguồn mở",
+      "MS-DOS không phải đa nhiệm nhiều người dùng; Linux là HĐH mã nguồn mở thông dụng nhất",
+      "Linux không phải đa nhiệm nhiều người dùng; macOS là hệ điều hành mã nguồn mở phổ biến",
+      "Windows 2000 không phải đa nhiệm nhiều người dùng; MS-DOS là hệ điều hành mã nguồn mở"
     ],
     "answer": 1,
     "explanation": "MS-DOS là hệ điều hành đơn nhiệm một người dùng (CLI); Linux là hệ điều hành mã nguồn mở phổ biến nhất hiện nay."
@@ -4611,10 +4611,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Để chống lại tấn công từ bên trong (tiến trình thực thi hoặc thay đổi dữ liệu vượt quyền hạn), hệ thống máy tính và HĐH cần hỗ trợ tối thiểu điều gì?",
     "options": [
-      "Chỉ dùng duy nhất một cấp đặc quyền chung cho mọi ứng dụng và nhân HĐH",
-      "Xóa bỏ hoàn toàn hệ thống mật khẩu đăng nhập",
-      "Cấm mọi chương trình sử dụng bộ nhớ chính RAM",
-      "Hỗ trợ ít nhất 2 mức đặc quyền riêng biệt cho chương trình bình thường và chương trình của nhân HĐH"
+      "Chỉ dùng duy nhất một cấp đặc quyền chung cho mọi ứng dụng lẫn thành phần nhân HĐH",
+      "Gỡ bỏ hoàn toàn cơ chế xác thực bằng mật khẩu đăng nhập trên toàn bộ hệ thống máy",
+      "Cấm tất cả các chương trình ứng dụng thông thường truy cập vào bộ nhớ chính RAM",
+      "Hỗ trợ ít nhất 2 mức đặc quyền riêng cho chương trình thường và nhân hệ điều hành"
     ],
     "answer": 3,
     "explanation": "Theo tài liệu Chương 5 (Trang 91), máy tính cần ít nhất 2 mức đặc quyền (User mode và Kernel mode) để kiểm soát hoạt động của tiến trình."
@@ -4641,10 +4641,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Đơn vị lưu trữ dữ liệu cơ bản của hệ điều hành là gì, và quy tắc đặt tên thư mục trên Windows cần thỏa mãn điều kiện nào?",
     "options": [
-      "Đơn vị là Partition; tên thư mục tối đa 8 ký tự và không có chữ số",
-      "Đơn vị là FAT; tên thư mục tối đa 256 ký tự và không bắt đầu bằng chữ cái",
-      "Đơn vị là Tập tin; tên thư mục không quá 255 ký tự, không trùng cùng cấp và không chứa ký tự đặc biệt (/ \\ : * ? \" < > |)",
-      "Đơn vị là Thư mục; tên thư mục bắt buộc phải có phần mở rộng .exe"
+      "Đơn vị là Partition; tên thư mục tối đa 8 ký tự, không có chữ số hoặc khoảng trắng",
+      "Đơn vị là FAT; tên thư mục tối đa 256 ký tự, không được bắt đầu bằng chữ cái Latinh",
+      "Đơn vị là Tập tin; tên thư mục tối đa 255 ký tự, không trùng cấp, tránh (/ \\ : * ? \" < > |)",
+      "Đơn vị là Thư mục; tên thư mục bắt buộc gắn kèm phần mở rộng định dạng thực thi .exe"
     ],
     "answer": 2,
     "explanation": "Tập tin (File) là đơn vị lưu trữ thông tin của HĐH; trên Windows tên thư mục/tệp tối đa 255 ký tự, không trùng tên trong cùng một thư mục cha và tránh các ký tự cấm."
@@ -4656,10 +4656,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Theo ngân hàng câu hỏi ôn tập, để cài đặt hệ điều hành Windows Vista thì dung lượng bộ nhớ RAM tối thiểu được yêu cầu là bao nhiêu, và hệ điều hành nào dưới đây dùng phổ biến trên thiết bị di động?",
     "options": [
-      "RAM tối thiểu 64 MB; Ubuntu dùng cho di động",
-      "RAM tối thiểu 128 MB; Windows Server dùng cho di động",
-      "RAM tối thiểu 1024 MB; MS-DOS dùng cho di động",
-      "RAM tối thiểu 512 MB; Android dùng cho thiết bị di động"
+      "RAM tối thiểu 64 MB; Ubuntu là HĐH phổ biến nhất cho di động",
+      "RAM tối thiểu 128 MB; Windows Server là HĐH dùng cho di động",
+      "RAM tối thiểu 1024 MB; MS-DOS là HĐH phổ biến cho di động",
+      "RAM tối thiểu 512 MB; Android dùng phổ biến cho thiết bị di động"
     ],
     "answer": 3,
     "explanation": "Yêu cầu RAM tối thiểu cho Windows Vista trong đề ôn tập là 512 MB; Android là hệ điều hành phổ biến cho thiết bị di động."
@@ -4672,9 +4672,9 @@ window.NMCNTT_QUESTIONS = [
     "question": "Mục đích chính của việc thiết lập mạng máy tính là gì?",
     "options": [
       "Trao đổi thông tin giữa các máy tính và chia sẻ dữ liệu, tài nguyên",
-      "Tăng dung lượng bộ nhớ ROM của từng máy tính đơn lẻ",
-      "Thay thế hoàn toàn vai trò của hệ điều hành trên máy cá nhân",
-      "Ngăn chặn mọi thiết bị sử dụng chung máy in văn phòng"
+      "Mở rộng dung lượng vật lý của bộ nhớ chỉ đọc ROM trên từng máy đơn lẻ",
+      "Thay thế hoàn toàn vai trò điều phối của hệ điều hành trên máy cá nhân",
+      "Ngăn chặn mọi thiết bị trong phòng ban kết nối và dùng chung máy in"
     ],
     "answer": 0,
     "explanation": "Mạng máy tính kết nối nhiều thiết bị xử lý thông tin nhằm trao đổi thông tin và chia sẻ dữ liệu, tài nguyên phần cứng/phần mềm."
@@ -4686,10 +4686,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": true,
     "question": "Ba nhóm thành phần cơ bản cấu tạo nên một hệ thống mạng máy tính gồm những gì?",
     "options": [
-      "Bộ đếm chương trình, Thanh ghi và Bộ nhớ ảo",
-      "Trình duyệt web, Tập tin văn bản thô và Bảng vectơ ngắt",
-      "Thiết bị đầu cuối, Phương tiện truyền dẫn (cáp/sóng vô tuyến) và Thiết bị liên mạng",
-      "Máy in laser, Màn hình cảm ứng và Ổ đĩa quang"
+      "Bộ đếm chương trình, các thanh ghi mục đích chung và vùng bộ nhớ ảo",
+      "Trình duyệt web đồ họa, tập tin văn bản thô và bảng vectơ ngắt hệ thống",
+      "Thiết bị đầu cuối, phương tiện truyền dẫn và các thiết bị liên mạng",
+      "Máy in laser văn phòng, màn hình cảm ứng điện dung và ổ đĩa quang DVD"
     ],
     "answer": 2,
     "explanation": "Theo slide 07_networks (Trang 6) và bản viết tay (Trang 27), mạng gồm: thiết bị đầu cuối, phương tiện kết nối và thiết bị liên mạng (router, switch, hub...)."
@@ -4717,9 +4717,9 @@ window.NMCNTT_QUESTIONS = [
     "question": "Ba cấu trúc liên kết hình học (Topology) cơ bản của mạng LAN được học trong bài giảng gồm những dạng nào?",
     "options": [
       "Mạng trục tuyến (Bus), Mạng hình sao (Star) và Mạng hình vòng (Ring)",
-      "Mạng hình tam giác, Mạng hình vuông và Mạng hình cầu",
-      "Mạng theo lô, Mạng đa chương và Mạng thời gian thực",
-      "Mạng đơn khối, Mạng phân lớp và Mạng vi nhân"
+      "Mạng hình tam giác (Delta), Mạng hình vuông (Grid) và Mạng hình cầu",
+      "Mạng xử lý theo lô (Batch), Mạng đa chương và Mạng thời gian thực",
+      "Mạng đơn khối (Monolithic), Mạng phân lớp và Mạng vi nhân (Microkernel)"
     ],
     "answer": 0,
     "explanation": "Theo slide 07_networks (Trang 13) và bản viết tay (Trang 27), ba cách lắp mạng LAN cơ bản là Bus, Star và Ring."
@@ -4731,10 +4731,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": true,
     "question": "Điểm khác biệt cơ bản giữa Hub và Switch là gì?",
     "options": [
-      "Hub phát tán tín hiệu ra mọi cổng mà không kiểm soát lưu lượng, còn Switch lọc và chuyển tiếp đúng máy đích theo địa chỉ MAC",
-      "Hub chỉ hoạt động với cáp quang, còn Switch chỉ hoạt động với sóng Bluetooth",
-      "Hub định tuyến gói tin giữa các quốc gia bằng IP, còn Switch không thể nối hai máy tính",
-      "Switch kém bảo mật hơn Hub vì luôn gửi dữ liệu tới mọi máy tính trong phòng"
+      "Hub phát tán tín hiệu ra mọi cổng, còn Switch chuyển tiếp đúng đích theo địa chỉ MAC",
+      "Hub chỉ tương thích với cáp quang đơn mốt, còn Switch chỉ truyền qua sóng Bluetooth",
+      "Hub định tuyến gói tin quốc tế bằng địa chỉ IP, còn Switch không nối được hai máy tính",
+      "Switch có mức bảo mật kém hơn Hub vì luôn sao chép và gửi gói tin tới mọi máy trong LAN"
     ],
     "answer": 0,
     "explanation": "Theo bản viết tay (Trang 27) và studocu3 (Trang 108), Hub đưa vào rồi phát tán ra mọi nút (dễ lộ thông tin nhưng tiện giám sát), trong khi Switch kiểm soát lưu lượng theo MAC."
@@ -4746,7 +4746,7 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": true,
     "question": "Hệ thống nào chịu trách nhiệm phân giải tên miền dễ nhớ (như google.com) thành địa chỉ IP số học và ngược lại?",
     "options": [
-      "DNS (Domain Name System)",
+      "DNS",
       "DHCP",
       "HTTP",
       "URL"
@@ -4761,10 +4761,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": true,
     "question": "Mạng riêng ảo VPN (Virtual Private Network) cho phép người dùng làm gì?",
     "options": [
-      "Biến đĩa cứng thành bộ nhớ RAM tốc độ cao",
-      "Tăng công suất vật lý của cáp quang lên gấp 10 lần",
-      "Chạy phần mềm diệt virus mà không cần hệ điều hành",
-      "Truy cập và vận hành mạng nội bộ của một nơi/công ty từ xa qua Internet bằng kết nối mã hóa an toàn"
+      "Chuyển đổi một phần ổ đĩa cứng chậm thành bộ nhớ RAM có tốc độ truy xuất cao",
+      "Nhân gấp 10 lần công suất truyền tải vật lý tối đa của đường dây cáp quang hiện tại",
+      "Thực thi phần mềm diệt virus độc lập mà hoàn toàn không cần cài đặt hệ điều hành",
+      "Truy cập mạng nội bộ tổ chức từ xa qua Internet bằng kết nối mã hóa an toàn"
     ],
     "answer": 3,
     "explanation": "Theo bản viết tay (Trang 28) và studocu3 (Trang 112), VPN giúp người dùng được ủy quyền kết nối vào mạng nội bộ tổ chức thông qua Internet với đường truyền mã hóa."
@@ -4806,10 +4806,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Đặc điểm nào sau đây ĐÚNG về mạng đô thị MAN (Metropolitan Area Network)?",
     "options": [
-      "Chỉ kết nối các thiết bị cá nhân trong bán kính dưới 10 mét",
-      "Là mạng lớn nhất thế giới kết nối xuyên các lục địa",
-      "Không sử dụng bất kỳ kết nối nào từ mạng cục bộ LAN",
-      "Kết nối các mạng máy tính trong phạm vi một thành phố với tốc độ băng thông rộng khoảng 1 đến 10 Mbps"
+      "Chỉ kết nối các thiết bị cá nhân không dây trong bán kính ngắn dưới 10 mét",
+      "Là hệ thống mạng lớn nhất thế giới kết nối liên thông xuyên suốt các lục địa",
+      "Hoạt động độc lập, không dùng bất kỳ kết nối nào từ mạng cục bộ LAN bên dưới",
+      "Kết nối mạng trong phạm vi thành phố với tốc độ băng thông rộng khoảng 1-10 Mbps"
     ],
     "answer": 3,
     "explanation": "Mạng MAN có quy mô vừa, nối các mạng cục bộ trong phạm vi một thành phố, rộng hơn LAN và nhỏ hơn WAN."
@@ -4821,10 +4821,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Phát biểu nào sau đây ĐÚNG về mạng diện rộng WAN (Wide Area Network)?",
     "options": [
-      "Kết nối các mạng trong nội bộ quốc gia hoặc giữa các quốc gia, trong đó Internet là mạng WAN lớn nhất",
-      "Chỉ dùng để nối hai thiết bị Bluetooth trong cùng một căn phòng",
-      "Luôn có tốc độ nhanh hơn mạng cục bộ LAN nội bộ",
-      "Không thể sử dụng công nghệ chuyển mạch gói để truyền tin"
+      "Nối các mạng trong hay giữa các quốc gia, trong đó Internet là mạng WAN lớn nhất",
+      "Chỉ dùng để ghép nối trực tiếp hai thiết bị Bluetooth ở trong cùng một căn phòng",
+      "Luôn đảm bảo tốc độ truyền dữ liệu nội bộ nhanh hơn so với mạng cục bộ LAN",
+      "Hoàn toàn không thể áp dụng công nghệ chuyển mạch gói trong quá trình truyền tin"
     ],
     "answer": 0,
     "explanation": "WAN sử dụng phương tiện truyền dẫn khoảng cách xa nối các quốc gia/lục địa và thường dùng công nghệ chuyển mạch gói."
@@ -4881,10 +4881,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Giao thức mạng không dây Wi-Fi sử dụng quy tắc CSMA/CA nhằm giải quyết vấn đề gì?",
     "options": [
-      "Phá hủy gói tin khi đường truyền bị nghẽn",
-      "Chuyển đổi tên miền thành địa chỉ IPv6",
-      "Tránh xung đột đường truyền và khắc phục vấn đề đầu cuối ẩn (Hidden terminal problem)",
-      "Cấp phát quyền truy cập bộ nhớ ảo trên đĩa cứng"
+      "Chủ động hủy gói tin khi đường truyền mạng bị nghẽn",
+      "Chuyển đổi tên miền web thành địa chỉ IPv6 chuẩn xác",
+      "Tránh xung đột đường truyền và khắc phục vấn đề đầu cuối ẩn",
+      "Cấp phát quyền truy cập bộ nhớ ảo trên ổ đĩa cứng"
     ],
     "answer": 2,
     "explanation": "CSMA/CA (Collision Avoidance) yêu cầu thiết bị chờ Access Point cấp phép trước khi gửi để tránh va chạm do không phát hiện trực tiếp được va chạm qua sóng vô tuyến."
@@ -4896,10 +4896,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Thiết bị mạng nào hoạt động trong mạng LAN giúp giảm bớt sự va chạm dữ liệu nhờ đọc địa chỉ MAC và tạo mạch ảo riêng cho hai máy liên lạc?",
     "options": [
-      "Hub",
-      "Card mạng (NIC)",
+      "Hub (Bộ tập trung tín hiệu)",
+      "NIC (Card giao tiếp mạng)",
       "Switch (Thiết bị chuyển mạch)",
-      "Repeater"
+      "Repeater (Bộ lặp tín hiệu)"
     ],
     "answer": 2,
     "explanation": "Switch đọc địa chỉ MAC của từng thiết bị, tạo mạch ảo khi hai máy liên lạc nên phân luồng hiệu quả và giảm xung đột trong LAN."
@@ -4911,9 +4911,9 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Thiết bị mạng nào có khả năng kết nối các mạng KHÁC NHAU (ví dụ nối mạng LAN với Internet) và định tuyến gói tin dựa trên địa chỉ IP?",
     "options": [
-      "Repeater",
-      "Switch",
-      "Hub",
+      "Repeater (Bộ lặp tín hiệu)",
+      "Switch (Bộ chuyển mạch)",
+      "Hub (Bộ tập trung mạng)",
       "Router (Bộ định tuyến)"
     ],
     "answer": 3,
@@ -4926,10 +4926,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Sự khác biệt giữa Bộ lặp (Repeater) và Cầu nối (Bridge) trong liên kết mạng là gì?",
     "options": [
-      "Repeater dùng cho mạng WAN toàn cầu; Bridge dùng để phát sóng Wi-Fi",
-      "Repeater truyền tín hiệu giữa hai mạng, còn Bridge chỉ chuyển tiếp những thông điệp \"có nghĩa\" giữa hai mạng tương thích",
-      "Repeater chặn toàn bộ dữ liệu; Bridge xóa sạch địa chỉ IP của gói tin",
-      "Repeater và Bridge đều bắt buộc phải dùng bảng định tuyến IP"
+      "Repeater chỉ dùng cho mạng WAN toàn cầu; Bridge chuyên dùng để phát sóng Wi-Fi cục bộ",
+      "Repeater truyền tín hiệu giữa hai mạng; Bridge chỉ chuyển thông điệp \"có nghĩa\" tương thích",
+      "Repeater chặn toàn bộ dữ liệu đi qua; Bridge tự động xóa sạch địa chỉ IP của gói tin",
+      "Cả Repeater lẫn Bridge đều bắt buộc phải duy trì và tra cứu bảng định tuyến địa chỉ IP"
     ],
     "answer": 1,
     "explanation": "Theo slide 07_networks (Trang 14), Repeater truyền tín hiệu đơn thuần, còn Bridge chỉ chuyển tiếp các thông điệp hợp lệ giữa hai mạng tương thích."
@@ -4956,10 +4956,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Sự khác nhau giữa Địa chỉ logic (IP) và Địa chỉ vật lý (MAC) là gì?",
     "options": [
-      "Địa chỉ IP cố định vĩnh viễn theo phần cứng; địa chỉ MAC thay đổi mỗi khi khởi động máy",
-      "Địa chỉ IP có thể thay đổi được; địa chỉ MAC gắn cố định trên thiết bị phần cứng (NIC) và không thay đổi được",
-      "Địa chỉ MAC dài 32 bit viết bằng số thập phân; địa chỉ IP không gắn với thiết bị nào",
-      "Chỉ có máy chủ Web mới có địa chỉ IP, còn máy cá nhân không có cả IP lẫn MAC"
+      "Địa chỉ IP cố định vĩnh viễn theo phần cứng; địa chỉ MAC đổi mỗi khi khởi động lại máy",
+      "Địa chỉ IP có thể thay đổi; địa chỉ MAC gắn cố định trên card mạng NIC và không đổi",
+      "Địa chỉ MAC dài 32 bit dạng thập phân; địa chỉ IP không gắn với bất kỳ thiết bị nào",
+      "Chỉ máy chủ Web mới có địa chỉ IP riêng, còn máy cá nhân không có cả IP lẫn địa chỉ MAC"
     ],
     "answer": 1,
     "explanation": "Theo studocu3 (Trang 107), Logical address (IP) có thể thay đổi được, còn Physical address (MAC) gắn với phần cứng NIC nên không đổi."
@@ -4971,10 +4971,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Trên hệ điều hành Windows, để kiểm tra địa chỉ IP của máy tính trong cửa sổ dòng lệnh (cmd), ta nhập lệnh nào?",
     "options": [
-      "chkdsk",
-      "format",
+      "tasklist",
+      "diskpart",
       "ipconfig",
-      "mkdir"
+      "chkdsk"
     ],
     "answer": 2,
     "explanation": "Theo studocu3 (Trang 107), nhấn Windows + R, gõ cmd rồi nhập lệnh ipconfig để xem cấu hình địa chỉ IP."
@@ -5076,10 +5076,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Hệ thống nhà cung cấp dịch vụ Internet (ISP) được chia thành các cấp nào và người dùng phổ thông kết nối qua cấp nào?",
     "options": [
-      "Gồm cấp A và cấp B; người dùng phổ thông luôn thuê đường Lease line trực tiếp",
-      "Chỉ có duy nhất một cấp ISP toàn cầu cho mọi hộ gia đình",
-      "Gồm Tier-1, Tier-2 và Access ISP (Tier-3); người dùng phổ thông kết nối qua Access ISP",
-      "Gồm LAN ISP và PAN ISP; chỉ kết nối được bằng sóng hồng ngoại"
+      "Gồm cấp A và cấp B; người dùng phổ thông luôn phải thuê đường Lease line riêng biệt",
+      "Chỉ có duy nhất một cấp nhà cung cấp ISP toàn cầu phục vụ trực tiếp mọi hộ gia đình",
+      "Gồm Tier-1, Tier-2 và Access ISP (Tier-3); người dùng kết nối qua Access ISP",
+      "Gồm LAN ISP và PAN ISP; thiết bị gia đình chỉ kết nối được bằng sóng hồng ngoại"
     ],
     "answer": 2,
     "explanation": "Theo slide 07_networks (Trang 28), có 3 cấp ISP: Tier-1 ISPs, Tier-2 ISPs và Access ISPs (Tier-3) cung cấp kết nối trực tiếp qua cáp quang, DSL, Wi-Fi..."
@@ -5107,9 +5107,9 @@ window.NMCNTT_QUESTIONS = [
     "question": "Mạng nội bộ (Intranet) của một tổ chức có đặc điểm nào sau đây?",
     "options": [
       "Mở công khai cho mọi người trên toàn thế giới truy cập tự do không cần mật khẩu",
-      "Là mạng được bảo vệ bằng mật khẩu do công ty kiểm soát và chỉ nhân viên được phép truy cập",
-      "Là tên gọi khác của trình duyệt web Google Chrome",
-      "Chỉ hoạt động trên một máy tính đơn lẻ không nối dây"
+      "Mạng có mật khẩu do công ty kiểm soát, chỉ nhân viên được phép mới truy cập",
+      "Tên gọi chuyên môn khác của trình duyệt web mã nguồn mở phổ biến Google Chrome",
+      "Hệ thống chỉ hoạt động trên một máy tính đơn lẻ hoàn toàn không nối mạng dây"
     ],
     "answer": 1,
     "explanation": "Theo studocu3 (Trang 112), Intranet là mạng nội bộ có bảo vệ mật khẩu do doanh nghiệp kiểm soát cho nhân viên sử dụng."
@@ -5121,10 +5121,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Phát biểu nào sau đây là ĐÚNG khi phân biệt Internet và World Wide Web (WWW)?",
     "options": [
-      "Internet và WWW là hai tên gọi hoàn toàn đồng nghĩa của cùng một khái niệm",
-      "Internet là tập hợp các thẻ HTML, còn WWW là hệ thống cáp ngầm dưới biển",
-      "WWW là một dịch vụ trao đổi siêu văn bản chạy trên nền tảng cơ sở hạ tầng của Internet",
-      "Internet chỉ truyền tải thư điện tử, còn WWW chỉ dùng để chơi game trực tuyến"
+      "Internet và WWW thực chất là hai tên gọi hoàn toàn đồng nghĩa của cùng một khái niệm",
+      "Internet là tập hợp các thẻ đánh dấu HTML, còn WWW là hệ thống cáp quang ngầm dưới biển",
+      "WWW là dịch vụ trao đổi siêu văn bản chạy trên nền tảng hạ tầng của mạng Internet",
+      "Internet chỉ hỗ trợ gửi thư điện tử, còn WWW chỉ dùng riêng cho trò chơi trực tuyến"
     ],
     "answer": 2,
     "explanation": "Internet là hạ tầng mạng kết nối toàn cầu, còn WWW là một dịch vụ chạy trên nền Internet sử dụng giao thức HTTP."
@@ -5136,10 +5136,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "WWW là từ viết tắt của cụm từ nào, và phần mềm dùng để hiển thị các trang web cho người dùng gọi là gì?",
     "options": [
-      "World Wide Wed; Hệ điều hành mạng",
+      "World Wide Wed; Hệ điều hành quản lý mạng nội bộ",
       "World Wide Web; Trình duyệt Web (Web browser)",
-      "Word Wide Web; Máy chủ tập tin",
-      "World Wild Web; Bộ định tuyến"
+      "Word Wide Web; Máy chủ lưu trữ tập tin từ xa",
+      "World Wild Web; Bộ định tuyến gói tin Internet"
     ],
     "answer": 1,
     "explanation": "WWW là World Wide Web; trình duyệt web (Chrome, Firefox...) là chương trình hiển thị tài liệu siêu văn bản."
@@ -5166,10 +5166,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Ngôn ngữ đánh dấu chuẩn nào dùng để viết tài liệu siêu văn bản (Web page), và thẻ `<a href=\"...\">` dùng để làm gì?",
     "options": [
-      "HTML (Hypertext Markup Language); thẻ <a> dùng để nhúng siêu liên kết (hyperlink)",
-      "XML; thẻ <a> dùng để định dạng ổ cứng",
-      "C++; thẻ <a> dùng để biên dịch mã máy",
-      "HTTP; thẻ <a> dùng để cấp phát địa chỉ IP"
+      "HTML (Hypertext Markup Language); <a> dùng nhúng siêu liên kết",
+      "XML (Extensible Markup Language); <a> dùng định dạng ổ đĩa cứng",
+      "C++ (Ngôn ngữ lập trình hướng đối tượng); <a> dùng biên dịch mã",
+      "HTTP (Hypertext Transfer Protocol); <a> dùng cấp phát địa chỉ IP"
     ],
     "answer": 0,
     "explanation": "Siêu văn bản được viết bằng HTML chứa các thẻ tag, trong đó <a href=...> dùng để gắn liên kết tới tài liệu khác."
@@ -5181,10 +5181,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Trong phát triển trang web động, cặp công nghệ nào tương ứng đúng với xử lý phía máy khách (client-side) và phía máy chủ (server-side)?",
     "options": [
-      "PHP chạy phía client-side; JavaScript chạy phía server-side",
-      "HTML chạy phía server-side; CSS chạy trong bộ nhớ ROM",
+      "PHP chạy phía client-side; JavaScript chạy phía server-side trên máy chủ",
+      "HTML chạy phía server-side; CSS được lưu cố định và chạy trong ROM",
       "JavaScript chạy phía client-side; PHP, JSP, ASP, CGI chạy phía server-side",
-      "Cả JavaScript và PHP đều chỉ chạy trên Hub và Switch"
+      "Cả JavaScript lẫn PHP đều chỉ thực thi trên thiết bị Hub và Switch"
     ],
     "answer": 2,
     "explanation": "Theo slide 07_networks (Trang 37), client-side gồm JavaScript, Java applets; server-side gồm CGI, Servlets, JSP/ASP, PHP."
@@ -5256,10 +5256,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Sự khác biệt chính giữa giao thức TCP và UDP ở tầng Transport là gì?",
     "options": [
-      "TCP luôn truyền nhanh hơn UDP vì không kiểm tra lỗi",
-      "UDP đảm bảo gửi lại mọi gói tin bị mất trước khi hiển thị",
-      "TCP đảm bảo độ tin cậy, kiểm tra lỗi và đúng thứ tự; UDP truyền nhanh hơn nhưng không kiểm tra lỗi",
-      "TCP dùng để phát video trực tiếp, còn UDP dùng để truyền tệp cần độ chính xác tuyệt đối"
+      "TCP luôn truyền nhanh hơn UDP vì giao thức này bỏ qua hoàn toàn bước kiểm tra lỗi",
+      "UDP luôn đảm bảo gửi lại toàn bộ gói tin bị thất lạc trước khi hiển thị dữ liệu",
+      "TCP tin cậy, kiểm lỗi và đúng thứ tự; UDP nhanh hơn nhưng không kiểm tra lỗi",
+      "TCP chuyên dùng phát video trực tiếp, còn UDP dùng truyền tệp cần chính xác tuyệt đối"
     ],
     "answer": 2,
     "explanation": "TCP chia nhỏ tin nhắn thành gói tin, kiểm tra lỗi và truyền lại nếu có lỗi; UDP truyền nhanh không kiểm tra lỗi, phù hợp truyền phát thời gian thực."
@@ -5301,10 +5301,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Giao thức nào dùng để GỬI thư điện tử (Email), và hai giao thức nào phổ biến dùng để NHẬN thư từ máy chủ về máy khách?",
     "options": [
-      "FTP dùng để gửi thư; HTTP dùng để nhận thư",
-      "SMTP dùng để gửi thư; POP3 và IMAP dùng để nhận thư",
-      "Telnet dùng để gửi thư; DNS dùng để nhận thư",
-      "UDP dùng để gửi thư; SSH dùng để nhận thư"
+      "FTP chuyên dùng để gửi thư; HTTP chuyên dùng để nhận thư về máy",
+      "SMTP dùng để gửi thư; POP3 và IMAP dùng để nhận thư về máy khách",
+      "Telnet chuyên dùng để gửi thư; DNS chuyên dùng để nhận thư về máy",
+      "UDP chuyên dùng để gửi thư; SSH chuyên dùng để nhận thư về máy khách"
     ],
     "answer": 1,
     "explanation": "SMTP (Simple Mail Transfer Protocol) dùng để gửi email; POP3 và IMAP dùng để tải/truy cập email từ máy chủ về máy khách."
@@ -5316,10 +5316,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Trong các dịch vụ Internet sau, giao thức nào chuyên dùng để truyền tải tập tin và giao thức nào dùng để điều khiển máy tính từ xa có bảo mật?",
     "options": [
-      "HTTP truyền tập tin; POP3 điều khiển từ xa",
-      "NNTP truyền tập tin; VoIP điều khiển từ xa",
-      "DNS truyền tập tin; SMTP điều khiển từ xa",
-      "FTP truyền tập tin; SSH điều khiển từ xa an toàn"
+      "HTTP truyền tải tập tin; POP3 điều khiển máy tính từ xa an toàn",
+      "NNTP truyền tải tập tin; VoIP điều khiển máy tính từ xa an toàn",
+      "DNS truyền tải tập tin; SMTP điều khiển máy tính từ xa an toàn",
+      "FTP truyền tải tập tin; SSH điều khiển máy tính từ xa an toàn"
     ],
     "answer": 3,
     "explanation": "FTP (File Transfer Protocol) dùng truyền tải tập tin; SSH (Secured Shells) dùng truy cập và điều khiển từ xa an toàn hơn Telnet."
@@ -5331,10 +5331,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Virus máy tính được định nghĩa chính xác là gì?",
     "options": [
-      "Một loại bệnh sinh học lây lan qua màn hình máy tính cho người dùng",
-      "Một chương trình hoặc đoạn mã có khả năng tự nhân bản, sao chép chính nó từ đối tượng lây nhiễm này sang đối tượng khác để phá hoại",
-      "Một kỹ sư mạng đang sao lưu dữ liệu hợp pháp trên máy chủ",
-      "Một phần mềm tiện ích chính hãng giúp dọn dẹp tập tin rác"
+      "Một loại bệnh sinh học có thể lây lan qua màn hình máy tính sang mắt người sử dụng",
+      "Chương trình hoặc đoạn mã tự nhân bản sang đối tượng khác nhằm mục đích phá hoại",
+      "Một kỹ sư quản trị mạng đang thực hiện thao tác sao lưu dữ liệu hợp pháp trên máy chủ",
+      "Một phần mềm tiện ích chính hãng được cài sẵn giúp dọn dẹp tập tin rác định kỳ"
     ],
     "answer": 1,
     "explanation": "Virus máy tính là chương trình phần mềm có khả năng tự sao chép chính nó gắn vào đối tượng lây nhiễm để gây hại hoặc đánh cắp dữ liệu."
@@ -5376,10 +5376,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Loại phần mềm độc hại nào có khả năng TỰ SAO CHÉP và lây lan rộng qua mạng một cách độc lập mà không cần gắn vào tệp vật chủ hay chờ người dùng kích hoạt?",
     "options": [
-      "Virus macro",
+      "Macro virus (Virus macro)",
       "Worm (Sâu máy tính)",
-      "Trojan Horse",
-      "Adware"
+      "Trojan Horse (Ngựa Troy)",
+      "Adware (Mã quảng cáo)"
     ],
     "answer": 1,
     "explanation": "Worm là mã độc độc lập có sức lây lan rộng và nhanh qua mạng mà không cần tệp vật chủ như virus thông thường."
@@ -5391,10 +5391,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Cơ chế của một cuộc tấn công Trojan - Backdoor diễn ra như thế nào?",
     "options": [
-      "Trojan Server được cài trên máy nạn nhân để mở cổng dịch vụ; Hacker điều khiển máy nạn nhân từ xa bằng Trojan Client",
-      "Trojan tự động nâng cấp bản vá bảo mật cho hệ điều hành nạn nhân",
-      "Trojan Client bị cài trên máy nạn nhân còn Hacker dùng tường lửa để chặn kết nối",
-      "Hacker chỉ cần gửi một bức ảnh tĩnh mà không cần bất kỳ phần mềm nào trên máy nạn nhân"
+      "Trojan Server cài trên máy nạn nhân mở cổng; Hacker điều khiển qua Trojan Client",
+      "Trojan tự động tải và nâng cấp các bản vá bảo mật cho hệ điều hành máy nạn nhân",
+      "Trojan Client cài lén trên máy nạn nhân còn Hacker bật tường lửa để chặn kết nối",
+      "Hacker chỉ cần gửi một tệp ảnh tĩnh mà không cần cài phần mềm nào ở máy nạn nhân"
     ],
     "answer": 0,
     "explanation": "Theo studocu1 (Q84-85) và 07_networks (Trang 50-51), Trojan Server cài lén trên máy nạn nhân mở sẵn cửa sau (backdoor) để Hacker dùng Trojan Client điều khiển từ xa."
@@ -5406,10 +5406,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Spyware và Adware lần lượt là loại phần mềm gây hại nào?",
     "options": [
-      "Phần mềm tăng tốc tải xuống và phần mềm nén dữ liệu",
-      "Phần mềm tạo ổ đĩa ảo và phần mềm học ngoại ngữ",
-      "Spyware là phần mềm gián điệp theo dõi đánh cắp thông tin; Adware là phần mềm quảng cáo bất hợp pháp tự mở popup hoặc đổi trang chủ",
-      "Spyware là tường lửa phần cứng; Adware là bộ định tuyến không dây"
+      "Phần mềm chuyên tăng tốc độ tải xuống và phần mềm nén dữ liệu văn bản trên đĩa",
+      "Phần mềm tạo ổ đĩa ảo trên bộ nhớ và phần mềm hỗ trợ học ngoại ngữ trực tuyến",
+      "Spyware theo dõi, đánh cắp thông tin; Adware tự bật popup hoặc đổi trang chủ",
+      "Spyware là tường lửa phần cứng bảo vệ; Adware là bộ định tuyến sóng không dây"
     ],
     "answer": 2,
     "explanation": "Theo slide 07_networks (Trang 52-53), Spyware theo dõi tập hợp thông tin người dùng, còn Adware cố tình đổi trang chủ/tìm kiếm mặc định và bật popup quảng cáo."
@@ -5436,10 +5436,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Tấn công từ chối dịch vụ DoS / DDoS (Denial of Service) nhằm mục đích gì?",
     "options": [
-      "Đánh cắp mật khẩu bằng cách giả mạo email ngân hàng",
-      "Làm quá tải tài nguyên hệ thống máy chủ khiến người dùng hợp lệ không thể truy cập dịch vụ",
-      "Tự động sửa lỗi cấu hình BIOS từ xa",
-      "Tăng tốc độ phân giải tên miền DNS của máy chủ"
+      "Đánh cắp mật khẩu bằng cách giả mạo thư điện tử và trang web ngân hàng",
+      "Làm quá tải tài nguyên máy chủ khiến người dùng hợp lệ không truy cập được",
+      "Tự động can thiệp và sửa lỗi cấu hình thiết lập BIOS từ xa qua Internet",
+      "Gia tăng tốc độ phân giải tên miền web của các hệ thống máy chủ DNS"
     ],
     "answer": 1,
     "explanation": "DoS/DDoS làm ngập lụt máy chủ bằng lượng yêu cầu khổng lồ gây tê liệt và gián đoạn dịch vụ."
@@ -5452,8 +5452,8 @@ window.NMCNTT_QUESTIONS = [
     "question": "Kỹ thuật tấn công giả mạo email hoặc website của ngân hàng, tổ chức uy tín để lừa người dùng tự nhập thông tin nhạy cảm gọi là gì?",
     "options": [
       "Phishing (Tấn công lừa đảo)",
-      "Paging (Phân trang)",
-      "Spooling (Cuộn)",
+      "Paging (Phân trang bộ nhớ)",
+      "Spooling (Cuộn dữ liệu)",
       "Bootstrapping (Khởi động)"
     ],
     "answer": 0,
@@ -5466,10 +5466,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Thuật ngữ nào sau đây KHÔNG phải là một loại mã độc mà chỉ tình huống phần mềm diệt virus báo nhầm một tệp an toàn là mã độc?",
     "options": [
-      "Trojan",
-      "Worm",
-      "Rootkit",
-      "False Positive"
+      "Trojan (Mã độc giả mạo)",
+      "Worm (Sâu máy tính lây lan)",
+      "Rootkit (Bộ công cụ ẩn quyền)",
+      "False Positive (Dương tính giả)"
     ],
     "answer": 3,
     "explanation": "False Positive (dương tính giả) là hiện tượng phần mềm chống virus nhận diện nhầm một chương trình sạch thành phần mềm độc hại."
@@ -5481,10 +5481,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Tường lửa (Firewall) có chức năng chính là gì?",
     "options": [
-      "Tự động sao lưu ổ đĩa cứng sang thiết bị USB mỗi ngày",
-      "Ngăn chặn và kiểm soát các truy cập trái phép ra vào mạng dựa trên các quy tắc bảo mật",
-      "Tăng tốc độ xung nhịp CPU khi chơi game trực tuyến",
-      "Thay thế hoàn toàn nhu cầu cài đặt hệ điều hành"
+      "Tự động sao lưu toàn bộ ổ cứng sang thiết bị USB gắn ngoài",
+      "Ngăn chặn, kiểm soát truy cập trái phép ra vào mạng theo quy tắc bảo mật",
+      "Tăng tốc độ xung nhịp vật lý của CPU khi chơi trò chơi trực tuyến",
+      "Thay thế hoàn toàn nhu cầu cài đặt hệ điều hành trên máy tính"
     ],
     "answer": 1,
     "explanation": "Firewall đóng vai trò rào chắn giữa mạng nội bộ và bên ngoài để lọc gói tin theo tập quy tắc an toàn."
@@ -5511,10 +5511,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": true,
     "question": "Theo ghi chép bài giảng viết tay, chu trình sống cơ bản của một phần mềm diễn ra theo thứ tự nào?",
     "options": [
-      "Dùng -> Phát triển -> Nâng cấp -> Lỗi",
+      "Dùng -> Phát triển -> Nâng cấp -> Lỗi -> Hủy bỏ",
       "Phát triển -> Dùng -> Lỗi -> Nâng cấp -> Dùng",
-      "Lỗi -> Thiết kế -> Phát triển -> Hủy bỏ",
-      "Nâng cấp -> Kiểm thử -> Phân tích -> Dùng"
+      "Lỗi -> Thiết kế -> Phát triển -> Dùng -> Hủy bỏ",
+      "Nâng cấp -> Kiểm thử -> Phân tích -> Dùng -> Lỗi"
     ],
     "answer": 1,
     "explanation": "Sơ đồ vòng đời viết tay Trang 22 ghi rõ: Phát triển -> Dùng -> Lỗi -> Nâng cấp -> Dùng."
@@ -5527,9 +5527,9 @@ window.NMCNTT_QUESTIONS = [
     "question": "Khi thiết kế giao diện người dùng (Human Interface) trong giai đoạn Design, kiến thức của hai lĩnh vực nào được áp dụng trực tiếp?",
     "options": [
       "Tâm lý học (Psychology) và Công thái học (Ergonomics)",
-      "Vật lý lượng tử và Hóa học",
-      "Kế toán và Kiểm toán",
-      "Địa lý học và Sinh học"
+      "Vật lý lượng tử và Hóa học hữu cơ ứng dụng",
+      "Kế toán quản trị và Kiểm toán tài chính doanh nghiệp",
+      "Địa lý học tự nhiên và Sinh học phân tử nâng cao"
     ],
     "answer": 0,
     "explanation": "Slide 12 nêu rõ: Human interface liên quan đến psychology và ergonomics, và ghi chép viết tay nhấn mạnh thiết kế giao diện phần mềm là phần khó."
@@ -5541,10 +5541,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": true,
     "question": "Sự khác biệt giữa Validation testing và Defect testing là gì?",
     "options": [
-      "Validation testing dùng cho phần cứng, Defect testing dùng cho phần mềm",
-      "Validation testing xác nhận hệ thống đáp ứng yêu cầu khách hàng, còn Defect testing nhằm tìm ra lỗi (bugs)",
-      "Validation testing chỉ chạy sau khi khách hàng thanh toán, Defect testing chạy trước khi viết code",
-      "Validation testing chỉ dùng hộp trắng, Defect testing chỉ dùng hộp đen"
+      "Validation testing chỉ dùng cho phần cứng, Defect testing chỉ dùng cho phần mềm",
+      "Validation xác nhận đáp ứng yêu cầu khách hàng, Defect nhằm tìm ra lỗi (bugs)",
+      "Validation chạy sau khi khách thanh toán, Defect chạy trước khi bắt đầu viết code",
+      "Validation chỉ dùng kiểm thử hộp trắng, Defect chỉ dùng kiểm thử hộp đen"
     ],
     "answer": 1,
     "explanation": "Trang 23 viết tay và Slide 14 định nghĩa: Validation testing xác nhận hệ thống đáp ứng đặc tả/yêu cầu khách hàng, còn Defect testing để tìm lỗi."
@@ -5556,10 +5556,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": true,
     "question": "Nhược điểm lớn nhất của mô hình Thác nước (Waterfall) theo ghi chép bài giảng là gì?",
     "options": [
-      "Rất khó triển khai đối với các dự án nhỏ",
-      "Không được quay lại bước trước nên không phù hợp với những dự án lớn hoặc hay thay đổi",
-      "Không có giai đoạn kiểm thử phần mềm",
-      "Khách hàng được xem sản phẩm quá sớm"
+      "Rất khó triển khai và lập kế hoạch ngay cả với các dự án quy mô nhỏ",
+      "Không quay lại bước trước nên không hợp dự án lớn hay dễ đổi yêu cầu",
+      "Thiếu hẳn giai đoạn kiểm thử phần mềm trước khi bàn giao cho khách hàng",
+      "Khách hàng được tiếp cận và phản hồi bản mẫu sản phẩm quá sớm"
     ],
     "answer": 1,
     "explanation": "Trang 24 ghi chú rõ: Waterfall dễ triển khai nhưng không quay lại được nên không phù hợp cho dự án lớn."
@@ -5571,10 +5571,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": true,
     "question": "Theo bài giảng, mô hình Tăng trưởng (Incremental model) hoạt động như thế nào?",
     "options": [
-      "Chờ hoàn thành toàn bộ hệ thống một lần rồi mới bàn giao cho khách hàng",
-      "Chia yêu cầu thành nhiều story độc lập, mỗi story chạy theo Waterfall để ra sản phẩm nhỏ rồi gom lại thành sản phẩm lớn",
-      "Bỏ qua giai đoạn phân tích và thiết kế để viết code ngay",
-      "Chỉ chạy kiểm thử sau khi sản phẩm đã vận hành 5 năm"
+      "Chờ hoàn thành toàn bộ hệ thống một lần rồi mới bàn giao sản phẩm cho khách",
+      "Chia yêu cầu thành các story độc lập chạy Waterfall rồi gom thành sản phẩm lớn",
+      "Bỏ qua giai đoạn phân tích và thiết kế chi tiết để viết mã nguồn ngay từ đầu",
+      "Chỉ tiến hành kiểm thử toàn diện sau khi hệ thống đã vận hành ổn định 5 năm"
     ],
     "answer": 1,
     "explanation": "Trang 24 ghi: Từ yêu cầu chia thành nhiều story độc lập, mỗi story chạy Waterfall ra sản phẩm nhỏ rồi gom thành sản phẩm lớn; ưu điểm là triển khai sớm, nhược điểm là rất khó triển khai."
@@ -5586,10 +5586,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": true,
     "question": "Kỹ thuật Pair Programming (Lập trình cặp) trong Extreme Programming có đặc điểm gì?",
     "options": [
-      "Hai lập trình viên làm việc ở hai công ty khác nhau và không trao đổi",
-      "Hai lập trình viên cùng làm việc trên một máy tính, một người viết code và một người rà soát",
-      "Hai nhóm lập trình viết cùng một chức năng để thi đấu rồi bỏ một bản",
-      "Một lập trình viên làm việc với hai máy tính cùng lúc"
+      "Hai lập trình viên làm việc từ xa hoàn toàn và không trao đổi trực tiếp",
+      "Hai lập trình viên dùng chung một máy, một người viết code, một người rà soát",
+      "Hai nhóm lập trình viết trùng một chức năng để chọn ra bản tốt hơn rồi bỏ bản kia",
+      "Một lập trình viên thao tác đồng thời trên hai máy tính chạy hai hệ điều hành"
     ],
     "answer": 1,
     "explanation": "Pair Programming (một thực hành của XP/Agile) giúp giảm lỗi sớm và chia sẻ tri thức nhờ hai người cùng phối hợp trên một bài toán."
@@ -5601,10 +5601,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": true,
     "question": "Khái niệm Design Patterns (Mẫu thiết kế) trong Công nghệ phần mềm bắt nguồn từ lĩnh vực nào?",
     "options": [
-      "Ngành kiến trúc (công trình của Christopher Alexander)",
-      "Ngành sinh học phân tử",
-      "Ngành kế toán tài chính",
-      "Ngành thiên văn học"
+      "Ngành kiến trúc (Christopher Alexander)",
+      "Ngành sinh học phân tử và di truyền học",
+      "Ngành kế toán quản trị và kiểm toán",
+      "Ngành thiên văn học và vật lý vũ trụ"
     ],
     "answer": 0,
     "explanation": "Ghi chú mực đỏ Trang 24 và Slide 26 nêu rõ: Design patterns là các mẫu thiết kế có sẵn cho vấn đề lặp lại, bắt nguồn từ ngành kiến trúc (Christopher Alexander)."
@@ -5616,10 +5616,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": true,
     "question": "Hai hoạt động cốt lõi của Quản trị dự án phần mềm (Project Management) được nhấn mạnh trong bài giảng là gì?",
     "options": [
-      "Viết mã nguồn và thiết kế giao diện",
-      "Lập kế hoạch phát triển (Project Planning) và Giám sát, kiểm soát tiến độ (Monitoring and Control)",
-      "Bẻ khóa phần mềm và thử nghiệm phần cứng",
-      "Chỉ tuyển dụng nhân sự mới"
+      "Viết mã nguồn tối ưu và thiết kế giao diện đồ họa người dùng",
+      "Lập kế hoạch phát triển và Giám sát, kiểm soát tiến độ dự án",
+      "Bẻ khóa phần mềm thương mại và kiểm tra độ bền linh kiện cứng",
+      "Chỉ phụ trách tuyển dụng nhân sự mới và chấm công hằng ngày"
     ],
     "answer": 1,
     "explanation": "Trang 24 viết tay và Slide 22 nêu hai trụ cột của quản trị dự án là Project Planning và Project Monitoring & Control."
@@ -5631,10 +5631,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Mục tiêu chính của ngành Công nghệ phần mềm (Software Engineering) là gì?",
     "options": [
-      "Chỉ tập trung viết mã nguồn càng nhanh càng tốt",
-      "Tạo ra phần mềm chất lượng cao, đúng thời hạn, trong ngân sách cho phép và dễ bảo trì",
-      "Tạo ra phần mềm miễn phí cho mọi người",
-      "Tạo ra phần cứng máy tính mạnh mẽ"
+      "Chỉ tập trung viết mã nguồn nhanh nhất có thể mà bỏ qua quy trình thiết kế",
+      "Tạo ra phần mềm chất lượng cao, đúng hạn, trong ngân sách và dễ bảo trì",
+      "Tạo ra phần mềm miễn phí cho mọi người dùng trên tất cả nền tảng mạng",
+      "Tạo ra phần cứng máy tính mạnh mẽ để thay thế hoàn toàn phần mềm ứng dụng"
     ],
     "answer": 1,
     "explanation": "Software Engineering áp dụng các nguyên lý kỹ thuật để phát triển phần mềm chất lượng cao, chi phí thấp, đúng hạn, làm hài lòng khách hàng và dễ bảo trì."
@@ -5661,10 +5661,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Công cụ CASE (Computer-Aided Software Engineering) được sử dụng để làm gì?",
     "options": [
-      "Tự động hóa hoàn toàn quá trình thiết kế phần cứng",
-      "Hỗ trợ tự động hóa các bước trong quy trình phát triển phần mềm như lập kế hoạch, vẽ biểu đồ và quản lý dự án",
-      "Thay thế hoàn toàn vai trò của lập trình viên",
-      "Chỉ dùng để soạn thảo văn bản hành chính"
+      "Tự động hóa hoàn toàn thiết kế mạch điện và quy trình sản xuất phần cứng",
+      "Hỗ trợ tự động hóa các khâu phát triển phần mềm như lập kế hoạch, vẽ biểu đồ",
+      "Thay thế hoàn toàn vai trò phân tích, lập trình và kiểm thử của con người",
+      "Chỉ phục vụ việc soạn thảo văn bản hành chính và lưu trữ bảng lương nội bộ"
     ],
     "answer": 1,
     "explanation": "CASE tools (như Git, Trello, Slack, công cụ mô phỏng và thiết kế giao diện) hỗ trợ kỹ sư phần mềm làm việc hiệu quả trong các khâu phát triển."
@@ -5676,10 +5676,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Trong giai đoạn Phân tích yêu cầu (Requirement Analysis), câu hỏi quan trọng nhất cần trả lời là gì?",
     "options": [
-      "Phần mềm sẽ được viết bằng ngôn ngữ lập trình gì?",
-      "Phần mềm sẽ có giao diện màu gì?",
-      "Phần mềm cần phải làm gì (WHAT) để giải quyết vấn đề của khách hàng?",
-      "Cần bao nhiêu máy chủ để chạy phần mềm?"
+      "Phần mềm sẽ được viết bằng ngôn ngữ lập trình và công cụ nào?",
+      "Phần mềm sẽ dùng tông màu và bố cục giao diện nào là chính?",
+      "Phần mềm cần phải làm gì (WHAT) để giải quyết vấn đề khách hàng?",
+      "Cần thuê bao nhiêu máy chủ vật lý để triển khai hệ thống mạng?"
     ],
     "answer": 2,
     "explanation": "Giai đoạn Phân tích tập trung trả lời câu hỏi WHAT (yêu cầu và đặc tả), còn giai đoạn Thiết kế tập trung trả lời câu hỏi HOW."
@@ -5691,10 +5691,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Kết quả đầu ra (Output) quan trọng nhất của giai đoạn Phân tích yêu cầu là gì?",
     "options": [
-      "Mã nguồn hoàn chỉnh (Source code)",
-      "Tài liệu đặc tả yêu cầu phần mềm (SRS - Software Requirements Specification)",
-      "Sản phẩm phần mềm đóng gói",
-      "Biểu đồ cơ sở dữ liệu vật lý"
+      "Mã nguồn hoàn chỉnh (Source code) đã biên dịch",
+      "Tài liệu đặc tả yêu cầu phần mềm (SRS)",
+      "Gói sản phẩm phần mềm đóng gói hoàn chỉnh",
+      "Biểu đồ thiết kế cơ sở dữ liệu vật lý chi tiết"
     ],
     "answer": 1,
     "explanation": "Tài liệu đặc tả yêu cầu phần mềm (SRS / Software requirements document) ghi nhận các yêu cầu và đặc tả kỹ thuật làm cơ sở cho thiết kế."
@@ -5706,10 +5706,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Hoạt động chính trong giai đoạn Cài đặt (Implementation) là gì?",
     "options": [
-      "Phỏng vấn khách hàng để lấy yêu cầu",
-      "Viết tài liệu hướng dẫn sử dụng cho người dùng cuối",
+      "Phỏng vấn khách hàng để thu thập và thống nhất yêu cầu ban đầu",
+      "Viết tài liệu hướng dẫn cài đặt và sử dụng cho người dùng cuối",
       "Viết mã nguồn (Coding), tạo tệp dữ liệu và phát triển cơ sở dữ liệu",
-      "Lập kế hoạch ngân sách dự án"
+      "Lập kế hoạch ngân sách, tiến độ và phân bổ nhân sự cho dự án"
     ],
     "answer": 2,
     "explanation": "Giai đoạn Implementation dùng ngôn ngữ lập trình để hiện thực hóa thiết kế thành chương trình và cơ sở dữ liệu thực tế."
@@ -5721,10 +5721,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Mô hình phát triển phần mềm nào có đặc điểm thực hiện tuần tự, xong bước này mới qua bước khác và không được quay lại sửa đổi?",
     "options": [
-      "Agile",
-      "Prototyping",
+      "Agile (Linh hoạt)",
+      "Prototyping (Làm bản mẫu)",
       "Waterfall (Thác nước)",
-      "Incremental"
+      "Incremental (Tăng trưởng)"
     ],
     "answer": 2,
     "explanation": "Mô hình Waterfall (Thác nước) đi tuần tự từ Phân tích -> Thiết kế -> Cài đặt -> Kiểm thử, rất cứng nhắc và không quay lại bước trước."
@@ -5736,10 +5736,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Phương pháp Prototyping (Làm bản mẫu) giúp giải quyết vấn đề gì?",
     "options": [
-      "Giúp xác định yêu cầu chính xác hơn bằng cách cho khách hàng xem và phản hồi sớm trên bản nháp",
-      "Giúp viết code nhanh hơn mà không cần thiết kế",
-      "Giúp loại bỏ hoàn toàn giai đoạn kiểm thử",
-      "Giúp giảm chi phí mua sắm phần cứng"
+      "Xác định yêu cầu chính xác hơn nhờ cho khách hàng phản hồi sớm trên bản nháp",
+      "Viết mã nguồn nhanh hơn mà không cần bất kỳ bước phân tích hay thiết kế nào",
+      "Loại bỏ hoàn toàn giai đoạn kiểm thử lỗi trước khi bàn giao cho khách hàng",
+      "Giảm thiểu chi phí mua sắm máy chủ vật lý và bản quyền phần mềm hệ thống"
     ],
     "answer": 0,
     "explanation": "Prototyping tạo phiên bản sơ khai để khách hàng hình dung và góp ý sớm, giảm sai sót ở bước phân tích yêu cầu."
@@ -5751,10 +5751,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Đặc điểm nổi bật của mô hình Agile là gì?",
     "options": [
-      "Lập kế hoạch cứng nhắc cho toàn bộ dự án ngay từ đầu và không thay đổi",
-      "Phát triển lặp (Iterative), linh hoạt và sẵn sàng chấp nhận thay đổi yêu cầu thường xuyên",
-      "Không cần viết bất kỳ tài liệu hay thiết kế nào",
-      "Chỉ áp dụng được cho dự án có một lập trình viên"
+      "Lập kế hoạch cố định cho toàn dự án ngay từ đầu và hạn chế mọi sửa đổi",
+      "Phát triển lặp, linh hoạt và sẵn sàng tiếp nhận thay đổi yêu cầu thường xuyên",
+      "Không cần tạo bất kỳ tài liệu đặc tả, bản vẽ thiết kế hay kịch bản kiểm thử",
+      "Chỉ phù hợp cho những dự án nhỏ có duy nhất một lập trình viên thực hiện"
     ],
     "answer": 1,
     "explanation": "Agile chia dự án thành các vòng lặp ngắn, bàn giao liên tục và thích ứng nhanh với thay đổi từ khách hàng."
@@ -5766,10 +5766,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Trong thiết kế phần mềm, Coupling (Tính phụ thuộc) đo lường điều gì?",
     "options": [
-      "Độ phức tạp bên trong của một module",
-      "Mức độ phụ thuộc lẫn nhau giữa các module với nhau",
-      "Số lượng dòng code của một module",
-      "Tốc độ thực thi của một hàm"
+      "Độ phức tạp thuật toán bên trong của từng module riêng lẻ",
+      "Mức độ phụ thuộc lẫn nhau giữa các module trong hệ thống",
+      "Tổng số dòng mã nguồn và chú thích có trong một module",
+      "Tốc độ xử lý trung bình của một hàm khi chạy trên CPU"
     ],
     "answer": 1,
     "explanation": "Coupling phản ánh mức độ liên kết phụ thuộc giữa các module khác nhau; thiết kế tốt cần giảm thiểu sự phụ thuộc này."
@@ -5781,9 +5781,9 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Mục tiêu của thiết kế phần mềm hướng mô-đun tốt là đạt được trạng thái nào?",
     "options": [
-      "High Coupling và Low Cohesion",
-      "Low Coupling và Low Cohesion",
-      "High Coupling và High Cohesion",
+      "High Coupling (Phụ thuộc cao) và Low Cohesion (Gắn kết thấp)",
+      "Low Coupling (Phụ thuộc thấp) và Low Cohesion (Gắn kết thấp)",
+      "High Coupling (Phụ thuộc cao) và High Cohesion (Gắn kết cao)",
       "Low Coupling (Phụ thuộc thấp) và High Cohesion (Gắn kết cao)"
     ],
     "answer": 3,
@@ -5796,10 +5796,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Cohesion (Tính gắn kết) trong một module đề cập đến điều gì?",
     "options": [
-      "Mối quan hệ phụ thuộc giữa module đó với các module khác",
-      "Sự liên quan chặt chẽ về mặt logic và chức năng giữa các thành phần bên trong module đó",
-      "Kích thước tệp mã nguồn của module",
-      "Số lượng biến toàn cục được khai báo"
+      "Mức độ phụ thuộc chặt chẽ giữa module đó với các module khác bên ngoài",
+      "Sự liên quan chặt chẽ về logic và chức năng bên trong cùng một module",
+      "Kích thước tệp mã nguồn và số lượng dòng lệnh khai báo trong module",
+      "Số lượng biến toàn cục và hằng số được chia sẻ trên toàn hệ thống"
     ],
     "answer": 1,
     "explanation": "Cohesion cao nghĩa là các thành phần bên trong một module cùng phục vụ chặt chẽ cho một nhiệm vụ logic thống nhất."
@@ -5826,10 +5826,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Kiểm thử hộp trắng (White-box / Glass-box testing) thường do ai thực hiện?",
     "options": [
-      "Khách hàng đặt hàng phần mềm",
-      "Người dùng cuối",
-      "Lập trình viên (Developer) nắm rõ mã nguồn",
-      "Nhân viên kinh doanh"
+      "Khách hàng đại diện đặt hàng phần mềm",
+      "Người dùng cuối trực tiếp thao tác",
+      "Lập trình viên nắm rõ mã nguồn",
+      "Nhân viên kinh doanh và tư vấn"
     ],
     "answer": 2,
     "explanation": "Kiểm thử hộp trắng đòi hỏi hiểu rõ cấu trúc code, nhánh điều kiện và vòng lặp bên trong nên thường do lập trình viên thực hiện."
@@ -5841,10 +5841,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Khi bạn mua một phần mềm thương mại có bản quyền, thực chất bạn đang mua cái gì?",
     "options": [
-      "Quyền sở hữu trí tuệ tuyệt đối của phần mềm đó",
-      "Toàn bộ mã nguồn của phần mềm",
-      "Giấy phép (License) để sử dụng phần mềm theo các điều khoản quy định",
-      "Quyền sao chép và bán lại phần mềm cho người khác"
+      "Quyền sở hữu trí tuệ tuyệt đối đối với toàn bộ phần mềm đó",
+      "Toàn bộ mã nguồn gốc và quyền tùy biến kiến trúc bên trong",
+      "Giấy phép (License) sử dụng phần mềm theo điều khoản quy định",
+      "Quyền tự do sao chép hàng loạt và bán lại cho người dùng khác"
     ],
     "answer": 2,
     "explanation": "Người dùng mua quyền sử dụng (Software License) chứ không mua quyền sở hữu phần mềm hay mã nguồn."
@@ -5871,10 +5871,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Đặc điểm nào sau đây thể hiện sự khác biệt giữa phần mềm và phần cứng?",
     "options": [
-      "Phần mềm có thể cầm nắm trực tiếp và bị hao mòn cơ học theo thời gian",
-      "Phần mềm vô hình, linh hoạt dễ chỉnh sửa, phụ thuộc con người và đa dạng về môi trường vận hành",
-      "Phần mềm không phụ thuộc vào hệ điều hành hay thiết bị",
-      "Phần mềm sau khi viết xong không thể chỉnh sửa được nữa"
+      "Phần mềm có thể cầm nắm trực tiếp và bị hao mòn cơ học theo thời gian dùng",
+      "Phần mềm vô hình, dễ chỉnh sửa, phụ thuộc con người và đa dạng môi trường",
+      "Phần mềm hoạt động độc lập, không phụ thuộc hệ điều hành hay phần cứng nào",
+      "Phần mềm sau khi biên dịch phát hành sẽ hoàn toàn không thể chỉnh sửa nữa"
     ],
     "answer": 1,
     "explanation": "Slide nhấn mạnh phần mềm khác phần cứng ở chỗ: không thể chạm vào (cannot touch), linh hoạt dễ sửa, phụ thuộc con người và đa dạng môi trường/HĐH/thiết bị."
@@ -5886,10 +5886,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Trong nhóm công cụ CASE, Git thuộc loại công cụ hỗ trợ nào?",
     "options": [
-      "Thiết kế giao diện (Interface design)",
+      "Thiết kế giao diện người dùng (Interface design)",
       "Quản lý cấu hình và phiên bản (Configuration management)",
-      "Giả lập phần mềm (Simulation)",
-      "Lập kế hoạch tài chính"
+      "Giả lập và mô phỏng hệ thống (Software simulation)",
+      "Lập kế hoạch tài chính dự án (Financial planning)"
     ],
     "answer": 1,
     "explanation": "Slide CASE tools liệt kê Git là công cụ Configuration management, còn Slack và Trello thuộc nhóm Collaboration."
@@ -5901,10 +5901,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Vì sao có những phần mềm sau khi đưa vào sử dụng lại không thể nâng cấp hoặc cải tiến chức năng (Enhancement) được?",
     "options": [
-      "Do ngôn ngữ lập trình không hỗ trợ sửa đổi",
-      "Do kỹ sư cẩu thả hoặc gấp gáp thời gian nên không tuân thủ đúng quy tắc và tài liệu trong giai đoạn phát triển",
-      "Do hệ điều hành tự động khóa mã nguồn sau 1 năm",
-      "Do phần mềm không cần bảo trì sau khi phát hành"
+      "Do ngôn ngữ lập trình bậc cao không cho phép chỉnh sửa lại sau khi biên dịch",
+      "Do làm cẩu thả hoặc gấp gáp nên thiếu tuân thủ quy tắc và tài liệu phát triển",
+      "Do hệ điều hành tự động khóa cứng toàn bộ mã nguồn sau đúng một năm sử dụng",
+      "Do phần mềm đạt mức hoàn hảo nên không còn nhu cầu bảo trì sau khi phát hành"
     ],
     "answer": 1,
     "explanation": "Theo studocu3 Chương 8, việc làm cẩu thả hoặc chạy gấp thời gian khiến quy tắc thiết kế và tài liệu không được đảm bảo, dẫn đến không thể nâng cấp về sau."
@@ -5916,10 +5916,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Trong giai đoạn Analysis Stage, điểm khác biệt giữa Requirements và Specifications là gì?",
     "options": [
-      "Requirements định hướng ứng dụng (từ khách hàng), còn Specifications định hướng kỹ thuật",
-      "Requirements chỉ dành cho lập trình viên, còn Specifications chỉ dành cho khách hàng",
-      "Requirements làm ở giai đoạn kiểm thử, còn Specifications làm ở giai đoạn bảo trì",
-      "Hai khái niệm này hoàn toàn đồng nghĩa với mã nguồn"
+      "Requirements định hướng ứng dụng (khách hàng), Specifications định hướng kỹ thuật",
+      "Requirements dành riêng cho lập trình viên, Specifications dành riêng cho khách hàng",
+      "Requirements viết ở giai đoạn kiểm thử, Specifications viết ở giai đoạn bảo trì",
+      "Cả hai khái niệm đều chỉ là tên gọi khác nhau của tệp mã nguồn chương trình chính"
     ],
     "answer": 0,
     "explanation": "Slide 11 nêu rõ: Requirements mang tính Application oriented, còn Specifications mang tính Technically oriented."
@@ -5931,10 +5931,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Giai đoạn Thiết kế (Design Stage) trả lời câu hỏi trọng tâm nào và vai trò nào phù hợp nhất để đảm nhiệm?",
     "options": [
-      "Trả lời câu hỏi WHAT, do Tester đảm nhiệm",
+      "Trả lời câu hỏi WHAT, do Kiểm thử viên (Tester) đảm nhiệm",
       "Trả lời câu hỏi HOW, do Kiến trúc sư phần mềm đảm nhiệm",
       "Trả lời câu hỏi WHY, do Nhân viên kinh doanh đảm nhiệm",
-      "Trả lời câu hỏi WHEN, do Người dùng cuối đảm nhiệm"
+      "Trả lời câu hỏi WHEN, do Người dùng cuối cùng đảm nhiệm"
     ],
     "answer": 1,
     "explanation": "Design Stage trả lời câu hỏi HOW (hệ thống được thiết kế ra sao) và vị trí phù hợp là Kiến trúc sư phần mềm."
@@ -5961,10 +5961,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Unit testing (Kiểm thử đơn vị) tập trung kiểm tra đối tượng nào?",
     "options": [
-      "Giao diện người dùng trên toàn hệ thống",
-      "Từng đơn vị nhỏ độc lập trong chương trình như từng hàm (function)",
-      "Khả năng chịu tải của toàn bộ máy chủ",
-      "Sự liên kết giữa nhiều hệ thống khác nhau"
+      "Toàn bộ giao diện người dùng trên nhiều trình duyệt khác nhau",
+      "Từng đơn vị nhỏ độc lập trong chương trình như từng hàm",
+      "Khả năng chịu tải và độ ổn định của toàn bộ cụm máy chủ",
+      "Sự tương tác, kết nối giữa nhiều hệ thống độc lập với nhau"
     ],
     "answer": 1,
     "explanation": "Theo ghi chép Trang 23: Unit test là test từng đơn vị nhỏ trong chương trình như từng function; Integration test là test liên kết giữa các function."
@@ -5976,10 +5976,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Kỹ thuật nào sau đây thuộc chiến lược kiểm thử hộp đen (Black-box testing)?",
     "options": [
-      "Basis path testing và Nguyên lý Pareto",
-      "Boundary value analysis (Phân tích giá trị biên), Redundancy testing và Beta testing",
-      "Kiểm tra độ phủ từng câu lệnh trong mã nguồn",
-      "Phân tích kiến trúc lớp nội bộ"
+      "Basis path testing và Nguyên lý Pareto áp dụng trên nhánh điều kiện",
+      "Boundary value analysis, Redundancy testing và Beta testing",
+      "Kiểm tra độ phủ từng câu lệnh và vòng lặp trực tiếp trong mã nguồn",
+      "Phân tích kiến trúc lớp nội bộ và luồng dữ liệu giữa các biến cục bộ"
     ],
     "answer": 1,
     "explanation": "Slide 15 phân loại: Glass-box/White-box gồm Pareto principle và Basis path testing; Black-box gồm Boundary value analysis, Redundancy testing và Beta testing."
@@ -5991,10 +5991,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Nguyên lý Pareto (80/20) trong kiểm thử hộp trắng có ý nghĩa gì?",
     "options": [
-      "80% chi phí dự án nằm ở khâu viết tài liệu người dùng",
-      "Phần lớn lỗi (khoảng 80%) thường tập trung ở một phần nhỏ mã nguồn (khoảng 20% module quan trọng)",
-      "Chỉ cần kiểm thử 20% yêu cầu của khách hàng là đủ",
-      "80% lập trình viên chỉ làm việc trong 20% thời gian"
+      "Khoảng 80% ngân sách dự án tập trung vào khâu soạn tài liệu hướng dẫn",
+      "Khoảng 80% lỗi thường nằm ở khoảng 20% phần mã nguồn quan trọng",
+      "Chỉ cần kiểm thử khoảng 20% yêu cầu chức năng là đủ đảm bảo chất lượng",
+      "Khoảng 80% lập trình viên chỉ đóng góp trong 20% thời gian cuối dự án"
     ],
     "answer": 1,
     "explanation": "Nguyên lý Pareto giúp ưu tiên kiểm thử kỹ các phần mã nguồn phức tạp, trọng yếu nơi đa số lỗi thường tập trung."
@@ -6051,10 +6051,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Trong kiến trúc hướng mô-đun, biểu đồ nào thường đi kèm với hướng tiếp cận hàm (Imperative paradigm) và hướng đối tượng (OOP)?",
     "options": [
-      "Structure charts cho hàm (Imperative) và Collaboration diagrams / Class diagrams cho lớp (OOP)",
-      "Flowchart cho phần cứng và Sơ đồ mạch điện cho OOP",
-      "Chỉ dùng bảng tính Excel cho cả hai hướng",
-      "Không có biểu đồ nào cho thiết kế phần mềm"
+      "Structure charts cho hàm (Imperative), Collaboration/Class diagrams cho OOP",
+      "Flowchart điện tử cho hàm (Imperative) và Sơ đồ mạch logic cho lớp (OOP)",
+      "Chỉ sử dụng bảng tính Excel để mô tả thiết kế cho cả hai hướng lập trình",
+      "Không tồn tại bất kỳ biểu đồ chuẩn nào phục vụ giai đoạn thiết kế phần mềm"
     ],
     "answer": 0,
     "explanation": "Slide 24 và studocu3 Chương 8 liệt kê: Functions (Imperative) dùng Structure charts; Class (OOP) dùng Collaboration diagrams, Use Case và Class Diagram."
@@ -6066,10 +6066,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Điểm khác biệt cốt lõi giữa Copyright và Copyleft trong bản quyền phần mềm là gì?",
     "options": [
-      "Copyright cho phép sửa đổi tự do, còn Copyleft cấm mọi người sử dụng",
-      "Copyright giữ độc quyền kiểm soát và hạn chế chia sẻ/sửa đổi của tác giả, còn Copyleft cho phép sửa đổi và chia sẻ nhưng phải giữ nguyên quyền tự do cho cộng đồng",
-      "Copyright chỉ áp dụng cho phần mềm miễn phí, Copyleft chỉ áp dụng cho phần mềm thương mại",
-      "Copyleft không cần giấy phép sử dụng"
+      "Copyright cho phép sửa đổi tự do, còn Copyleft cấm tuyệt đối mọi việc sử dụng lại",
+      "Copyright giữ độc quyền hạn chế chia sẻ, Copyleft cho sửa nhưng giữ tự do cộng đồng",
+      "Copyright chỉ dành cho phần mềm miễn phí, Copyleft chỉ áp dụng cho bản thương mại",
+      "Copyright không đòi hỏi giấy phép dùng, còn Copyleft bắt buộc trả phí bản quyền"
     ],
     "answer": 1,
     "explanation": "Bảng so sánh Slide 31 nêu rõ: Copyright bảo vệ lợi ích độc quyền của tác giả (hạn chế sửa/chia sẻ), còn Copyleft bảo vệ quyền tự do của cộng đồng (cho phép sửa đổi nhưng giữ nguyên quyền tự do)."
@@ -6081,10 +6081,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Sự khác nhau giữa Phần mềm miễn phí (Freeware) và Phần mềm chia sẻ (Shareware) là gì?",
     "options": [
-      "Freeware luôn mở toàn bộ mã nguồn, Shareware bắt buộc trả tiền ngay trước khi tải",
-      "Freeware cho phép dùng tự do miễn phí (có thể giới hạn sao chép/phân phối), còn Shareware chỉ cho dùng thử miễn phí trong một thời gian hoặc giới hạn tính năng",
-      "Shareware là phần mềm mã nguồn mở GPL, Freeware là phần mềm thương mại",
-      "Cả hai đều cho phép người dùng sửa mã nguồn và bán lại"
+      "Freeware luôn công khai mã nguồn, Shareware bắt buộc thanh toán trước khi tải về",
+      "Freeware dùng miễn phí (có thể hạn chế sao chép), Shareware chỉ cho dùng thử giới hạn",
+      "Shareware là phần mềm mã nguồn mở GPL, Freeware luôn là phần mềm bán thương mại",
+      "Cả hai loại đều cho phép người dùng sửa mã nguồn gốc rồi phân phối bán lại tự do"
     ],
     "answer": 1,
     "explanation": "Slide 32 phân biệt: Freeware sử dụng tự do (có thể giới hạn sao chép/phân phối), còn Shareware là dùng thử (free trial) có giới hạn thời gian hoặc tính năng."
@@ -6096,10 +6096,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Trong quyền sở hữu phần mềm, điều kiện để được cấp Bằng sáng chế (Patents) là gì?",
     "options": [
-      "Chỉ cần công bố mã nguồn lên Internet",
-      "Phải chứng minh giải pháp đó mới, có tính hữu ích (usable) và không hiển nhiên với người cùng chuyên môn",
-      "Chỉ cần đặt tên sản phẩm khác với đối thủ",
-      "Chỉ áp dụng cho tài liệu hướng dẫn người dùng"
+      "Chỉ cần đăng tải công khai toàn bộ mã nguồn của sản phẩm lên mạng Internet",
+      "Giải pháp phải mới, hữu ích và không hiển nhiên với người cùng chuyên môn",
+      "Chỉ cần đăng ký tên gọi sản phẩm khác biệt hoàn toàn với các đối thủ cạnh tranh",
+      "Chỉ cần nộp kèm tài liệu hướng dẫn sử dụng in màu cho cơ quan quản lý nhà nước"
     ],
     "answer": 1,
     "explanation": "Slide 28 nêu: Patents đòi hỏi sản phẩm mới, sử dụng được và không hiển nhiên; quy trình đăng ký đắt đỏ và tốn nhiều thời gian."
@@ -6111,10 +6111,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": true,
     "question": "Trí tuệ nhân tạo (AI) là lĩnh vực thuộc Khoa học máy tính và có tính chất liên ngành với những ngành nào sau đây?",
     "options": [
-      "Tâm lý học, Thần kinh học, Toán học, Ngôn ngữ học, Kỹ thuật điện tử và Cơ khí",
-      "Chỉ liên quan đến Lập trình C++ và Kế toán",
-      "Chỉ liên quan đến Văn học và Lịch sử cổ đại",
-      "Hoàn toàn tách biệt với các ngành khoa học khác"
+      "Tâm lý học, Thần kinh học, Toán học, Ngôn ngữ học, Điện tử và Cơ khí",
+      "Chỉ giao thoa riêng với môn Lập trình C++ và nghiệp vụ Kế toán doanh nghiệp",
+      "Chỉ liên quan đến nghiên cứu Văn học cổ điển và Lịch sử thế giới cận đại",
+      "Hoàn toàn độc lập và tách biệt khỏi tất cả các lĩnh vực khoa học tự nhiên"
     ],
     "answer": 0,
     "explanation": "Slide 3 và Trang 19 khẳng định AI là lĩnh vực đa ngành (với CNTT là cốt lõi), giao thoa với tâm lý học, thần kinh học, toán học, ngôn ngữ học, điện tử và cơ khí."
@@ -6126,10 +6126,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": true,
     "question": "Thiết bị nào sau đây thuộc nhóm Cảm biến (Sensors) của một Intelligent Agent?",
     "options": [
-      "Bánh xe và tay gắp (grippers)",
-      "Micro, camera, cảm biến khoảng cách (range sensors) và thiết bị lấy mẫu không khí",
-      "Bộ tổng hợp tiếng nói (speech synthesizers)",
-      "Động cơ servo ở khớp chân robot"
+      "Hệ thống bánh xe di chuyển và tay gắp robot (grippers)",
+      "Micro, camera, cảm biến khoảng cách và mẫu không khí",
+      "Bộ tổng hợp và phát âm thanh giọng nói (speech synthesizer)",
+      "Các động cơ servo điều khiển chuyển động ở khớp chân robot"
     ],
     "answer": 1,
     "explanation": "Sensors thu nhận thông tin từ môi trường (mic, camera, range sensors, cảm biến lấy mẫu), còn bánh xe, tay gắp, speech synthesizer là Actuators."
@@ -6141,10 +6141,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": true,
     "question": "Phát biểu nào sau đây là ĐÚNG về hình thái của một Tác nhân thông minh (Agent)?",
     "options": [
-      "Agent bắt buộc phải có hình dáng giống con người bằng kim loại",
-      "Agent có thể là robot, máy bay tự hành, nhân vật trong game hoặc tiến trình phần mềm giao tiếp qua Internet",
-      "Agent chỉ hoạt động được khi có con người bấm nút từng bước",
-      "Agent không có khả năng tương tác với môi trường"
+      "Agent bắt buộc phải có hình dáng giống con người được chế tạo bằng kim loại",
+      "Agent có thể là robot, UAV, nhân vật game hoặc tiến trình phần mềm trên mạng",
+      "Agent chỉ có thể thực thi khi con người bấm nút điều khiển cho từng bước nhỏ",
+      "Agent hoạt động khép kín và không có khả năng tương tác với môi trường ngoài"
     ],
     "answer": 1,
     "explanation": "Slide 6 giải thích Agent không chỉ là robot mà còn có thể là UAV, nhân vật game tương tác hoặc tiến trình mạng (client/server/peer)."
@@ -6156,10 +6156,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": true,
     "question": "Theo ghi chép bài giảng Trang 19 và 20, đâu là luồng hình thành tri thức (Knowledge) ở cấp độ thông minh cao?",
     "options": [
-      "Tri thức -> Dữ liệu quá khứ -> Phản xạ",
-      "Dữ liệu trong quá khứ -> Học (Learning) -> Tri thức (Knowledge)",
-      "Ngẫu nhiên -> Actuators -> Cảm biến",
-      "Phần cứng -> Bỏ qua dữ liệu -> Tri thức"
+      "Tri thức -> Dữ liệu trong quá khứ -> Phản xạ tự nhiên",
+      "Dữ liệu quá khứ -> Học (Learning) -> Tri thức",
+      "Ngẫu nhiên -> Cơ cấu chấp hành -> Cảm biến đầu vào",
+      "Phần cứng vật lý -> Bỏ qua dữ liệu -> Tri thức mới"
     ],
     "answer": 1,
     "explanation": "Trang 19 viết tay vẽ rõ sơ đồ: Knowledge <- Học <- Dữ liệu trong quá khứ."
@@ -6171,10 +6171,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": true,
     "question": "Theo nội dung thảo luận trên lớp (studocu3 Chương 4), giữa thuật toán Learning và Dữ liệu quá khứ (Data in the past), yếu tố nào được coi là quan trọng nền tảng hơn để máy tạo tri thức?",
     "options": [
-      "Dữ liệu trong quá khứ, vì không có dữ liệu thì hàm học không thể rút ra tri thức",
-      "Chỉ cần thuật toán, không cần dữ liệu",
-      "Cả hai đều không liên quan đến quá trình tạo tri thức",
-      "Chỉ cần cảm biến phần cứng mà không cần dữ liệu hay thuật toán"
+      "Dữ liệu quá khứ, vì thiếu dữ liệu thì hàm học không thể rút ra tri thức",
+      "Chỉ riêng thuật toán học, hoàn toàn không phụ thuộc vào dữ liệu quá khứ",
+      "Cả hai yếu tố đều không đóng vai trò trong quá trình hình thành tri thức",
+      "Chỉ cần cảm biến phần cứng tốt mà không cần cả dữ liệu lẫn thuật toán"
     ],
     "answer": 0,
     "explanation": "Ghi chú Trang 19-20 và studocu3 nhấn mạnh dữ liệu quá khứ là đầu vào cốt lõi của hàm học để trả về tri thức."
@@ -6186,10 +6186,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": true,
     "question": "Trong thiết lập kinh điển của Turing Test, người thẩm vấn giao tiếp với hai đối tượng kiểm tra bằng phương tiện gì?",
     "options": [
-      "Gặp mặt trực tiếp và quan sát cử chỉ",
-      "Qua máy đánh chữ / văn bản (typewriter)",
-      "Qua xét nghiệm sóng não",
-      "Qua camera nhận diện khuôn mặt"
+      "Gặp mặt trực tiếp và quan sát cử chỉ khuôn mặt",
+      "Qua máy đánh chữ hoặc giao tiếp văn bản",
+      "Qua thiết bị đo và phân tích sóng não đồ",
+      "Qua hệ thống camera nhận diện chuyển động"
     ],
     "answer": 1,
     "explanation": "Slide 10 nêu rõ: Human interrogator communicates with test subject by typewriter để tránh bị ngoại hình làm sai lệch đánh giá."
@@ -6201,10 +6201,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": true,
     "question": "Hai lĩnh vực nghiên cứu về Cảm nhận / Nhận thức (Perception) được chứng minh là thử thách khó nhất đối với AI là gì?",
     "options": [
-      "Cộng trừ số nguyên và sắp xếp mảng",
-      "Hiểu hình ảnh (Understanding images) và hiểu ngôn ngữ (Understanding language)",
-      "Đọc nhiệt độ phòng và đo cân nặng",
-      "Lưu trữ tệp văn bản và nén tệp ZIP"
+      "Thực hiện cộng trừ số nguyên và sắp xếp mảng dữ liệu",
+      "Hiểu hình ảnh và hiểu ngôn ngữ tự nhiên",
+      "Đọc thông số nhiệt độ phòng và đo trọng lượng vật thể",
+      "Lưu trữ tệp văn bản thuần và giải nén định dạng ZIP"
     ],
     "answer": 1,
     "explanation": "Trang 20 viết tay và Slide 12 nhấn mạnh: khó nhất trong Perception là cảm nhận/hiểu ảnh và ngôn ngữ."
@@ -6216,10 +6216,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": true,
     "question": "Thuật ngữ Heuristic (Luật Heuristic) trong giải quyết vấn đề AI có nghĩa là gì?",
     "options": [
-      "Một thuật toán vét cạn luôn tìm ra nghiệm tối ưu tuyệt đối bất chấp thời gian",
-      "Một quy tắc kinh nghiệm (rule of thumb) giúp tính toán nhanh với độ chính xác chấp nhận được",
-      "Một loại ngôn ngữ lập trình bậc thấp",
-      "Một thiết bị cảm biến gắn trên robot"
+      "Thuật toán vét cạn luôn tìm nghiệm tối ưu tuyệt đối bất chấp thời gian chạy",
+      "Quy tắc kinh nghiệm giúp tính toán nhanh với độ chính xác chấp nhận được",
+      "Loại ngôn ngữ lập trình bậc thấp chuyên dùng để điều khiển trực tiếp CPU",
+      "Thiết bị cảm biến chuyên dụng gắn trên robot để đo khoảng cách vật cản"
     ],
     "answer": 1,
     "explanation": "Trang 20 viết tay (mực đỏ) ghi rõ: Luật Heuristic là rule tính toán nhanh, độ chính xác chấp nhận được."
@@ -6231,10 +6231,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": true,
     "question": "Một chiến lược Heuristic tốt cần đáp ứng hai yêu cầu nào sau đây?",
     "options": [
-      "Phải phức tạp hơn giải pháp đầy đủ và mất nhiều giờ tính toán",
-      "Phải dễ tính toán hơn một giải pháp hoàn chỉnh và cung cấp ước lượng hợp lý về mức độ gần mục tiêu",
-      "Phải sử dụng mạng nơ-ron sâu và cần kết nối Internet liên tục",
-      "Phải đảm bảo sai số bằng 0 trong mọi bài toán NP-khó"
+      "Phức tạp hơn giải pháp đầy đủ và tốn nhiều thời gian tính toán hơn",
+      "Dễ tính hơn giải pháp hoàn chỉnh và ước lượng hợp lý độ gần mục tiêu",
+      "Bắt buộc dùng mạng nơ-ron sâu và luôn yêu cầu kết nối Internet liên tục",
+      "Đảm bảo triệt tiêu hoàn toàn sai số trong tất cả các bài toán NP-khó"
     ],
     "answer": 1,
     "explanation": "Slide 14 nêu 2 yêu cầu cho good heuristics: Easier to compute than a complete solution và Provide a reasonable estimate of proximity to a goal."
@@ -6246,10 +6246,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": true,
     "question": "Theo ghi chép bài giảng Trang 20-21, bản chất của Học có giám sát (Supervised learning) là gì?",
     "options": [
-      "Học ra được tham số của hàm f(x) ánh xạ Input (IP) sang Output (OP) dựa trên các cặp I/O mẫu",
-      "Gom cụm dữ liệu khi chưa biết nhãn đầu ra",
-      "Tìm cách tối đa hóa phần thưởng qua thử sai mà không có cặp I/O mẫu",
-      "Lưu trữ toàn bộ dữ liệu vào bảng tính mà không tính toán"
+      "Học tham số hàm f(x) ánh xạ Input sang Output từ các cặp mẫu",
+      "Gom cụm dữ liệu tự động khi chưa biết trước bất kỳ nhãn đầu ra nào",
+      "Tối đa hóa phần thưởng tích lũy qua thử sai mà không có cặp mẫu",
+      "Lưu trữ toàn bộ tập dữ liệu vào bảng tính mà không cần tính toán"
     ],
     "answer": 0,
     "explanation": "Trang 21 viết tay ghi rõ: Bản chất của supervised learning là học ra được tham số của hàm đưa Input trả Output."
@@ -6261,10 +6261,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": true,
     "question": "Trong Học không giám sát (Unsupervised Learning), sau khi gom cụm các dữ liệu giống nhau vào một nhóm, hệ thống xử lý dữ liệu mới như thế nào?",
     "options": [
-      "Xóa toàn bộ dữ liệu cũ và yêu cầu nhập lại",
-      "Dựa vào sự hiện diện hay vắng mặt của các điểm tương đồng để xếp dữ liệu mới vào cụm phù hợp",
-      "Hỏi người thẩm vấn qua Turing Test cho từng mẫu dữ liệu",
-      "Chỉ trả về giá trị 0 cho mọi dữ liệu"
+      "Xóa bỏ toàn bộ tập dữ liệu cũ và yêu cầu người dùng gắn nhãn lại",
+      "Dựa vào điểm tương đồng có hay không để xếp dữ liệu mới vào cụm",
+      "Chuyển dữ liệu sang người thẩm vấn qua phép thử Turing để phân loại",
+      "Mặc định gán giá trị đầu ra bằng 0 cho mọi mẫu dữ liệu chưa từng gặp"
     ],
     "answer": 1,
     "explanation": "Slide 18 và Trang 21 giải thích Unsupervised Learning tìm điểm tương đồng để gom cụm và phản ứng dựa trên sự hiện diện hay vắng mặt của điểm tương đồng ở dữ liệu mới."
@@ -6276,10 +6276,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": true,
     "question": "Học tăng cường (Reinforcement learning) học tập dựa trên cơ chế nào?",
     "options": [
-      "Học thuộc lòng các cặp ảnh và nhãn có sẵn từ con người",
-      "Thuật toán định hướng mục tiêu, thử nghiệm hành động trong môi trường để tối đa hóa phần thưởng tích lũy và cập nhật khi đúng/sai",
-      "Ghi âm lại thao tác chuột của người dùng",
-      "Không bao giờ cập nhật chiến lược sau khi khởi tạo"
+      "Học thuộc lòng toàn bộ các cặp hình ảnh và nhãn đã được con người cung cấp",
+      "Thử nghiệm hành động để tối đa hóa phần thưởng tích lũy và cập nhật khi đúng/sai",
+      "Ghi nhận thụ động các thao tác di chuyển chuột và bàn phím từ người dùng",
+      "Giữ cố định chiến lược ban đầu và tuyệt đối không cập nhật theo phản hồi"
     ],
     "answer": 1,
     "explanation": "Slide 19 và Trang 21 nêu: Học tăng cường dùng tri thức đi thực nghiệm; nếu đúng (T) thì cập nhật chính xác hơn, nếu sai (F) thì điều chỉnh thay đổi để tối đa hóa phần thưởng tích lũy."
@@ -6291,10 +6291,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": true,
     "question": "Trong mô hình một Tế bào thần kinh nhân tạo (Artificial Neuron), giá trị đầu ra được tính như thế nào?",
     "options": [
-      "Cộng trực tiếp các đầu vào không cần trọng số",
-      "Nhân mỗi đầu vào với trọng số tương ứng, cộng tổng lại; nếu tổng vượt qua giá trị ngưỡng (threshold) thì trả về 1, ngược lại trả về 0",
-      "Lấy giá trị lớn nhất trong các đầu vào làm đầu ra",
-      "Chia đều các đầu vào cho số lượng cảm biến"
+      "Cộng trực tiếp toàn bộ giá trị đầu vào mà không nhân với bất kỳ trọng số nào",
+      "Tính tổng có trọng số các đầu vào; vượt ngưỡng trả về 1, ngược lại trả về 0",
+      "Chọn duy nhất giá trị lớn nhất trong các tín hiệu đầu vào làm kết quả đầu ra",
+      "Chia trung bình đều các đầu vào theo tổng số lượng cảm biến gắn trên hệ thống"
     ],
     "answer": 1,
     "explanation": "Slide 20 và sơ đồ Trang 21 mô tả: Đầu vào * trọng số -> Tính tổng -> So sánh với Ngưỡng -> Trả về 1 nếu vượt ngưỡng, 0 nếu ngược lại."
@@ -6306,10 +6306,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": true,
     "question": "Theo ghi chép bài giảng Trang 21, điều gì xảy ra nếu một nơ-ron nhân tạo bị thiếu Ngưỡng (Threshold) và các trọng số (w1, w2)?",
     "options": [
-      "Mạng vẫn tự động trả về kết quả chính xác 100%",
-      "Không thể xác định được hàm f(x) và chưa thể hình thành tri thức",
-      "Tốc độ tính toán sẽ tăng gấp đôi",
-      "Mạng tự chuyển sang chế độ học không giám sát"
+      "Mạng nơ-ron vẫn tự động dự đoán chính xác tuyệt đối 100%",
+      "Không xác định được hàm f(x) và chưa hình thành tri thức",
+      "Tốc độ xử lý suy luận của mạng sẽ được tăng lên gấp đôi",
+      "Mạng sẽ tự động chuyển sang chế độ học không có giám sát"
     ],
     "answer": 1,
     "explanation": "Trang 21 đánh dấu sao nhấn mạnh: Thiếu Ngưỡng, w1, w2 -> Không có f(x) được và đây chưa là tri thức."
@@ -6321,10 +6321,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": true,
     "question": "Trong ví dụ huấn luyện mạng nơ-ron ở Slide 22 và Trang 21 viết tay, biểu thức `Min |A - 1| + |B - 0| + |C - 0| ...` có ý nghĩa gì?",
     "options": [
-      "Đo dung lượng bộ nhớ RAM mà chương trình tiêu thụ",
-      "Tối thiểu hóa sai lệch giữa đầu ra của máy (A, B, C) và nhãn thực tế (1, 0, 0) bằng cách điều chỉnh trọng số và ngưỡng",
-      "Tính số lượng cảm biến tối thiểu cần gắn trên robot",
-      "Đếm số lần máy tính bị tắt nguồn đột ngột"
+      "Ước lượng dung lượng bộ nhớ RAM tối thiểu mà chương trình AI tiêu thụ",
+      "Tối thiểu hóa sai lệch giữa đầu ra máy (A, B, C) và nhãn thực (1, 0, 0)",
+      "Xác định số lượng cảm biến vật lý tối thiểu cần tích hợp vào robot",
+      "Đếm tổng số lần máy tính bị ngắt nguồn điện đột ngột khi đang huấn luyện"
     ],
     "answer": 1,
     "explanation": "Quá trình huấn luyện (học) mạng nơ-ron thực chất là tối ưu hóa các trọng số w và ngưỡng sao cho sai số giữa kết quả máy chạy và kết quả thực tế đạt nhỏ nhất (Min)."
@@ -6336,10 +6336,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": true,
     "question": "Mạng Nơ-ron nhân tạo (ANN) được lập trình/huấn luyện bằng cách nào?",
     "options": [
-      "Thay đổi liên tục cấu trúc phần cứng CPU sau mỗi phép tính",
-      "Điều chỉnh các trọng số (weights) dựa trên phản hồi sai số từ các ví dụ huấn luyện",
-      "Chỉ viết các câu lệnh if-else cố định bằng tay cho từng điểm ảnh",
-      "Ngắt kết nối hoàn toàn đầu vào khỏi đầu ra"
+      "Thay đổi liên tục cấu trúc mạch phần cứng CPU sau mỗi chu kỳ tính toán",
+      "Điều chỉnh trọng số dựa trên phản hồi sai số từ các ví dụ huấn luyện",
+      "Viết thủ công hàng loạt câu lệnh if-else cố định cho từng điểm ảnh riêng",
+      "Ngắt hoàn toàn kết nối truyền tín hiệu giữa tầng đầu vào và tầng đầu ra"
     ],
     "answer": 1,
     "explanation": "Slide 20 nêu rõ: 'Network is programmed by adjusting weights using feedback from examples'."
@@ -6351,10 +6351,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": true,
     "question": "Rủi ro tiêu cực nào được cảnh báo nếu trí thông minh của máy tính phát triển vượt con người mà thiếu kiểm soát?",
     "options": [
-      "Máy móc không có cảm xúc và chuẩn mực đạo đức nên có thể đạt mục tiêu bằng mọi giá hoặc bị lạm dụng phá hủy, kèm tăng tỷ lệ thất nghiệp",
-      "Máy móc sẽ tự động từ chối hoạt động vào cuối tuần",
-      "Con người sẽ mất hoàn toàn khả năng sử dụng ngôn ngữ nói",
-      "Tất cả dữ liệu trên Internet sẽ tự động biến mất"
+      "Thiếu cảm xúc/đạo đức nên dễ gây hại hoặc bị lạm dụng, kèm tăng thất nghiệp",
+      "Máy móc sẽ tự động lập kế hoạch từ chối thực hiện công việc vào ngày cuối tuần",
+      "Con người sẽ mất hoàn toàn năng lực sinh học trong việc sử dụng ngôn ngữ nói",
+      "Mọi kho dữ liệu lưu trữ trên mạng Internet toàn cầu sẽ đồng loạt tự xóa sạch"
     ],
     "answer": 0,
     "explanation": "studocu3 Chương 4 liệt kê tác động tiêu cực: thất nghiệp tăng, AI không có cảm xúc/đạo đức có thể gây hại nếu tối ưu sai hoặc bị lập trình phá hủy."
@@ -6381,10 +6381,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": true,
     "question": "Trong cấu trúc Tác nhân thông minh, mối liên hệ giữa Sensors và Actuators là gì?",
     "options": [
-      "Sensors tiếp nhận kích thích từ môi trường làm đầu vào, bộ xử lý suy luận quyết định rồi Actuators thực hiện hành động tác động ra môi trường",
-      "Actuators thu nhận âm thanh còn Sensors quay bánh xe",
-      "Cả hai đều chỉ dùng để lưu trữ cơ sở dữ liệu",
-      "Sensors chỉ chạy ở chế độ ngoại tuyến còn Actuators chỉ chạy qua mạng"
+      "Sensors thu đầu vào từ môi trường, bộ xử lý suy luận rồi Actuators hành động",
+      "Actuators thu nhận âm thanh và hình ảnh, còn Sensors trực tiếp quay bánh xe",
+      "Cả hai bộ phận đều chỉ đảm nhận việc lưu trữ dữ liệu tĩnh vào cơ sở dữ liệu",
+      "Sensors chỉ hoạt động ngoại tuyến cục bộ, còn Actuators chỉ chạy qua mạng LAN"
     ],
     "answer": 0,
     "explanation": "Chu trình khép kín của Agent: Môi trường -> Sensors (Input) -> Xử lý/Suy luận -> Actuators (Output hành động) -> Môi trường."
@@ -6396,10 +6396,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": true,
     "question": "Điều kiện để một hệ thống AI được xem là vượt qua Phép thử Turing là gì?",
     "options": [
-      "Hệ thống giải được bài toán toán học nhanh hơn 1000 lần con người",
-      "Người thẩm vấn không thể phân biệt được đâu là máy tính và đâu là con người qua các câu trả lời",
-      "Hệ thống tự lắp ráp được phần cứng cho chính mình",
-      "Hệ thống có thể điều khiển cánh tay robot nâng vật nặng"
+      "Hệ thống giải các bài toán số học nhanh hơn con người gấp 1000 lần",
+      "Người thẩm vấn không phân biệt được máy và người qua các câu trả lời",
+      "Hệ thống có khả năng tự lắp ráp và nâng cấp phần cứng cho chính mình",
+      "Hệ thống điều khiển được cánh tay robot công nghiệp nâng tải trọng lớn"
     ],
     "answer": 1,
     "explanation": "Tiêu chí của Turing Test là khả năng giao tiếp và trả lời giống con người đến mức người thẩm vấn không phân biệt được."
@@ -6411,10 +6411,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": true,
     "question": "Theo ghi chép viết tay Trang 20, quy trình dùng AI hỗ trợ phát triển hệ thống nghiệp vụ diễn ra theo các bước nào?",
     "options": [
-      "Quan sát nghiệp vụ -> Đặt câu hỏi AI làm được gì (How can AI do) -> Lập trình AI hỗ trợ",
-      "Lập trình AI trước -> Không cần quan sát nghiệp vụ -> Bắt khách hàng sử dụng",
-      "Xóa bỏ toàn bộ quy trình nghiệp vụ cũ ngay lập tức",
-      "Chỉ dùng AI để vẽ giao diện tĩnh"
+      "Quan sát nghiệp vụ -> Đặt câu hỏi AI làm được gì -> Lập trình AI hỗ trợ",
+      "Lập trình AI trước tiên -> Bỏ qua khâu khảo sát -> Áp dụng ngay cho khách hàng",
+      "Xóa bỏ toàn bộ quy trình nghiệp vụ hiện có và thiết kế lại hoàn toàn thủ công",
+      "Chỉ tận dụng công cụ AI để vẽ giao diện tĩnh mà không tham gia xử lý dữ liệu"
     ],
     "answer": 0,
     "explanation": "Trang 20 viết tay ghi: Nghiệp vụ -> Quan sát nghiệp vụ -> How can AI do -> Lập trình AI hỗ trợ."
@@ -6426,10 +6426,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": true,
     "question": "Hoạt động nào sau đây thuộc cấp độ hành vi thông minh cao (More intelligent behavior) thay vì chỉ là phản xạ (Reflex)?",
     "options": [
-      "Đèn tự bật khi công tắc đóng mạch cố định",
-      "Tìm kiếm mục tiêu (Goal seeking) như chơi cờ vua hoặc học hỏi cải thiện phản hồi qua thời gian",
-      "Chuông reo đúng một tiếng cố định mỗi khi nhấn nút",
-      "Quạt quay khi có dòng điện chạy qua"
+      "Bóng đèn tự động phát sáng mỗi khi công tắc điện được đóng mạch cố định",
+      "Tìm kiếm mục tiêu (chơi cờ) hoặc học hỏi cải thiện phản hồi theo thời gian",
+      "Chuông cửa reo đúng một âm điệu duy nhất mỗi khi có người bấm vào nút nhấn",
+      "Cánh quạt máy quay đều khi được cấp dòng điện xoay chiều đúng định mức"
     ],
     "answer": 1,
     "explanation": "Slide 7 phân biệt Reflex (phản hồi định sẵn) với More intelligent behavior (Goal seeking và Learning cải thiện theo thời gian)."
@@ -6441,10 +6441,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Trí tuệ nhân tạo (Artificial Intelligence) được định nghĩa là lĩnh vực nghiên cứu nhằm xây dựng các cỗ máy có khả năng gì?",
     "options": [
-      "Chỉ tính toán số học nhanh hơn con người",
-      "Tự chủ (Autonomous), có khả năng nhận thức (Perceive) và suy luận (Reason) mà không cần can thiệp liên tục của con người",
-      "Lưu trữ lượng dữ liệu vô hạn mà không cần bộ nhớ",
-      "Thay thế hoàn toàn phần cứng máy tính"
+      "Chỉ thực hiện các phép tính số học cơ bản nhanh hơn tốc độ của con người",
+      "Tự chủ, có khả năng nhận thức và suy luận không cần can thiệp liên tục",
+      "Lưu trữ lượng dữ liệu vô hạn mà hoàn toàn không tiêu thụ bộ nhớ vật lý",
+      "Thay thế trực tiếp toàn bộ linh kiện phần cứng trong hệ thống máy tính"
     ],
     "answer": 1,
     "explanation": "Slide 3 và Trang 19 định nghĩa AI là lĩnh vực của Khoa học máy tính nhằm xây dựng máy tự động có thể thực hiện tác vụ phức tạp, nhận thức và suy luận như con người."
@@ -6456,10 +6456,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Phép thử Turing (Turing Test) được Alan Turing đề xuất vào năm 1950 dùng để làm gì?",
     "options": [
-      "Kiểm tra tốc độ xử lý của CPU",
-      "Đo lường dung lượng bộ nhớ của máy tính",
-      "Kiểm tra xem máy tính có khả năng thể hiện hành vi thông minh không phân biệt được với con người hay không",
-      "Kiểm tra khả năng kết nối mạng Internet của máy tính"
+      "Đo tốc độ xử lý lệnh tối đa của bộ vi xử lý CPU trong một giây",
+      "Đánh giá dung lượng lưu trữ khả dụng của bộ nhớ trong và ổ cứng",
+      "Kiểm tra máy có thể hiện hành vi thông minh giống con người không",
+      "Kiểm tra băng thông và độ ổn định kết nối Internet của máy chủ"
     ],
     "answer": 2,
     "explanation": "Trong Turing Test, người thẩm vấn giao tiếp bằng văn bản với một người và một máy; nếu không phân biệt được đâu là máy thì máy đạt chuẩn thông minh."
@@ -6471,10 +6471,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Trong 'Học có giám sát' (Supervised Learning), dữ liệu đầu vào huấn luyện có đặc điểm gì?",
     "options": [
-      "Dữ liệu thô và chưa được dán nhãn",
-      "Dữ liệu đã được dán nhãn (Labeled data), tức là máy biết sẵn các cặp Input-Output mẫu",
-      "Máy tự tìm ra quy luật mà hoàn toàn không cần dữ liệu",
-      "Dữ liệu được sinh ra hoàn toàn ngẫu nhiên không có đầu ra"
+      "Dữ liệu thô hoàn toàn chưa được xử lý hay gắn nhãn đầu ra",
+      "Dữ liệu đã dán nhãn với các cặp Input-Output mẫu cho sẵn",
+      "Hệ thống tự suy ra quy luật mà không cần bất kỳ dữ liệu nào",
+      "Dữ liệu sinh ngẫu nhiên liên tục và không có đầu ra xác định"
     ],
     "answer": 1,
     "explanation": "Học có giám sát học hàm ánh xạ từ Input sang Output dựa trên tập dữ liệu ví dụ có gắn nhãn (I/O có sẵn)."
@@ -6486,10 +6486,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Loại học máy nào mà hệ thống KHÔNG được cung cấp nhãn dữ liệu, mà phải tự tìm ra các điểm tương đồng hoặc nhóm ẩn trong dữ liệu?",
     "options": [
-      "Supervised Learning",
-      "Reinforcement Learning",
+      "Supervised Learning (Học có giám sát)",
+      "Reinforcement Learning (Học tăng cường)",
       "Unsupervised Learning (Học không giám sát)",
-      "Imitation Learning"
+      "Imitation Learning (Học bắt chước)"
     ],
     "answer": 2,
     "explanation": "Học không giám sát tìm các điểm tương đồng trong dữ liệu chưa dán nhãn để gom cụm (clustering) và phân loại dữ liệu mới."
@@ -6501,10 +6501,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Thành phần nào của Robot đóng vai trò thực hiện các hành động vật lý tác động ra môi trường như di chuyển hoặc cầm nắm?",
     "options": [
-      "Sensors (Cảm biến)",
-      "Actuators (Bộ truyền động / Cơ cấu chấp hành)",
-      "Turing Interface",
-      "Heuristic Rule"
+      "Sensors (Cảm biến thu thập dữ liệu)",
+      "Actuators (Cơ cấu chấp hành)",
+      "Turing Interface (Giao diện thẩm vấn)",
+      "Heuristic Rule (Quy tắc kinh nghiệm)"
     ],
     "answer": 1,
     "explanation": "Sensors (camera, micro) dùng để thu thập thông tin đầu vào, còn Actuators (bánh xe, tay máy, bộ phát tiếng nói) dùng để thực hiện hành vi tác động ra môi trường."
@@ -6516,10 +6516,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Theo tài liệu môn học, Khoa học Máy tính tại ĐH KHTN TP.HCM tập trung vào các hướng nghiên cứu nào?",
     "options": [
-      "Chỉ nghiên cứu về lắp ráp phần cứng cơ bản",
-      "Tính toán mềm (Soft computing), khai thác dữ liệu, sinh trắc học, học máy và nhận dạng mẫu, lập trình song song",
-      "Chuyên về sửa chữa mạng nội bộ văn phòng",
-      "Chỉ giảng dạy tin học văn phòng cơ bản"
+      "Chỉ tập trung nghiên cứu lắp ráp, sửa chữa và bảo trì linh kiện phần cứng",
+      "Tính toán mềm, khai thác dữ liệu, sinh trắc học, học máy, lập trình song song",
+      "Chuyên sâu về đi dây mạng nội bộ văn phòng và quản trị thiết bị định tuyến",
+      "Chỉ giảng dạy các kỹ năng sử dụng phần mềm tin học văn phòng cơ bản nhất"
     ],
     "answer": 1,
     "explanation": "Slide 31 và studocu3 Chương 4 nêu rõ các hướng nghiên cứu của bộ môn KHMT gồm soft computing, data mining, biometrics, machine learning & pattern recognition, parallel programming, data hiding."
@@ -6546,10 +6546,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Sự khác nhau cơ bản giữa học có giám sát (Supervised learning) và học không giám sát (Unsupervised learning) là gì?",
     "options": [
-      "Học giám sát cần dữ liệu còn học không giám sát không cần dữ liệu",
-      "Học giám sát dùng dữ liệu không nhãn còn học không giám sát dùng dữ liệu có nhãn",
-      "Học giám sát học dựa trên dữ liệu có nhãn còn học không giám sát học dựa trên dữ liệu không nhãn",
-      "Học giám sát chỉ dành cho robot còn học không giám sát chỉ dành cho con người"
+      "Học có giám sát cần tập dữ liệu, học không giám sát hoàn toàn không cần dữ liệu",
+      "Học có giám sát dùng dữ liệu không nhãn, học không giám sát dùng dữ liệu có nhãn",
+      "Học có giám sát dùng dữ liệu có nhãn, học không giám sát dùng dữ liệu không nhãn",
+      "Học có giám sát chỉ dành cho robot, học không giám sát chỉ dành cho con người"
     ],
     "answer": 2,
     "explanation": "Supervised learning sử dụng dữ liệu đầu vào đã gắn nhãn đầu ra, trong khi Unsupervised learning làm việc trên dữ liệu chưa gắn nhãn."
@@ -6576,10 +6576,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Phần lớn các nghiên cứu của Trí tuệ nhân tạo hiện đại được nhìn nhận xoay quanh mục tiêu nào?",
     "options": [
-      "Chỉ xây dựng công thức toán học thuần túy không ứng dụng",
-      "Xây dựng những tác nhân thông minh (Intelligent Agents) có hành vi thông minh",
-      "Tăng dung lượng ổ đĩa cứng vật lý",
-      "Loại bỏ hoàn toàn mọi thuật toán tìm kiếm"
+      "Chỉ xây dựng các định lý toán học thuần túy tách rời khỏi ứng dụng thực tế",
+      "Xây dựng các tác nhân thông minh (Intelligent Agents) có hành vi thông minh",
+      "Tăng dung lượng lưu trữ tối đa của các loại ổ đĩa cứng từ tính truyền thống",
+      "Loại bỏ hoàn toàn mọi thuật toán tìm kiếm cổ điển ra khỏi khoa học máy tính"
     ],
     "answer": 1,
     "explanation": "Slide 5 nêu rõ: phần lớn nghiên cứu AI có thể xem trong bối cảnh xây dựng các tác nhân hành xử thông minh (building agents that behave intelligently)."
@@ -6591,10 +6591,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Sự khác biệt giữa hướng Kỹ thuật (Engineering track) và hướng Lý thuyết (Theoretical track) trong nghiên cứu AI là gì?",
     "options": [
-      "Engineering track định hướng hiệu suất để tạo sản phẩm đáp ứng mục tiêu thực tế, còn Theoretical track định hướng mô phỏng để hiểu trí tuệ sinh học",
-      "Engineering track chỉ nghiên cứu tâm lý học, Theoretical track chỉ lắp ráp phần cứng",
-      "Engineering track không dùng máy tính, Theoretical track không dùng toán học",
-      "Hai hướng này có mục tiêu hoàn toàn giống hệt nhau"
+      "Engineering hướng hiệu suất tạo sản phẩm, Theoretical hướng mô phỏng hiểu trí tuệ",
+      "Engineering chỉ nghiên cứu tâm lý học, Theoretical chỉ chuyên lắp ráp phần cứng",
+      "Engineering hoàn toàn không dùng máy tính, Theoretical không dùng công cụ toán học",
+      "Cả hai hướng đều có cùng mục tiêu kỹ thuật và phương pháp đánh giá giống hệt nhau"
     ],
     "answer": 0,
     "explanation": "Slide 8 phân biệt: Engineering track là Performance oriented, còn Theoretical track là Simulation oriented."
@@ -6606,10 +6606,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Suy luận (Reasoning) trong Trí tuệ nhân tạo là gì?",
     "options": [
-      "Quá trình lưu trữ dữ liệu thô vào ổ cứng",
-      "Hành động rút ra kết luận từ các tiền đề đã biết bằng một phương pháp logic",
-      "Việc sao chép nguyên văn câu trả lời từ Internet",
-      "Quá trình truyền tín hiệu điện tử qua dây cáp"
+      "Quá trình lưu trữ nguyên vẹn dữ liệu thô vào bộ nhớ ngoài",
+      "Rút ra kết luận từ tiền đề đã biết bằng phương pháp logic",
+      "Việc sao chép nguyên văn các câu trả lời tìm thấy trên mạng",
+      "Quá trình truyền tín hiệu điện tử nhị phân qua đường cáp đồng"
     ],
     "answer": 1,
     "explanation": "Slide 13 định nghĩa Reasoning là quá trình tư duy, lập luận logic để rút ra kết luận từ những gì đã biết."
@@ -6621,10 +6621,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Kỹ thuật học Bắt chước (Imitation) hoạt động như thế nào?",
     "options": [
-      "Máy tự thử sai ngẫu nhiên để nhận phần thưởng",
-      "Con người trình diễn trực tiếp các bước của một nhiệm vụ và máy tính ghi lại các bước đó",
-      "Máy tự gom cụm dữ liệu không nhãn",
-      "Máy giải hệ phương trình vi phân bậc cao"
+      "Máy tự thử sai ngẫu nhiên nhiều lần để tối đa hóa điểm thưởng tích lũy",
+      "Con người trình diễn từng bước nhiệm vụ để máy tính ghi nhận lại",
+      "Máy tự tìm điểm tương đồng và gom cụm trên tập dữ liệu chưa dán nhãn",
+      "Máy tự thiết lập và giải các hệ phương trình vi phân bậc cao phức tạp"
     ],
     "answer": 1,
     "explanation": "Slide 16 mô tả Imitation là trình diễn trực tiếp các bước trong một nhiệm vụ và máy tính ghi lại đơn giản các bước đó."
@@ -6636,10 +6636,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Để xây dựng được một robot thực sự tự chủ (truly autonomous robot), lĩnh vực Robotics đòi hỏi tiến bộ ở những mảng nào?",
     "options": [
-      "Chỉ cần động cơ mạnh hơn và vỏ kim loại bền hơn",
-      "Tiến bộ đồng thời ở Nhận thức (Perception), Suy luận (Reasoning) cùng cơ chế thao tác vật lý và duy trì định vị vị trí, hướng",
-      "Chỉ cần kết nối Bluetooth tầm ngắn",
-      "Chỉ cần bộ nhớ ngoài dung lượng lớn"
+      "Chỉ cần trang bị động cơ công suất lớn hơn và khung vỏ kim loại bền bỉ hơn",
+      "Nhận thức, Suy luận, thao tác vật lý và duy trì định vị vị trí cùng hướng",
+      "Chỉ cần mở rộng phạm vi kết nối Bluetooth tầm ngắn với máy tính điều khiển",
+      "Chỉ cần nâng cấp dung lượng bộ nhớ ngoài lên hàng chục terabyte lưu trữ"
     ],
     "answer": 1,
     "explanation": "Slide 25-26 nêu: Robot tự chủ đòi hỏi tiến bộ trong perception, reasoning, cơ chế di chuyển/thao tác và duy trì tri thức về vị trí, hướng."
@@ -6651,10 +6651,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Theo nội dung thảo luận trong tài liệu môn học, khi nào quyết định của máy tính nên được tin cậy hơn quyết định của con người?",
     "options": [
-      "Trong mọi tình huống bất kể dữ liệu đầu vào ra sao",
-      "Khi quá trình học dùng thuật toán tốt và dữ liệu quá khứ đủ nhiều, chất lượng cao, bao phủ toàn diện",
-      "Chỉ khi máy tính không sử dụng dữ liệu quá khứ",
-      "Khi người dùng muốn né tránh trách nhiệm pháp lý"
+      "Trong mọi tình huống thực tế bất kể chất lượng dữ liệu huấn luyện ra sao",
+      "Khi thuật toán tốt và dữ liệu quá khứ đủ nhiều, chất lượng, bao phủ tốt",
+      "Chỉ khi máy tính đưa ra quyết định mà không cần bất kỳ dữ liệu quá khứ nào",
+      "Khi người vận hành muốn chuyển giao toàn bộ trách nhiệm pháp lý cho máy móc"
     ],
     "answer": 1,
     "explanation": "studocu3 Chương 4 Trang 67 ghi: Tin cậy quyết định máy tính hơn khi thuật toán học tốt và dữ liệu quá khứ nhiều, chất lượng, bao phủ."
@@ -6666,10 +6666,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Nếu máy tính làm một công việc tốt hơn con người, khi nào con người vẫn nên trực tiếp thực hiện công việc đó?",
     "options": [
-      "Khi cần giảm tốc độ sản xuất xuống mức thấp nhất",
-      "Khi công việc cần sự giám sát đầu vào/đầu ra, đòi hỏi sáng tạo hoặc xây dựng mối quan hệ cảm xúc giữa người với người",
-      "Khi công việc chỉ gồm các phép cộng số học lặp lại hàng triệu lần",
-      "Khi máy tính hết điện vào ban đêm"
+      "Khi tổ chức cần chủ động hạ thấp tốc độ và năng suất sản xuất xuống mức tối đa",
+      "Khi cần giám sát nhập/xuất, sự sáng tạo hoặc xây dựng quan hệ cảm xúc con người",
+      "Khi công việc thuần túy là các phép cộng trừ số học lặp lại hàng triệu lần",
+      "Khi toàn bộ thiết bị máy tính văn phòng tạm dừng cấp nguồn điện vào ban đêm"
     ],
     "answer": 1,
     "explanation": "studocu3 Chương 4 Trang 68 nêu 3 lý do: cần giám sát nhập/xuất thông tin, mở rộng sáng tạo và các công việc cần xây dựng mối quan hệ con người mà AI không làm được."
@@ -6697,9 +6697,9 @@ window.NMCNTT_QUESTIONS = [
     "question": "Theo ghi chú bài giảng (studocu3 Chương 4), ba trụ cột chính của Cách mạng công nghiệp 4.0 được nhắc đến cùng với nghiên cứu AI là gì?",
     "options": [
       "AI, IoT (Internet vạn vật) và Big Data (Dữ liệu lớn)",
-      "Máy đánh chữ, Thẻ đục lỗ và Bóng đèn chân không",
-      "Floppy disk, Băng từ và CD-ROM",
-      "Waterfall, Shareware và Freeware"
+      "Máy đánh chữ cơ, Thẻ đục lỗ và Bóng đèn chân không",
+      "Đĩa mềm Floppy disk, Băng từ và ổ đọc CD-ROM cũ",
+      "Mô hình Waterfall, phần mềm Shareware và Freeware"
     ],
     "answer": 0,
     "explanation": "studocu3 Chương 4 Trang 62 ghi rõ: Trụ cột của cách mạng công nghiệp 4.0 là AI, IoT và Big Data."
@@ -6711,10 +6711,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": true,
     "question": "Theo tiêu chí số lượng (Quantity) trong bài giảng về Fair Use (studocu3 Chương 7), mức độ sử dụng bao nhiêu phần trăm tài liệu gốc thường được xem là hợp lý (Fair)?",
     "options": [
-      "Nhỏ hơn hoặc bằng 30% (<= 30%)",
-      "Từ 50% đến 75%",
-      "Từ 80% đến 95%",
-      "100% toàn bộ tác phẩm"
+      "Nhỏ hơn hoặc bằng 30% nội dung gốc",
+      "Khoảng từ 50% đến 75% nội dung gốc",
+      "Khoảng từ 80% đến 95% nội dung gốc",
+      "Toàn bộ 100% nội dung tác phẩm gốc"
     ],
     "answer": 0,
     "explanation": "studocu3 Chương 7 ghi rõ ngưỡng quy ước: Số lượng sử dụng <= 30% là Fair, > 30% là Unfair."
@@ -6726,10 +6726,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": true,
     "question": "Theo ghi chép bài giảng Trang 28 và Chương 7 studocu3, Học thuyết Vị lợi (Utilitarianism) được dùng để giải quyết câu hỏi cốt lõi nào?",
     "options": [
-      "Tính toán tốc độ xung nhịp của CPU",
-      "Đánh giá bản chất một hành động hay vấn đề công nghệ là ĐÚNG hay SAI dựa trên tổng thể Lợi và Hại",
-      "Xác định số bit phần mũ của chuẩn IEEE 754",
-      "Phân loại mô hình mạng LAN, MAN, WAN"
+      "Tính toán tốc độ xung nhịp và hiệu suất xử lý của bộ vi xử lý CPU",
+      "Đánh giá hành động đúng hay sai dựa trên tổng thể Lợi và Hại",
+      "Xác định chính xác số lượng bit phần mũ trong chuẩn số thực IEEE 754",
+      "Phân loại kiến trúc các mô hình mạng máy tính LAN, MAN và WAN"
     ],
     "answer": 1,
     "explanation": "Thuyết Vị lợi giúp xác định hành động đúng hay sai bằng cách cân nhắc lợi ích và tác hại mà nó mang lại cho cộng đồng và khả năng khắc phục tác hại."
@@ -6741,10 +6741,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": true,
     "question": "Theo khung chấm tự luận Thuyết Vị lợi của giảng viên ở Trang 28 viết tay, sau khi xác định hai mặt LỢI và HẠI của vấn đề, bước tiếp theo cần phân tích là gì?",
     "options": [
-      "Viết ngay mã giả C++ minh họa cho vấn đề",
-      "Xác định xem phần Hại có hạn chế hoặc khắc phục được không thông qua 3 nhóm giải pháp: Pháp luật, Tuyên truyền/Tẩy chay và Công nghệ",
-      "Chuyển ngay sang tính toán hệ nhị phân",
-      "Chỉ xét lợi ích tài chính của nhà sản xuất và bỏ qua tác hại"
+      "Viết ngay đoạn mã giả C++ hoàn chỉnh để minh họa thuật toán cho vấn đề",
+      "Xét khả năng hạn chế Hại qua Pháp luật, Tuyên truyền/Tẩy chay và Công nghệ",
+      "Chuyển ngay sang quy đổi dữ liệu sang hệ nhị phân để đánh giá hiệu năng",
+      "Chỉ tập trung vào lợi nhuận tài chính nhà sản xuất và bỏ qua mặt tác hại"
     ],
     "answer": 1,
     "explanation": "Sơ đồ Trang 28 ghi rõ: Lợi & Hại -> 'Có hạn chế / khắc phục đc ko' qua 3 nhánh: g/p Pháp luật (PL), g/p Tuyên truyền/Tẩy chay (Tẩy Tr), g/p Công nghệ (CN) -> Kết luận Đúng / Sai."
@@ -6756,10 +6756,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": true,
     "question": "Trong khung phân tích Thuyết Vị lợi ở Trang 28, khi nào một vấn đề công nghệ bị kết luận là SAI?",
     "options": [
-      "Khi sản phẩm đó được sản xuất bởi một công ty lớn",
-      "Khi phần Hại không thể hạn chế/khắc phục được hoặc tác hại gây ra vượt trội so với lợi ích mang lại",
-      "Khi giải pháp công nghệ cần cập nhật phần mềm định kỳ",
-      "Khi người dùng phải đọc tài liệu hướng dẫn sử dụng"
+      "Khi công nghệ đó được sản xuất độc quyền bởi một tập đoàn công nghệ lớn",
+      "Khi phần Hại không thể khắc phục được hoặc vượt trội so với lợi ích",
+      "Khi giải pháp công nghệ cần được cập nhật vá lỗi phần mềm theo định kỳ",
+      "Khi người sử dụng phải đọc tài liệu hướng dẫn kỹ thuật trước khi dùng"
     ],
     "answer": 1,
     "explanation": "Trang 28 ghi chú: mũi tên từ 'ko hạn chế đc' trỏ thẳng tới kết luận 'Đúng / Sai' (tức nếu phần hại không khắc phục được thì hành động là Sai)."
@@ -6771,10 +6771,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": true,
     "question": "Sự khác nhau về mục đích giữa Thuyết Vị lợi và Thuyết Fair Use trong bài giảng Chương 7 (studocu3) là gì?",
     "options": [
-      "Thuyết Vị lợi xác định hành động ĐÚNG hay SAI, còn Thuyết Fair Use xác định việc sử dụng tác phẩm là CÔNG BẰNG hay KHÔNG CÔNG BẰNG với tác giả",
-      "Thuyết Vị lợi chỉ dùng cho kế toán, Fair Use chỉ dùng cho kỹ sư cơ khí",
-      "Thuyết Vị lợi luôn cho phép sao chép 100% tài liệu, Fair Use cấm sao chép mọi tài liệu",
-      "Cả hai học thuyết đều chỉ xét đến tốc độ xử lý của phần mềm"
+      "Vị lợi xét hành động ĐÚNG/SAI, Fair Use xét tính CÔNG BẰNG với tác giả",
+      "Vị lợi chỉ áp dụng cho kế toán, Fair Use chỉ dành cho ngành kỹ sư cơ khí",
+      "Vị lợi luôn cho phép sao chép toàn bộ, Fair Use cấm sao chép mọi tài liệu",
+      "Cả hai học thuyết đều chỉ đo lường tốc độ xử lý lệnh của phần mềm máy tính"
     ],
     "answer": 0,
     "explanation": "studocu3 Chương 7 phân biệt rõ: Thuyết vị lợi giúp biết vấn đề đúng hay sai; Thuyết fair use giúp biết vấn đề công bằng hay không công bằng với người tạo ra sản phẩm."
@@ -6786,10 +6786,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Khái niệm 'Khế ước xã hội' (Social Contract) ám chỉ điều gì trong bối cảnh đạo đức nghề nghiệp?",
     "options": [
-      "Một hợp đồng lao động ký kết giữa nhân viên và giám đốc công ty",
-      "Một thỏa thuận ngầm giữa các thành viên trong xã hội về việc tuân thủ các quy tắc chung để đảm bảo lợi ích tập thể",
-      "Một văn bản thuế do cơ quan tài chính ban hành",
-      "Một thỏa thuận mua bán mã nguồn phần mềm"
+      "Hợp đồng lao động ký kết chính thức giữa nhân viên và ban giám đốc công ty",
+      "Thỏa thuận ngầm trong xã hội tuân thủ quy tắc chung vì lợi ích tập thể",
+      "Văn bản quy định mức thu thuế do cơ quan tài chính nhà nước ban hành",
+      "Thỏa thuận pháp lý về việc mua bán và chuyển giao mã nguồn phần mềm"
     ],
     "answer": 1,
     "explanation": "Khế ước xã hội là sự đồng thuận chung về các quy tắc ứng xử nhằm duy trì sự hợp tác, trật tự và lợi ích chung cho cộng đồng."
@@ -6801,10 +6801,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Bộ quy tắc đạo đức (Code of Ethics) trong ngành CNTT thường được thiết lập bởi ai?",
     "options": [
-      "Chỉ bởi cơ quan cảnh sát giao thông",
-      "Bởi các tổ chức nghề nghiệp (như ACM, IEEE) và các nhóm cộng đồng chuyên môn",
-      "Bởi từng sinh viên tự quy định riêng cho bản thân",
-      "Bởi một cửa hàng bán lẻ máy tính"
+      "Chỉ bởi lực lượng cảnh sát giao thông và cơ quan hành chính",
+      "Các tổ chức nghề nghiệp (như ACM, IEEE) và nhóm chuyên môn",
+      "Từng sinh viên CNTT tự soạn thảo riêng cho bản thân mình",
+      "Các cửa hàng bán lẻ linh kiện máy tính và thiết bị ngoại vi"
     ],
     "answer": 1,
     "explanation": "Các tổ chức nghề nghiệp như ACM, IEEE ban hành Code of Ethics làm chuẩn mực định hướng hành vi cho kỹ sư CNTT."
@@ -6816,10 +6816,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Hành động nào sau đây được coi là Đạo văn (Plagiarism)?",
     "options": [
-      "Sao chép mã nguồn của bạn bè trong giờ thi thực hành",
-      "Sử dụng ý tưởng hoặc đoạn văn của người khác trong báo cáo mà không trích dẫn nguồn (cite sources)",
-      "Sử dụng phần mềm bẻ khóa (crack)",
-      "Mang tài liệu giấy vào phòng thi trái quy định"
+      "Chép nguyên bài làm hoặc mã nguồn của bạn trong giờ thi thực hành",
+      "Dùng ý tưởng, đoạn văn của người khác mà không trích dẫn nguồn",
+      "Cài đặt và sử dụng phần mềm bẻ khóa (crack) không có bản quyền",
+      "Mang tài liệu giấy in sẵn vào phòng thi khi quy chế không cho phép"
     ],
     "answer": 1,
     "explanation": "Đạo văn là lấy ý tưởng hoặc nội dung trí tuệ của người khác làm của mình mà không ghi nhận nguồn; sao chép bài thi hoặc mang tài liệu trái phép là Gian lận (Cheating)."
@@ -6831,10 +6831,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Trong môi trường đại học và nghề nghiệp, hành vi sử dụng phần mềm 'bẻ khóa' (Cracked software) vi phạm nguyên tắc nào?",
     "options": [
-      "Cheating (Gian lận trong thi cử)",
-      "Plagiarism (Đạo văn học thuật)",
+      "Cheating (Gian lận trong thi cử và kiểm tra)",
+      "Plagiarism (Đạo văn và sao chép học thuật)",
       "Compliance (Tuân thủ pháp luật và bản quyền)",
-      "Fair Use (Sử dụng hợp lý)"
+      "Fair Use (Sử dụng hợp lý tác phẩm bản quyền)"
     ],
     "answer": 2,
     "explanation": "Compliance đòi hỏi tuân thủ pháp luật và giấy phép sử dụng; dùng phần mềm crack vi phạm Luật Sở hữu trí tuệ và thỏa thuận License."
@@ -6846,10 +6846,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Khi bạn mua một phần mềm hợp pháp (ví dụ Microsoft Office), điều gì là ĐÚNG về quyền sở hữu?",
     "options": [
-      "Bạn sở hữu toàn bộ mã nguồn của phần mềm đó",
-      "Bạn có quyền sao chép hàng loạt và bán lại cho người khác",
-      "Bạn chỉ mua 'Quyền sử dụng' (License) theo các điều khoản của nhà sản xuất",
-      "Bạn trở thành đồng tác giả của phần mềm"
+      "Bạn trở thành chủ sở hữu hợp pháp của toàn bộ mã nguồn gốc",
+      "Bạn có toàn quyền sao chép hàng loạt rồi phân phối bán lại",
+      "Bạn chỉ mua 'Quyền sử dụng' (License) theo điều khoản quy định",
+      "Bạn được công nhận là đồng tác giả sáng tạo ra phần mềm đó"
     ],
     "answer": 2,
     "explanation": "Người dùng mua License (quyền sử dụng có điều kiện), còn quyền sở hữu trí tuệ vẫn thuộc về tác giả/nhà sản xuất."
@@ -6861,10 +6861,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Nguyên tắc Fair Use (Sử dụng hợp lý) cho phép điều gì?",
     "options": [
-      "Sao chép thoải mái toàn bộ mọi tài liệu trên Internet để bán",
-      "Sử dụng tài liệu có bản quyền mà không cần xin phép trong một số trường hợp hạn chế như giảng dạy, nghiên cứu, bình luận",
-      "Bẻ khóa mọi phần mềm thương mại để dùng cho học tập",
-      "Xóa tên tác giả gốc và thay bằng tên mình"
+      "Sao chép thoải mái toàn bộ mọi tài liệu trên mạng Internet để kinh doanh",
+      "Dùng có giới hạn tài liệu bản quyền cho giảng dạy, nghiên cứu, bình luận",
+      "Bẻ khóa mọi phần mềm thương mại có phí miễn là dùng cho việc học tập",
+      "Xóa tên tác giả gốc khỏi tác phẩm rồi ghi nhận lại dưới tên cá nhân mình"
     ],
     "answer": 1,
     "explanation": "Fair Use là ngoại lệ của luật bản quyền cho phép trích dẫn/sử dụng hạn chế tác phẩm vì mục đích chính đáng như giáo dục, nghiên cứu, phê bình."
@@ -6891,10 +6891,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Hành động nào sau đây có khả năng CAO NHẤT được coi là Fair Use (Sử dụng hợp lý)?",
     "options": [
-      "Photo toàn bộ cuốn sách giáo trình để bán lại cho sinh viên khác",
-      "Giảng viên trích dẫn một đoạn video ngắn từ phim tài liệu để minh họa cho bài giảng trên lớp",
-      "Tải một bộ phim chiếu rạp về và tổ chức chiếu miễn phí công khai cho cả khu phố",
-      "Sử dụng nhạc có bản quyền làm nhạc nền cho video quảng cáo bán hàng"
+      "Photo toàn bộ cuốn giáo trình có bản quyền để bán lại cho sinh viên khác",
+      "Giảng viên trích đoạn video ngắn từ phim tài liệu minh họa cho bài giảng",
+      "Tải phim chiếu rạp về tổ chức chiếu miễn phí công khai cho cả khu phố xem",
+      "Lấy bài nhạc đang có bản quyền làm nhạc nền cho video quảng cáo bán hàng"
     ],
     "answer": 1,
     "explanation": "Trích dẫn một lượng nhỏ cho mục đích giảng dạy phi thương mại và không gây hại doanh thu tác phẩm gốc là ví dụ điển hình của Fair Use."
@@ -6906,10 +6906,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Tình huống: Một ngày trước khi phát hành sản phẩm, bạn phát hiện một lỗi (bug) có rủi ro bảo mật nhưng cần 1 tuần mới sửa xong. Theo đạo đức nghề nghiệp, bạn nên làm gì?",
     "options": [
-      "Im lặng và phát hành đúng hạn để giữ thành tích cá nhân",
-      "Báo cáo trung thực, đề xuất hoãn phát hành để sửa lỗi hoặc thông báo rõ ràng rủi ro cho cấp trên và khách hàng",
-      "Đổ lỗi cho đồng nghiệp khác rồi phát hành",
-      "Phát hành bản lỗi và hy vọng không ai phát hiện ra"
+      "Giữ im lặng và phát hành đúng tiến độ để bảo toàn thành tích cá nhân",
+      "Báo cáo trung thực, đề xuất hoãn sửa lỗi hoặc nêu rõ rủi ro cho các bên",
+      "Đổ lỗi kỹ thuật cho một đồng nghiệp khác rồi vẫn tiến hành phát hành",
+      "Phát hành bản chứa lỗi bảo mật và mong chờ người dùng không phát hiện"
     ],
     "answer": 1,
     "explanation": "Đạo đức nghề nghiệp yêu cầu sự trung thực và trách nhiệm với an toàn người dùng, không che giấu lỗi gây hậu quả lớn hơn về sau."
@@ -6953,7 +6953,7 @@ window.NMCNTT_QUESTIONS = [
     "options": [
       "Tháng 9/1992",
       "Tháng 10/2002",
-      "Tháng 11/2005 (Luật số 50/2005/QH11)",
+      "Tháng 11/2005",
       "Tháng 7/2001"
     ],
     "answer": 2,
@@ -6981,10 +6981,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Theo bài giảng (studocu3 Chương 7), Đạo đức nghề nghiệp (Professional Ethics) được định nghĩa như thế nào?",
     "options": [
-      "Là tập hợp các thuật toán mã hóa dữ liệu trên đường truyền",
-      "Là các tiêu chuẩn, quy tắc được cộng đồng tán thành đặt ra trong một ngành nghề cụ thể để nhận biết đúng sai và định hướng hành vi",
-      "Là quy định riêng về giờ giấc chấm công của một công ty phần mềm",
-      "Là các điều khoản kỹ thuật về tốc độ xử lý của vi xử lý"
+      "Tập hợp các thuật toán mã hóa bảo mật dữ liệu trên đường truyền mạng",
+      "Tiêu chuẩn, quy tắc được cộng đồng nghề tán thành định hướng đúng/sai",
+      "Nội quy riêng về giờ giấc làm việc và chấm công của từng công ty phần mềm",
+      "Các điều khoản kỹ thuật quy định xung nhịp và tốc độ xử lý của vi xử lý"
     ],
     "answer": 1,
     "explanation": "studocu3 Chương 7 định nghĩa đạo đức nghề nghiệp là các tiêu chuẩn, quy tắc được cộng đồng ngành nghề tán thành để đánh giá đúng/sai và định hướng cho người trong nghề."
@@ -6996,10 +6996,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Hành vi hai sinh viên chép mã nguồn (copy source code) bài tập lớn của nhau rồi nộp như sản phẩm độc lập thuộc vi phạm nào?",
     "options": [
-      "Fair Use (Sử dụng hợp lý)",
-      "Copy / Cheating (Gian lận) và không trung thực học thuật",
-      "Mở nguồn (Open-source contribution)",
-      "Kiểm thử hộp đen (Black-box testing)"
+      "Fair Use (Sử dụng hợp lý trong giáo dục)",
+      "Copy / Cheating (Gian lận) học thuật",
+      "Open-source contribution (Đóng góp mã nguồn mở)",
+      "Black-box testing (Kiểm thử hộp đen)"
     ],
     "answer": 1,
     "explanation": "studocu3 Chương 7 liệt kê hành vi Copy / Cheating (copy source code lẫn nhau) là một trong các vi phạm phổ biến trong ngành CNTT."
@@ -7012,9 +7012,9 @@ window.NMCNTT_QUESTIONS = [
     "question": "Khi sử dụng một thư viện mã nguồn mở có giấy phép cấm thương mại hóa hoặc yêu cầu giữ nguyên giấy phép khi phân phối lại, hành vi đem mã đó đóng gói bán độc quyền mà không tuân thủ điều khoản là vi phạm điều gì?",
     "options": [
       "Không tuân thủ quy tắc giấy phép sử dụng (License compliance)",
-      "Lỗi phần cứng máy chủ",
-      "Chiến lược Heuristic trong AI",
-      "Thuyết sử dụng hợp lý trong giáo dục"
+      "Sự cố lỗi phần cứng vật lý xảy ra trên hệ thống máy chủ",
+      "Áp dụng sai chiến lược Heuristic trong bài toán trí tuệ nhân tạo",
+      "Vi phạm học thuyết sử dụng hợp lý trong môi trường giáo dục"
     ],
     "answer": 0,
     "explanation": "studocu3 Chương 7 nhấn mạnh quy tắc tuân thủ giấy phép sử dụng: kể cả với mã nguồn mở, người dùng vẫn phải tuân thủ điều khoản không thương mại hóa hoặc không phân phát sai giấy phép."
@@ -7041,10 +7041,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Theo tiêu chí Mục đích sử dụng và Ảnh hưởng doanh thu trong Fair Use, trường hợp nào sau đây bị đánh giá là KHÔNG công bằng (Unfair)?",
     "options": [
-      "Sinh viên trích dẫn một biểu đồ nhỏ vào bài thuyết trình trên lớp và ghi rõ nguồn",
-      "Một doanh nghiệp sao chép phần lớn tài liệu có bản quyền để in bán thương mại làm sụt giảm doanh thu của tác giả gốc",
-      "Giáo viên lấy số liệu thống kê thực tế phổ thông để làm ví dụ minh họa",
-      "Nhà phê bình trích vài câu văn để phân tích ưu nhược điểm cuốn sách"
+      "Sinh viên trích dẫn một biểu đồ nhỏ vào bài thuyết trình lớp và ghi rõ nguồn",
+      "Doanh nghiệp sao chép phần lớn tài liệu in bán làm giảm doanh thu tác giả gốc",
+      "Giáo viên sử dụng các số liệu thống kê phổ thông thực tế làm ví dụ minh họa",
+      "Nhà phê bình trích dẫn vài câu văn ngắn để phân tích ưu nhược điểm cuốn sách"
     ],
     "answer": 1,
     "explanation": "Khi mục đích là thương mại, tỷ lệ sử dụng lớn và làm ảnh hưởng trực tiếp đến doanh thu của tác phẩm gốc thì bị coi là Unfair."
@@ -7056,10 +7056,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Trong tình huống thiết bị định vị AirTag bị kẻ xấu lợi dụng rình mò người khác, biện pháp nào sau đây thuộc nhóm 'Giải pháp Công nghệ (CN)' để hạn chế tác hại?",
     "options": [
-      "Ban hành luật phạt tù hành vi theo dõi trái phép",
-      "Thiết kế tính năng tự động phát cảnh báo trên điện thoại nạn nhân hoặc phát âm thanh từ AirTag khi phát hiện thẻ lạ di chuyển cùng mình",
-      "Kêu gọi cộng đồng lên án hành vi xâm phạm đời tư",
-      "Cấm bán toàn bộ điện thoại thông minh trên thế giới"
+      "Ban hành khung pháp luật phạt tù nghiêm khắc hành vi theo dõi người khác",
+      "Tự động cảnh báo trên điện thoại hoặc phát âm thanh từ AirTag lạ đi cùng",
+      "Tổ chức chiến dịch truyền thông kêu gọi xã hội lên án xâm phạm đời tư",
+      "Cấm sản xuất và kinh doanh toàn bộ điện thoại thông minh trên toàn cầu"
     ],
     "answer": 1,
     "explanation": "Cảnh báo kỹ thuật trên thiết bị iOS/Android và phát âm thanh định kỳ là Giải pháp Công nghệ giúp giảm thiểu rủi ro bị theo dõi lén."
@@ -7071,10 +7071,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Trong tình huống Apple từ chối tạo cửa hậu (backdoor) mở khóa iPhone của nghi phạm cho FBI, lập luận chính về mặt Lợi của việc từ chối mở khóa là gì?",
     "options": [
-      "Giúp tội phạm dễ dàng tẩu thoát khỏi sự truy bắt của cảnh sát",
-      "Bảo vệ quyền riêng tư cơ bản và an toàn dữ liệu của hàng trăm triệu người dùng hợp pháp khỏi nguy cơ lỗ hổng bị tin tặc khai thác",
-      "Giúp Apple tiết kiệm tiền điện cho máy chủ",
-      "Làm giảm tốc độ xử lý của chip điện thoại"
+      "Giúp nghi phạm dễ dàng tẩu thoát khỏi vòng vây truy bắt của cảnh sát",
+      "Bảo vệ quyền riêng tư và an toàn dữ liệu hàng trăm triệu người dùng",
+      "Giúp công ty Apple cắt giảm đáng kể chi phí vận hành máy chủ hằng năm",
+      "Ngăn chặn tình trạng giảm hiệu năng và tốc độ xử lý của chip điện thoại"
     ],
     "answer": 1,
     "explanation": "Nếu tạo công cụ bẻ khóa/backdoor cho một máy, công cụ đó có thể bị lộ hoặc lạm dụng, đe dọa quyền riêng tư và an ninh của toàn bộ người dùng khác."
@@ -7086,10 +7086,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Trong tình huống tranh cãi giữa Apple và FBI về mở khóa thiết bị, mặt Hại của việc từ chối tuyệt đối mọi hỗ trợ điều tra là gì?",
     "options": [
-      "Làm cản trở quá trình thu thập chứng cứ điều tra tội phạm nghiêm trọng, ảnh hưởng đến an ninh công cộng",
-      "Khiến toàn bộ iPhone ngừng hoạt động ngay lập tức",
-      "Làm lộ mã nguồn hệ điều hành ra công cộng",
-      "Làm tăng giá thành phần cứng máy tính cá nhân"
+      "Cản trở thu thập chứng cứ điều tra tội phạm nặng, ảnh hưởng an ninh",
+      "Khiến toàn bộ thiết bị iPhone trên thế giới ngừng hoạt động ngay lập tức",
+      "Làm rò rỉ công khai toàn bộ mã nguồn hệ điều hành ra cộng đồng mạng",
+      "Làm tăng đột biến chi phí sản xuất phần cứng của máy tính cá nhân"
     ],
     "answer": 0,
     "explanation": "Mặt hại của việc không hỗ trợ mở khóa là cơ quan thực thi pháp luật khó tiếp cận dữ liệu phục vụ điều tra các vụ án bạo lực, khủng bố."
@@ -7101,10 +7101,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Trong cuộc tranh luận về rủi ro AI (Elon Musk vs Mark Zuckerberg), giải pháp thuộc nhóm 'Pháp luật (PL)' để kiểm soát AI là gì?",
     "options": [
-      "Ban hành khung pháp lý, quy định kiểm định an toàn AI, giới hạn ứng dụng AI vào vũ khí và xử phạt hành vi lạm dụng",
-      "Tắt toàn bộ mạng Internet toàn cầu",
-      "Yêu cầu lập trình viên tự ghi nhớ quy tắc bằng miệng",
-      "Không cho phép sinh viên học ngành Khoa học máy tính"
+      "Ban hành khung pháp lý, kiểm định an toàn, giới hạn vũ khí và xử phạt lạm dụng",
+      "Ngắt kết nối đồng loạt toàn bộ hạ tầng mạng Internet trên phạm vi toàn cầu",
+      "Khuyến nghị lập trình viên tự ghi nhớ các quy ước đạo đức bằng lời nói miệng",
+      "Cấm hoàn toàn sinh viên đăng ký theo học chuyên ngành Khoa học máy tính"
     ],
     "answer": 0,
     "explanation": "Giải pháp Pháp luật tập trung vào hành lang pháp lý, tiêu chuẩn kiểm định bắt buộc và chế tài đối với việc phát triển/ứng dụng AI nguy hiểm."
@@ -7116,10 +7116,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Ngoài việc vi phạm pháp luật, hậu quả kỹ thuật trực tiếp nào thường xảy ra khi người dùng tải và cài đặt phần mềm bẻ khóa (crack) từ Internet?",
     "options": [
-      "Tăng tốc độ đường truyền mạng cáp quang",
-      "Rủi ro bảo mật nghiêm trọng như nhiễm virus, mã độc đánh cắp dữ liệu, backdoor hoặc ransomware",
-      "Được nhà sản xuất tặng thêm dung lượng lưu trữ đám mây",
-      "Tự động tối ưu hóa thuật toán sắp xếp dữ liệu"
+      "Tăng đáng kể tốc độ truyền tải dữ liệu trên đường mạng cáp quang",
+      "Nguy cơ nhiễm virus, mã độc đánh cắp dữ liệu, backdoor, ransomware",
+      "Được nhà sản xuất tặng thêm dung lượng lưu trữ trên dịch vụ đám mây",
+      "Tự động tối ưu hóa hiệu năng của các thuật toán sắp xếp trong máy"
     ],
     "answer": 1,
     "explanation": "Slide 30 nêu rõ: Hậu quả của việc dùng phần mềm crack/lậu gồm vi phạm pháp luật và rủi ro bảo mật (malware, mất dữ liệu)."
@@ -7131,10 +7131,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Nếu một kỹ sư phần mềm phát hiện công ty đang thu thập trái phép dữ liệu nhạy cảm của người dùng (vị trí, mật khẩu) mà không thông báo, hành động đúng chuẩn mực đạo đức ACM/IEEE là gì?",
     "options": [
-      "Im lặng tiếp tục lập trình vì đó là lệnh của cấp trên",
-      "Báo cáo nội bộ với bộ phận quản lý/pháp chế để yêu cầu chấm dứt, và nếu công ty cố tình vi phạm gây hại nghiêm trọng thì thông báo cho cơ quan chức năng (Whistleblowing)",
-      "Bán dữ liệu người dùng thu thập được cho bên thứ ba",
-      "Xóa sạch cơ sở dữ liệu sản phẩm mà không báo ai"
+      "Giữ im lặng và tiếp tục lập trình vì đó là chỉ đạo trực tiếp từ cấp trên",
+      "Báo cáo nội bộ để dừng lại; nếu vẫn vi phạm nặng thì báo cơ quan chức năng",
+      "Tự ý trích xuất dữ liệu người dùng đã thu thập đem bán cho bên thứ ba",
+      "Âm thầm xóa sạch toàn bộ cơ sở dữ liệu sản phẩm mà không thông báo cho ai"
     ],
     "answer": 1,
     "explanation": "Bộ quy tắc đạo đức ACM/IEEE đặt lợi ích công cộng và quyền riêng tư người dùng lên hàng đầu, yêu cầu trung thực và phản đối hành vi gây hại."
@@ -7146,10 +7146,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Trong tình huống phân tích sự phát triển nhanh của TikTok (studocu3 Chương 7), công nghệ nào đóng vai trò cốt lõi trong việc giữ chân người dùng qua luồng video gợi ý cá nhân hóa?",
     "options": [
-      "Hệ thống gợi ý dựa trên Học máy/AI phân tích dữ liệu hành vi người dùng (thời gian xem, lượt thích, chia sẻ) và kho dữ liệu video lớn",
-      "Công nghệ đĩa mềm và băng từ nối tiếp",
-      "Mô hình phát triển phần mềm Thác nước không quay lại",
-      "Bộ chuyển đổi tín hiệu tương tự Dial-up"
+      "Hệ thống gợi ý AI phân tích hành vi xem, thích, chia sẻ và kho video lớn",
+      "Công nghệ lưu trữ dữ liệu bằng đĩa mềm nối tiếp và băng từ thế hệ cũ",
+      "Mô hình phát triển phần mềm Thác nước tuần tự không quay lại bước trước",
+      "Bộ chuyển đổi tín hiệu tương tự tốc độ thấp qua đường truyền Dial-up"
     ],
     "answer": 0,
     "explanation": "studocu3 Chương 7 gợi ý phân tích theo 3 khía cạnh: cách hoạt động ứng dụng, dữ liệu video & người dùng, và thuật toán AI gợi ý cá nhân hóa."
@@ -7161,10 +7161,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Chứng chỉ quốc tế CompTIA A+ chủ yếu đánh giá năng lực ở lĩnh vực nào?",
     "options": [
-      "Kiến thức nền tảng về phần cứng, lắp ráp, cài đặt hệ điều hành và hỗ trợ kỹ thuật IT",
-      "Thiết kế mô hình học sâu và huấn luyện mạng nơ-ron quy mô lớn",
-      "Quản trị dự án phần mềm doanh nghiệp theo chuẩn PMI",
-      "Phát triển và tối ưu hóa kho dữ liệu trên nền tảng Oracle"
+      "Nền tảng phần cứng, lắp ráp, cài đặt hệ điều hành và hỗ trợ kỹ thuật IT",
+      "Thiết kế mô hình học sâu và huấn luyện các mạng nơ-ron quy mô lớn trên GPU",
+      "Quản trị dự án phần mềm doanh nghiệp theo khung chuẩn quốc tế của PMI",
+      "Phát triển và tối ưu hiệu năng kho dữ liệu lớn trên nền tảng Oracle"
     ],
     "answer": 0,
     "explanation": "CompTIA A+ là chứng chỉ nền tảng độc lập nhà cung cấp, chứng nhận kỹ năng phần cứng, cài đặt, xử lý sự cố và hỗ trợ kỹ thuật máy tính (Help Desk / IT Support)."
@@ -7176,10 +7176,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Chứng chỉ Cisco CCNA (Cisco Certified Network Associate) tập trung vào nhóm kỹ năng nào sau đây?",
     "options": [
-      "Quản trị mạng doanh nghiệp, cấu hình định tuyến (routing) và chuyển mạch (switching)",
-      "Thiết kế giao diện người dùng (UI/UX) cho ứng dụng di động",
-      "Kiểm thử hộp đen và viết tài liệu đặc tả phần mềm",
-      "Quản lý chi phí và tiến độ dự án xây dựng"
+      "Quản trị mạng doanh nghiệp, định tuyến (routing) và chuyển mạch (switching)",
+      "Thiết kế giao diện người dùng (UI/UX) cho ứng dụng di động đa nền tảng",
+      "Kiểm thử hộp đen và xây dựng bộ tài liệu đặc tả yêu cầu phần mềm",
+      "Quản lý chi phí, nhân lực và tiến độ của dự án xây dựng dân dụng"
     ],
     "answer": 0,
     "explanation": "Cisco CCNA là chứng chỉ mạng phổ biến của hãng Cisco, kiểm tra nền tảng mạng, IP, routing, switching, bảo mật mạng cơ bản và tự động hóa mạng."
@@ -7192,9 +7192,9 @@ window.NMCNTT_QUESTIONS = [
     "question": "Trong nhóm chứng chỉ nền tảng độc lập nhà cung cấp (vendor-neutral), CompTIA Security+ xác nhận kiến thức về mảng nào?",
     "options": [
       "Nguyên lý an ninh mạng, quản lý rủi ro, mã hóa và bảo vệ hệ thống cơ bản",
-      "Lập trình nhúng cho vi điều khiển công nghiệp",
-      "Soạn thảo văn bản và xử lý bảng tính nâng cao",
-      "Thiết kế đồ họa 3D và biên tập video số"
+      "Lập trình nhúng trực tiếp cho các dòng vi điều khiển và cảm biến công nghiệp",
+      "Soạn thảo văn bản hành chính và xử lý bảng tính phân tích số liệu nâng cao",
+      "Thiết kế mô hình đồ họa 3D, hoạt hình và biên tập hậu kỳ video kỹ thuật số"
     ],
     "answer": 0,
     "explanation": "CompTIA Security+ là chứng chỉ bảo mật đầu vào uy tín, bao phủ các khái niệm cốt lõi về mối đe dọa, kiến trúc an ninh, mật mã học và vận hành bảo mật."
@@ -7206,10 +7206,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Chứng chỉ CEH (Certified Ethical Hacker) do tổ chức EC-Council cấp nhằm chứng nhận vai trò nào?",
     "options": [
-      "Chuyên gia kiểm thử xâm nhập (hacker mũ trắng) biết đánh giá lỗ hổng để bảo vệ hệ thống",
-      "Kỹ sư thiết kế bo mạch chủ và vi xử lý máy tính",
-      "Chuyên viên quản trị bảng tính Microsoft Excel trong văn phòng",
-      "Kiến trúc sư thiết kế quy trình nghiệp vụ kế toán doanh nghiệp"
+      "Chuyên gia kiểm thử xâm nhập (hacker mũ trắng) đánh giá lỗ hổng bảo mật",
+      "Kỹ sư thiết kế kiến trúc bo mạch chủ, mạch nguồn và vi xử lý máy tính cá nhân",
+      "Chuyên viên quản trị bảng tính Microsoft Excel trong môi trường văn phòng",
+      "Kiến trúc sư thiết kế quy trình nghiệp vụ kế toán và kiểm toán doanh nghiệp"
     ],
     "answer": 0,
     "explanation": "CEH đào tạo tư duy và kỹ thuật tấn công của hacker nhưng áp dụng hợp pháp (mũ trắng) để phát hiện, đánh giá và khắc phục lỗ hổng bảo mật trước khi bị kẻ xấu khai thác."
@@ -7222,9 +7222,9 @@ window.NMCNTT_QUESTIONS = [
     "question": "Bộ ba nhóm chứng chỉ điện toán đám mây (Cloud Computing) phổ biến và được công nhận rộng rãi nhất hiện nay là gì?",
     "options": [
       "AWS Certified, Microsoft Azure và Google Cloud",
-      "MOS, IC3 và ICDL",
-      "CompTIA A+, Photoshop và AutoCAD",
-      "HTML5, CSS3 và Markdown"
+      "MOS Office, IC3 Digital và chứng chỉ ICDL",
+      "CompTIA A+, Photoshop và phần mềm AutoCAD",
+      "Ngôn ngữ HTML5, định dạng CSS3 và Markdown"
     ],
     "answer": 0,
     "explanation": "Ba nhà cung cấp hạ tầng đám mây lớn nhất thế giới (Amazon Web Services, Microsoft Azure, Google Cloud Platform) đều có lộ trình chứng chỉ chuyên sâu từ cơ bản đến kiến trúc sư."
@@ -7237,9 +7237,9 @@ window.NMCNTT_QUESTIONS = [
     "question": "Chứng chỉ PMP (Project Management Professional) của Viện PMI chuyên về lĩnh vực nào?",
     "options": [
       "Quản trị dự án (phạm vi, tiến độ, chi phí, rủi ro và nhân sự)",
-      "Cấu hình tường lửa phần cứng cho nhà mạng viễn thông",
-      "Phân tích ảnh chụp cộng hưởng từ y khoa bằng AI",
-      "Lập trình hợp ngữ trực tiếp cho thanh ghi CPU"
+      "Cấu hình tường lửa phần cứng chuyên dụng cho nhà mạng viễn thông",
+      "Phân tích ảnh chụp cộng hưởng từ y khoa bằng mô hình học sâu AI",
+      "Lập trình hợp ngữ trực tiếp cho các thanh ghi bên trong nhân CPU"
     ],
     "answer": 0,
     "explanation": "PMP là chứng chỉ quản lý dự án chuẩn quốc tế của PMI, rất có giá trị với vị trí Quản trị dự án CNTT (IT Project Manager)."
@@ -7252,8 +7252,8 @@ window.NMCNTT_QUESTIONS = [
     "question": "Cặp chứng chỉ nào sau đây được xếp vào nhóm chứng nhận kỹ năng tin học văn phòng và sử dụng máy tính cơ bản?",
     "options": [
       "MOS (Microsoft Office Specialist) và IC3",
-      "CCNP và CCIE",
-      "CISSP và OSCP",
+      "Cisco CCNP và chứng chỉ mạng CCIE",
+      "ISC2 CISSP và chứng chỉ thực hành OSCP",
       "Kubernetes CKA và Terraform Associate"
     ],
     "answer": 0,
@@ -7267,9 +7267,9 @@ window.NMCNTT_QUESTIONS = [
     "question": "Chứng chỉ Oracle Certified Professional (OCP) nhánh Database tập trung chủ yếu vào năng lực nào?",
     "options": [
       "Quản trị, tối ưu hiệu năng và phát triển hệ quản trị cơ sở dữ liệu Oracle",
-      "Cắt ghép hình ảnh và chỉnh màu chuyên nghiệp trên máy tính",
-      "Bảo trì cáp quang biển và trạm phát sóng di động",
-      "Xây dựng robot công nghiệp tự hành từ linh kiện cơ khí"
+      "Cắt ghép hình ảnh, xử lý hậu kỳ và chỉnh màu chuyên nghiệp trên máy tính",
+      "Bảo trì hệ thống cáp quang biển và vận hành kỹ thuật trạm phát sóng di động",
+      "Xây dựng robot công nghiệp tự hành từ linh kiện cơ khí và cảm biến đo lường"
     ],
     "answer": 0,
     "explanation": "Hệ thống chứng chỉ Oracle (OCA/OCP) nhánh Database là thước đo quen thuộc cho nghề Quản trị cơ sở dữ liệu (DBA) và lập trình SQL/PL-SQL."
@@ -7282,9 +7282,9 @@ window.NMCNTT_QUESTIONS = [
     "question": "Trong chương trình đào tạo tại FIT-HCMUS, mô hình CDIO là viết tắt của 4 giai đoạn nào?",
     "options": [
       "Conceive - Design - Implement - Operate (Hình thành ý tưởng, Thiết kế, Triển khai, Vận hành)",
-      "Compile - Debug - Install - Optimize (Biên dịch, Gỡ lỗi, Cài đặt, Tối ưu)",
-      "Connect - Decrypt - Index - Output (Kết nối, Giải mã, Đánh chỉ mục, Xuất)",
-      "Capture - Draw - Integrate - Own (Thu nhận, Vẽ, Tích hợp, Sở hữu)"
+      "Compile - Debug - Install - Optimize (Biên dịch mã nguồn, Gỡ lỗi, Cài đặt phần mềm, Tối ưu)",
+      "Connect - Decrypt - Index - Output (Kết nối mạng, Giải mã dữ liệu, Đánh chỉ mục, Xuất kết quả)",
+      "Capture - Draw - Integrate - Own (Thu nhận thông tin, Vẽ phác thảo, Tích hợp, Sở hữu sản phẩm)"
     ],
     "answer": 0,
     "explanation": "CDIO là chuẩn khung giáo dục kỹ thuật quốc tế mà FIT-HCMUS áp dụng, đi qua 4 bước từ lúc nảy ra ý tưởng (Conceive), thiết kế (Design), hiện thực (Implement) đến vận hành (Operate)."
@@ -7297,9 +7297,9 @@ window.NMCNTT_QUESTIONS = [
     "question": "Theo Syllabus môn CSC00004 (FIT-HCMUS), nhóm đồ án Project 1 (IS - SE - N) gắn liền với 3 chuyên ngành/mảng nào?",
     "options": [
       "Hệ thống thông tin (IS), Công nghệ phần mềm (SE) và Mạng máy tính (N)",
-      "Khoa học máy tính (CS), Công nghệ tri thức (KT) và Xử lý ảnh (IP)",
-      "Toán ứng dụng, Vật lý tin học và Sinh tin học",
-      "Thiết kế vi mạch, Cơ điện tử và Kỹ thuật điều khiển"
+      "Khoa học máy tính (CS), Công nghệ tri thức (KT) và Thị giác máy tính (IP)",
+      "Toán học ứng dụng, Vật lý tin học và chuyên ngành nghiên cứu Sinh tin học",
+      "Thiết kế vi mạch bán dẫn, Cơ điện tử và Kỹ thuật điều khiển tự động hóa"
     ],
     "answer": 0,
     "explanation": "Trong khung thực hành CSC00004, Project 1 bao gồm 3 mảng: IS (Information Systems), SE (Software Engineering) và N (Computer Networks)."
@@ -7312,9 +7312,9 @@ window.NMCNTT_QUESTIONS = [
     "question": "Theo Syllabus môn CSC00004 (FIT-HCMUS), nhóm đồ án Project 2 (CS - KT - IP) đại diện cho 3 mảng nào?",
     "options": [
       "Khoa học máy tính (CS), Công nghệ tri thức (KT) và Xử lý ảnh / Thị giác máy tính (IP)",
-      "Hệ thống thông tin (IS), Công nghệ phần mềm (SE) và Quản trị mạng (N)",
-      "Kế toán tin học, Thương mại điện tử và Marketing số",
-      "Phần cứng nhúng, Viễn thông và Hệ thống điện"
+      "Hệ thống thông tin (IS), Công nghệ phần mềm (SE) và Quản trị mạng máy tính (N)",
+      "Kế toán tin học doanh nghiệp, Thương mại điện tử và mảng Marketing trên nền số",
+      "Thiết kế phần cứng nhúng, Viễn thông di động và Hệ thống truyền tải điện năng"
     ],
     "answer": 0,
     "explanation": "Project 2 trong đề cương CSC00004 gắn với 3 mảng nghiên cứu nền tảng và thông minh: CS (Computer Science), KT (Knowledge Technology) và IP (Image Processing)."
@@ -7326,10 +7326,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Tại FIT-HCMUS, mảng chuyên ngành Công nghệ Tri thức (KT - Knowledge Technology) nghiên cứu trọng tâm về nội dung gì?",
     "options": [
-      "Biểu diễn tri thức, hệ chuyên gia, khai phá dữ liệu (Data Mining) và xử lý ngôn ngữ tự nhiên",
-      "Sản xuất dây cáp mạng và thi công phòng máy chủ vật lý",
-      "Thay thế linh kiện laptop và cài đặt Windows bản quyền",
-      "Thiết kế logo nhận diện thương hiệu cho doanh nghiệp"
+      "Biểu diễn tri thức, hệ chuyên gia, khai phá dữ liệu và xử lý ngôn ngữ tự nhiên",
+      "Sản xuất dây cáp mạng, lắp đặt tủ rack và thi công hạ tầng phòng máy chủ vật lý",
+      "Thay thế linh kiện laptop, sửa chữa nguồn và cài đặt hệ điều hành Windows bản quyền",
+      "Thiết kế logo nhận diện thương hiệu và ấn phẩm truyền thông cho doanh nghiệp"
     ],
     "answer": 0,
     "explanation": "Công nghệ Tri thức (KT) tập trung biến dữ liệu thô thành tri thức hữu ích qua suy diễn, hệ chuyên gia, khai phá dữ liệu và xử lý ngôn ngữ tự nhiên (NLP)."
@@ -7342,9 +7342,9 @@ window.NMCNTT_QUESTIONS = [
     "question": "Tại FIT-HCMUS, bài toán nào sau đây thuộc đúng trọng tâm của mảng Xử lý ảnh / Thị giác máy tính (IP - Image Processing)?",
     "options": [
       "Nhận dạng khuôn mặt, phát hiện vật thể trong video và hỗ trợ phân tích ảnh y tế",
-      "Lập bảng cân đối kế toán và dự toán chi phí dự án",
-      "Cấu hình dịch vụ DHCP cấp phát địa chỉ IP động trong LAN",
-      "Soạn thảo thỏa thuận bảo mật thông tin NDA cho nhân viên mới"
+      "Lập bảng cân đối kế toán, quản lý công nợ và dự toán chi phí dự án phần mềm",
+      "Cấu hình dịch vụ DHCP để tự động cấp phát địa chỉ IP động trong mạng LAN nội bộ",
+      "Soạn thảo thỏa thuận bảo mật thông tin NDA và hợp đồng cho nhân viên mới tuyển"
     ],
     "answer": 0,
     "explanation": "Lưu ý tránh nhầm chữ IP (Image Processing - xử lý ảnh số/thị giác máy tính) với địa chỉ mạng IP (Internet Protocol)."
@@ -7356,10 +7356,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Điểm khác biệt cốt lõi giữa trọng tâm ngành Công nghệ phần mềm (SE) và Hệ thống thông tin (IS) là gì?",
     "options": [
-      "SE chú trọng quy trình, kỹ thuật xây dựng và bảo trì phần mềm; IS chú trọng dữ liệu, CSDL và quy trình nghiệp vụ của tổ chức",
-      "SE chỉ nghiên cứu phần cứng máy tính; IS chỉ nghiên cứu thuật toán trí tuệ nhân tạo",
-      "SE chỉ dùng máy tính cá nhân; IS chỉ chạy trên siêu máy tính",
-      "Hai ngành này hoàn toàn trùng nhau và không có sự khác biệt về đối tượng nghiên cứu"
+      "SE chú trọng quy trình, kỹ thuật xây dựng, bảo trì phần mềm; IS chú trọng dữ liệu, CSDL và nghiệp vụ tổ chức",
+      "SE chỉ nghiên cứu kiến trúc thiết kế phần cứng; IS chỉ tập trung vào thuật toán trí tuệ nhân tạo và học sâu",
+      "SE chỉ phát triển ứng dụng phần mềm trên máy cá nhân; IS chỉ vận hành hệ thống trên các siêu máy tính lớn",
+      "Hai ngành này hoàn toàn trùng khớp nhau và không có sự khác biệt nào về đối tượng nghiên cứu chính"
     ],
     "answer": 0,
     "explanation": "Kỹ sư SE lo làm ra sản phẩm phần mềm chất lượng, đúng hạn và dễ bảo trì; còn người làm IS kết nối công nghệ/CSDL với nhu cầu và quy trình nghiệp vụ doanh nghiệp."
@@ -7371,10 +7371,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Điểm khác nhau chính giữa Trình biên dịch (Compiler) và Trình thông dịch (Interpreter) là gì?",
     "options": [
-      "Compiler dịch toàn bộ mã nguồn sang mã máy trước khi chạy; Interpreter dịch và thực thi từng câu lệnh trực tiếp",
-      "Compiler chỉ chạy được trên Linux; Interpreter chỉ chạy được trên Windows",
-      "Compiler không bao giờ báo lỗi cú pháp; Interpreter tự động sửa mọi lỗi logic",
-      "Compiler là phần cứng nằm trong CPU; Interpreter là bộ nhớ lưu trữ ngoài"
+      "Compiler dịch toàn bộ mã nguồn sang mã máy trước khi chạy; Interpreter dịch và chạy từng lệnh trực tiếp",
+      "Compiler chỉ hoạt động được trên hệ điều hành Linux; Interpreter chỉ chạy được trên nền tảng Windows",
+      "Compiler không bao giờ báo lỗi cú pháp khi dịch; Interpreter có thể tự động phát hiện và sửa lỗi logic",
+      "Compiler là linh kiện phần cứng tích hợp trong CPU; Interpreter là một loại bộ nhớ lưu trữ ngoài máy tính"
     ],
     "answer": 0,
     "explanation": "Compiler (như C/C++) tạo ra tệp thực thi hoàn chỉnh nên chạy nhanh nhưng phải dịch lại khi sửa code; Interpreter (như Python truyền thống) dịch đến đâu chạy đến đó nên dễ thử nghiệm nhưng thường chậm hơn."
@@ -7387,9 +7387,9 @@ window.NMCNTT_QUESTIONS = [
     "question": "Thứ tự phân cấp các ngôn ngữ lập trình từ bậc thấp nhất lên bậc cao nhất là gì?",
     "options": [
       "Ngôn ngữ máy (Machine Language) -> Hợp ngữ (Assembly) -> Ngôn ngữ bậc cao (High-level Language)",
-      "Ngôn ngữ bậc cao -> Hợp ngữ -> Ngôn ngữ máy",
-      "Hợp ngữ -> Ngôn ngữ bậc cao -> Ngôn ngữ máy",
-      "Ngôn ngữ máy -> Ngôn ngữ bậc cao -> Hợp ngữ"
+      "Ngôn ngữ bậc cao (High-level Language) -> Hợp ngữ (Assembly) -> Ngôn ngữ máy (Machine Language)",
+      "Hợp ngữ (Assembly) -> Ngôn ngữ bậc cao (High-level Language) -> Ngôn ngữ máy (Machine Language)",
+      "Ngôn ngữ máy (Machine Language) -> Ngôn ngữ bậc cao (High-level Language) -> Hợp ngữ (Assembly)"
     ],
     "answer": 0,
     "explanation": "Ngôn ngữ máy gồm dãy bit 0/1 CPU hiểu trực tiếp; Hợp ngữ dùng ký hiệu gợi nhớ gần phần cứng; ngôn ngữ bậc cao (C++, Python, Java) gần với ngôn ngữ tự nhiên con người."
@@ -7416,10 +7416,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Hiện tượng Nút cổ chai Von Neumann (Von Neumann Bottleneck) đề cập đến hạn chế nào trong kiến trúc máy tính?",
     "options": [
-      "CPU phải chờ khi lệnh và dữ liệu cùng đi chung một đường bus kết nối với bộ nhớ chính có băng thông giới hạn",
-      "Màn hình máy tính không thể hiển thị đồng thời quá 256 màu",
-      "Ổ cứng SSD nhanh hơn làm CPU bị giảm xung nhịp xuống bằng 0",
-      "Người dùng không thể gõ phím nhanh hơn tốc độ quay của quạt tản nhiệt"
+      "CPU phải chờ khi lệnh và dữ liệu dùng chung một đường bus nối với bộ nhớ chính có băng thông giới hạn",
+      "Màn hình máy tính không thể hiển thị đồng thời quá 256 màu trên các chuẩn kết nối đồ họa cũ",
+      "Ổ cứng SSD có tốc độ quá nhanh khiến CPU bị quá tải và tự động giảm xung nhịp xuống mức 0",
+      "Người dùng không thể gõ phím nhanh hơn tốc độ quay tối đa của bộ quạt tản nhiệt trong thùng máy"
     ],
     "answer": 0,
     "explanation": "Trong kiến trúc Von Neumann, chương trình và dữ liệu nằm chung một bộ nhớ và truyền qua cùng bus; tốc độ xử lý của CPU nhanh hơn nhiều tốc độ truyền từ RAM nên gây nghẽn (bottleneck)."
@@ -7432,9 +7432,9 @@ window.NMCNTT_QUESTIONS = [
     "question": "Trong kiến trúc máy tính, 3 loại đường truyền chính tạo nên System Bus kết nối CPU, bộ nhớ và thiết bị I/O gồm những gì?",
     "options": [
       "Data Bus (dữ liệu), Address Bus (địa chỉ) và Control Bus (điều khiển)",
-      "Power Bus, Cooling Bus và Display Bus",
-      "Audio Bus, Video Bus và Printer Bus",
-      "TCP Bus, UDP Bus và HTTP Bus"
+      "Power Bus (nguồn điện), Cooling Bus (tản nhiệt) và Display Bus (màn hình)",
+      "Audio Bus (âm thanh), Video Bus (hình ảnh) và Printer Bus (kết nối máy in)",
+      "TCP Bus (truyền vận), UDP Bus (gói dữ liệu) và HTTP Bus (giao thức web)"
     ],
     "answer": 0,
     "explanation": "Address Bus định vị ô nhớ/thiết bị cần truy cập, Data Bus chở dữ liệu và lệnh, còn Control Bus mang tín hiệu điều khiển đọc/ghi và đồng bộ."
@@ -7446,10 +7446,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Nhận định nào mô tả đúng chức năng của các cổng kết nối vật lý RJ45, HDMI và VGA?",
     "options": [
-      "RJ45 cắm cáp mạng Ethernet có dây; HDMI truyền hình ảnh và âm thanh số; VGA truyền tín hiệu hình ảnh tương tự (analog)",
-      "RJ45 cắm màn hình 4K; HDMI cắm cáp mạng LAN; VGA truyền âm thanh vòm",
-      "Cả RJ45, HDMI và VGA đều chỉ dùng để cấp nguồn điện xoay chiều 220V",
-      "RJ45 là cổng âm thanh 3.5mm; HDMI dùng cho chuột máy tính đời cũ; VGA là cổng mạng Wi-Fi"
+      "RJ45 cắm cáp mạng Ethernet; HDMI truyền hình ảnh và âm thanh số; VGA truyền hình ảnh tương tự (analog)",
+      "RJ45 kết nối màn hình 4K; HDMI cắm cáp mạng LAN nội bộ; VGA chuyên truyền tín hiệu âm thanh vòm đa kênh",
+      "Cả ba cổng RJ45, HDMI và VGA đều được thiết kế chỉ để cấp nguồn điện xoay chiều 220V cho bo mạch chủ",
+      "RJ45 là cổng âm thanh 3.5mm; HDMI dùng cho chuột máy tính đời cũ; VGA là cổng bắt sóng mạng Wi-Fi không dây"
     ],
     "answer": 0,
     "explanation": "RJ45 dùng với cáp xoắn đôi cho mạng LAN; HDMI thay thế chuẩn cũ bằng truyền số đồng thời hình + tiếng; VGA là chuẩn hình ảnh analog truyền thống."
@@ -7461,10 +7461,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Tình huống tranh chấp điều kiện (Race Condition) xảy ra trong hệ điều hành hoặc phần mềm đa luồng khi nào?",
     "options": [
-      "Nhiều tiến trình hoặc luồng cùng truy cập và ghi vào một tài nguyên dùng chung mà không được đồng bộ hóa, dẫn đến sai lệch kết quả",
-      "Một chương trình chỉ có duy nhất một luồng chạy tuần tự từ đầu đến cuối",
-      "Máy tính hết pin trong lúc đang ở chế độ ngủ (Sleep)",
-      "Người dùng mở hai cửa sổ trình duyệt để đọc báo khác nhau"
+      "Nhiều tiến trình hoặc luồng cùng truy cập và ghi vào tài nguyên chung mà không đồng bộ, gây sai lệch kết quả",
+      "Một chương trình chỉ có duy nhất một luồng chạy tuần tự từng câu lệnh từ đầu cho đến khi kết thúc hẳn",
+      "Máy tính xách tay bất ngờ hết sạch pin trong lúc hệ điều hành đang chuyển sang chế độ ngủ tạm (Sleep)",
+      "Người dùng mở đồng thời hai cửa sổ trình duyệt web khác nhau để đọc tin tức trên cùng một màn hình"
     ],
     "answer": 0,
     "explanation": "Ví dụ kinh điển là 2 giao dịch rút tiền cùng đọc số dư tài khoản là 1 triệu đồng trước khi kịp cập nhật trừ tiền, gây sai số dư nếu thiếu cơ chế đồng bộ (lock/semaphore)."
@@ -7476,10 +7476,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Trong giao tiếp CPU với thiết bị ngoại vi, cơ chế Ngắt (Interrupt) ưu việt hơn Thăm dò (Polling) ở điểm nào?",
     "options": [
-      "Thiết bị chủ động gửi tín hiệu ngắt khi sẵn sàng, giúp CPU rảnh làm việc khác thay vì phải kiểm tra trạng thái liên tục",
-      "Interrupt bắt CPU dừng vĩnh viễn mọi tiến trình khác cho đến khi tắt máy",
-      "Polling giúp CPU tiết kiệm năng lượng tối đa bằng cách tắt bộ nhớ RAM",
-      "Interrupt không cần bất kỳ trình điều khiển hay xử lý nào từ hệ điều hành"
+      "Thiết bị chủ động gửi tín hiệu ngắt khi sẵn sàng, giúp CPU làm việc khác thay vì kiểm tra liên tục",
+      "Interrupt bắt buộc CPU phải dừng vĩnh viễn mọi tiến trình đang chạy cho đến khi người dùng tắt nguồn máy",
+      "Polling giúp CPU tiết kiệm năng lượng tối đa bằng cách tự động tắt tạm thời bộ nhớ RAM",
+      "Interrupt hoạt động độc lập và không cần bất kỳ trình điều khiển hay xử lý nào từ hệ điều hành máy tính"
     ],
     "answer": 0,
     "explanation": "Với Polling, CPU phải lặp đi lặp lại việc hỏi thiết bị đã xong chưa gây lãng phí chu kỳ xử lý; còn Interrupt cho phép CPU làm việc khác và chỉ xử lý khi thiết bị báo hiệu."
@@ -7492,9 +7492,9 @@ window.NMCNTT_QUESTIONS = [
     "question": "Giao thức HTTPS khác với HTTP thông thường ở cơ chế bảo mật nào?",
     "options": [
       "HTTPS bổ sung lớp mã hóa SSL/TLS để bảo vệ dữ liệu khỏi bị nghe lén và giả mạo trên đường truyền",
-      "HTTPS nén hình ảnh xuống còn đen trắng để trang web tải nhanh hơn",
-      "HTTPS chỉ cho phép truy cập vào các trang web nội bộ không cần mạng Internet",
-      "HTTPS thay thế hoàn toàn hệ thống tên miền DNS bằng địa chỉ MAC"
+      "HTTPS tự động nén toàn bộ hình ảnh về dạng đen trắng giúp trình duyệt tải trang web nhanh hơn",
+      "HTTPS chỉ cho phép truy cập vào các trang web nội bộ trong mạng LAN và không cần kết nối Internet",
+      "HTTPS thay thế hoàn toàn hệ thống phân giải tên miền DNS bằng việc gửi trực tiếp địa chỉ MAC"
     ],
     "answer": 0,
     "explanation": "HTTPS = HTTP chạy trên nền SSL/TLS (thường dùng cổng 443), giúp mã hóa nội dung giao tiếp và xác thực danh tính máy chủ qua chứng chỉ số."
@@ -7507,9 +7507,9 @@ window.NMCNTT_QUESTIONS = [
     "question": "Giao thức DHCP (Dynamic Host Configuration Protocol) đảm nhiệm vai trò gì khi một thiết bị mới kết nối vào mạng?",
     "options": [
       "Tự động cấp phát địa chỉ IP cùng các thông số mạng như Subnet Mask, Default Gateway và DNS",
-      "Phát hiện và tiêu diệt các tập tin virus nằm trên ổ cứng máy tính",
-      "Chuyển đổi mã nguồn chương trình C++ sang tập tin thực thi",
-      "Mã hóa toàn bộ văn bản trong cơ sở dữ liệu thành chuỗi băm SHA-256"
+      "Phát hiện và tiêu diệt các tập tin mã độc virus đang nằm trên ổ cứng của máy tính",
+      "Chuyển đổi mã nguồn chương trình viết bằng ngôn ngữ C++ sang tập tin thực thi trên hệ điều hành",
+      "Mã hóa toàn bộ văn bản lưu trong cơ sở dữ liệu quan hệ thành chuỗi băm an toàn chuẩn SHA-256"
     ],
     "answer": 0,
     "explanation": "Nhờ DHCP, người dùng không phải tự tay cấu hình địa chỉ IP tĩnh cho từng máy tính hay điện thoại khi tham gia mạng LAN hoặc Wi-Fi."
@@ -7522,9 +7522,9 @@ window.NMCNTT_QUESTIONS = [
     "question": "Địa chỉ IPv4 đặc biệt 127.0.0.1 (tên miền localhost) được sử dụng cho mục đích gì?",
     "options": [
       "Địa chỉ Loopback để máy tính tự gửi gói tin kiểm tra chồng giao thức mạng nội bộ của chính nó",
-      "Địa chỉ IP công cộng cố định của máy chủ DNS Google toàn cầu",
-      "Địa chỉ quảng bá (Broadcast) gửi gói tin tới tất cả máy tính trên Internet",
-      "Địa chỉ bắt buộc dùng riêng cho bộ định tuyến không dây (Wi-Fi Router)"
+      "Địa chỉ IP công cộng cố định của cụm máy chủ phân giải tên miền DNS Google trên phạm vi toàn cầu",
+      "Địa chỉ quảng bá (Broadcast) dùng để gửi gói tin đồng loạt tới tất cả máy tính trên mạng Internet",
+      "Địa chỉ bắt buộc cấu hình riêng cho bộ định tuyến không dây (Wi-Fi Router) trong gia đình"
     ],
     "answer": 0,
     "explanation": "127.0.0.1 luôn trỏ ngược về chính thiết bị đang thực hiện kết nối (loopback), thường dùng để test dịch vụ web cục bộ hoặc kiểm tra TCP/IP."
@@ -7537,9 +7537,9 @@ window.NMCNTT_QUESTIONS = [
     "question": "Điểm phân biệt đúng giữa hai hình thức tấn công mạng Phishing và DDoS là gì?",
     "options": [
       "Phishing giả mạo nguồn tin cậy để lừa lấy thông tin mật; DDoS huy động nhiều máy làm quá tải và tê liệt dịch vụ",
-      "Phishing làm hỏng nguồn điện máy chủ; DDoS chỉ gửi thư quảng cáo giảm giá",
-      "Phishing là phần mềm diệt virus hợp pháp; DDoS là công nghệ sao lưu đám mây",
-      "Phishing chỉ xảy ra khi mất điện; DDoS chỉ xảy ra khi rút cáp mạng"
+      "Phishing làm hỏng trực tiếp nguồn điện máy chủ; DDoS chỉ gửi hàng loạt thư quảng cáo giảm giá sản phẩm",
+      "Phishing là phần mềm diệt virus hợp pháp trên máy tính; DDoS là công nghệ sao lưu dữ liệu trên đám mây",
+      "Phishing chỉ xảy ra khi máy chủ bị mất điện đột ngột; DDoS chỉ xảy ra khi rút lỏng dây cáp mạng LAN"
     ],
     "answer": 0,
     "explanation": "Phishing (tấn công giả mạo) nhắm vào yếu tố con người để đánh cắp mật khẩu, tài khoản ngân hàng; DDoS (từ chối dịch vụ phân tán) dồn lưu lượng ảo làm máy chủ không phục vụ được người dùng thật."
@@ -7551,10 +7551,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Hành vi nào sau đây được xem là Đạo văn (Plagiarism) trong học thuật và công việc CNTT?",
     "options": [
-      "Sao chép văn bản, báo cáo hoặc đoạn mã nguồn của người khác rồi nộp như sản phẩm của mình mà không trích dẫn nguồn",
+      "Sao chép văn bản hoặc mã nguồn của người khác rồi nộp như bài của mình mà không trích dẫn nguồn",
       "Đọc tài liệu tham khảo rồi tự viết lại ý tưởng bằng ngôn ngữ của mình kèm ghi nguồn đầy đủ",
-      "Thảo luận hướng giải bài tập với nhóm nhưng tự lập trình độc lập phần bài nộp cá nhân",
-      "Sử dụng thư viện mã nguồn mở có ghi rõ bản quyền và tuân thủ đúng giấy phép sử dụng"
+      "Thảo luận hướng giải bài tập cùng các thành viên nhóm nhưng tự lập trình độc lập phần bài nộp",
+      "Sử dụng thư viện mã nguồn mở công khai có ghi rõ bản quyền tác giả và tuân thủ đầy đủ giấy phép"
     ],
     "answer": 0,
     "explanation": "Đạo văn (Plagiarism) là chiếm dụng ý tưởng, câu chữ hoặc mã nguồn của người khác mà không ghi nhận nguồn gốc hợp lệ."
@@ -7567,9 +7567,9 @@ window.NMCNTT_QUESTIONS = [
     "question": "Theo mục Quy định chung (General Regulations & Policies) trong Syllabus CSC00004 (FIT-HCMUS), sinh viên vi phạm gian lận hoặc đạo văn sẽ bị xử lý ra sao?",
     "options": [
       "Bị chấm 0 điểm toàn bộ môn học và chuyển hồ sơ lên Khoa/Trường xem xét xử lý tiếp",
-      "Chỉ bị trừ 0.5 điểm ở bài tập thực hành tuần đó và không ghi nhận biên bản",
-      "Được tự động cộng điểm thưởng nếu nhận lỗi sớm sau khi thi xong",
-      "Được làm lại bài thi khác miễn phí mà không ảnh hưởng kết quả môn học"
+      "Chỉ bị trừ 0.5 điểm ở bài tập thực hành tuần đó và hoàn toàn không lập biên bản ghi nhận",
+      "Được tự động cộng điểm thưởng nếu thành khẩn nhận lỗi ngay sau khi buổi thi kết thúc",
+      "Được làm lại đề thi khác miễn phí và không ảnh hưởng điểm tổng kết môn học"
     ],
     "answer": 0,
     "explanation": "Trang 8 của Syllabus ghi rõ: bất kỳ hình thức gian lận hay đạo văn nào đều nhận 0 điểm môn học và được báo cáo lên cấp Khoa/Trường để xử lý kỷ luật."
@@ -7596,10 +7596,10 @@ window.NMCNTT_QUESTIONS = [
     "isHandwritten": false,
     "question": "Hành vi nào tuân thủ đúng quy chế sử dụng tài nguyên CNTT và an toàn thông tin tại công ty?",
     "options": [
-      "Chỉ sử dụng máy tính công ty cho công việc hợp pháp, không tự ý cài phần mềm lậu hoặc chép dữ liệu nội bộ ra thiết bị cá nhân",
-      "Dùng chung một mật khẩu yếu cho cả email công ty và tài khoản mạng xã hội cá nhân",
-      "Chia sẻ mã truy cập máy chủ sản phẩm lên diễn đàn công cộng để nhờ người lạ sửa lỗi nhanh",
-      "Tắt toàn bộ tường lửa và phần mềm diệt virus để máy tính công ty chạy nhanh hơn"
+      "Dùng máy tính công ty cho công việc hợp pháp, không cài phần mềm lậu hay chép dữ liệu nội bộ ra ngoài",
+      "Dùng chung một mật khẩu đơn giản cho cả hộp thư điện tử công ty lẫn tài khoản mạng xã hội cá nhân",
+      "Chia sẻ công khai mã truy cập máy chủ sản phẩm lên diễn đàn để nhờ cộng đồng hỗ trợ sửa lỗi nhanh",
+      "Tắt toàn bộ tường lửa hệ điều hành và phần mềm diệt virus để máy tính văn phòng chạy mượt mà, nhanh hơn"
     ],
     "answer": 0,
     "explanation": "Quy định nội bộ doanh nghiệp nghiêm cấm cài phần mềm không bản quyền, tắt lớp bảo vệ hay mang dữ liệu mật ra ngoài trái phép vì gây rủi ro pháp lý và rò rỉ thông tin."
