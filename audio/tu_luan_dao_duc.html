@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nghe Tự Luận Đạo Đức CNTT (Lặp lại)</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 20px;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #0f172a;
+      color: #f8fafc;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-sizing: border-box;
+    }
+    .card {
+      width: 100%;
+      max-width: 440px;
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 16px;
+      padding: 22px;
+      box-sizing: border-box;
+    }
+    h1 {
+      font-size: 18px;
+      margin: 0 0 6px;
+    }
+    p {
+      font-size: 13.5px;
+      color: #cbd5e1;
+      margin: 0 0 16px;
+    }
+    audio {
+      width: 100%;
+      margin-bottom: 14px;
+    }
+    .row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    button, a.btn {
+      border: 1px solid #475569;
+      background: #0f172a;
+      color: #f8fafc;
+      padding: 8px 12px;
+      border-radius: 9px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-block;
+    }
+    button.active {
+      background: #2563eb;
+      border-color: #2563eb;
+    }
+    .loop-on {
+      background: #15803d;
+      border-color: #16a34a;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Tự luận Đạo đức CNTT (Bước 4)</h1>
+    <p>Đã bật sẵn tự động phát lại. Tắt màn hình vẫn nghe nền được.</p>
+    <audio id="player" controls loop preload="auto" src="tu_luan_dao_duc.mp3"></audio>
+    <div class="row">
+      <button id="loopBtn" type="button" class="loop-on">Tự phát lại: BẬT</button>
+      <a class="btn" href="tu_luan_dao_duc.mp3" download="Tu_Luan_Dao_Duc_NMCNTT.mp3">Tải MP3</a>
+    </div>
+    <div class="row" id="speeds">
+      <button type="button" class="active" data-rate="1">1x</button>
+      <button type="button" data-rate="1.25">1.25x</button>
+      <button type="button" data-rate="1.5">1.5x</button>
+      <button type="button" data-rate="1.75">1.75x</button>
+    </div>
+  </div>
+  <script>
+    const player = document.getElementById("player");
+    const loopBtn = document.getElementById("loopBtn");
+    loopBtn.addEventListener("click", () => {
+      player.loop = !player.loop;
+      loopBtn.textContent = player.loop ? "Tự phát lại: BẬT" : "Tự phát lại: TẮT";
+      loopBtn.classList.toggle("loop-on", player.loop);
+    });
+    document.querySelectorAll("#speeds button").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        player.playbackRate = Number(btn.dataset.rate);
+        document.querySelectorAll("#speeds button").forEach((b) => b.classList.toggle("active", b === btn));
+      });
+    });
+  </script>
+</body>
+</html>
